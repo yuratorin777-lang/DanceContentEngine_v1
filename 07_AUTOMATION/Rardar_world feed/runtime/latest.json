@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-11-28T15:39:46.360Z",
+  "runAt": "2026-11-29T15:41:10.179Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -16,72 +16,71 @@
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
     "rawFacts": 25,
-    "uniqueFacts": 16,
-    "duplicatesRemoved": 9,
-    "classifiedFacts": 16,
-    "relevantSignals": 3,
-    "durationMs": 1838
+    "uniqueFacts": 15,
+    "duplicatesRemoved": 10,
+    "classifiedFacts": 15,
+    "relevantSignals": 6,
+    "durationMs": 2306
   },
   "distribution": {
     "DANCE_WORLD": 1,
-    "ADJACENT_DOMAIN": 1,
-    "CORE_DANCE": 1
+    "CORE_DANCE": 5
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
-      "count": 0,
-      "durationMs": 279,
+      "count": 1,
+      "durationMs": 392,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
       "count": 1,
-      "durationMs": 251,
+      "durationMs": 290,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
-      "count": 2,
-      "durationMs": 351,
+      "count": 0,
+      "durationMs": 472,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 389,
+      "durationMs": 341,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 7,
-      "durationMs": 299,
+      "count": 8,
+      "durationMs": 400,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
       "count": 0,
-      "durationMs": 264,
+      "durationMs": 406,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktd2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Concacaf W Championship format: How does Women's World Cup qualification work? - Central Oregon Daily",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPT0xiN3YwejZRck12QlpueHo2V3BQdUthbEUyRHZlNlpwY1plNG5mNk9VVEQ1b2ZQUEpaRHN6X1QtX0VwVGlmcHU3ZkZRSTlqR3UyNUZjcFVIQV9obzd4SFJId0RxTFRDbWpPT3ZIcVZzSjhyelBkLW94OHR4VnJWQ05RSzdQbklzODlUdnJCemxTRnJOcDFUdlBpUUlaQTRjWEdHclRvQzdlcGJ3Y0dDT1FHU0p0R1RRbVZVZGtqcVhQdmxOYTc0QjY3R1ZoZ1NzaWtjT082NGF4cDIwSDcwa08tZFIwcjhhVThjNUVrWlFQM2M0eFZMdVV0Zw?oc=5",
-      "content": "Concacaf W Championship format: How does Women's World Cup qualification work? &nbsp;&nbsp; Central Oregon Daily",
-      "publishedAt": "2026-11-27T18:23:51.000Z",
-      "collectedAt": "2026-11-28T15:39:45.795Z",
+      "title": "Braving sea sickness at Dragon World Championship as Hong Kong sailing rides waves - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalpMVjZSWWF1Vkh4bEJDOW04dzJ4R2RHS3NfM1lZM0lMT2NINC1rMHBtRUJrc3FLVHplTEkyaVFXR2tPUy1hSi1FMThmdFNiZDFKR21qRjE5SnRXcDBsSjFtUUxPc2pmdlFrOW9vRE1aS1pqNjZfNkhuRTJhNWRONktRdENBbHlCcXNxNk1vWVFERW80eUtnTEtyc3JTVnpiSWdET0VzX0JCdF9mUVU0X3dMakhRVEtFbmpzbTFlTzhZWGxXTGYwTkhjNETSAcwBQVVfeXFMTVJZWkdYTDRxNFFqWXF1b0lFRWtDd3NHZVJuZzhwN0gxV3lWZE1sdWNBb09iZHpDNHpwMU94eXR0cFQ0VWxSWmlkaFoxamo2Y09iRnRpRzRycEdiR2JsdzdQTGRGOVJuTUd5aFVTaEtndnhnaVpJZ1doX1AzQVU4d040MDJBSmZOQkVxTU5LRzlFeDJndW5RM0VNTUlXWEFiVFRlZ0RJazBOZkNXLXhJZ21CRnhfaEx4MFc4VU5CV1VsZWZOYnZPYkFBc1RC?oc=5",
+      "content": "Braving sea sickness at Dragon World Championship as Hong Kong sailing rides waves &nbsp;&nbsp; South China Morning Post",
+      "publishedAt": "2026-11-29T11:03:15.000Z",
+      "collectedAt": "2026-11-29T15:41:09.370Z",
       "analysis": {
         "relevance": 68,
         "relevanceLevel": "MEDIUM",
@@ -91,7 +90,7 @@
             "championship"
           ],
           "DANCE_WORLD": [
-            "world cup"
+            "world championship"
           ]
         },
         "context": {
@@ -104,25 +103,54 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlkMGZ2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5d2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Ilia Malinin fights for NHK Trophy title, extends Grand Prix figure skating win streak - NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52VUY1elVRTUQzZVZBMVJ5eHFPRU9vTWozd1p1RVdITkNNWU02YkRhMWJGNDZRSUs2TXRSYVN4cHNrQ2h2NVpINi0zRXRpTEhhWklITlpOQTZqdVdKblpPYnkzR0tKRTk4QzVSRDZOZmlVZDA5eldr?oc=5",
-      "content": "Ilia Malinin fights for NHK Trophy title, extends Grand Prix figure skating win streak &nbsp;&nbsp; NBC Sports",
-      "publishedAt": "2026-11-28T12:45:36.000Z",
-      "collectedAt": "2026-11-28T15:39:45.794Z",
+      "title": "Two young Pembertonians bound for 2026 IDO World Acrobatic Dance Championship - Pique Newsmagazine",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFAwS2dZeFA5bjA2dmJQZzFJRk4tTWtvdGxoYXJMZkZWOFNVaWlVM0lsV1VWd0ZZNGQ3YktDZjJET3VLa1lBM1pLNzR0d1lWZjVBdTlyTmxMMURGOWtKZmM1SW1WR3RRRXRia1F1SC0yVnFQM21DcnNPVUZPMHJGc3dsWFVmd1g3Q29IdGNNVlp3b1lsc0c4MTM3SnNqUGNxLV9Xam43Z085VVpUZjZ6VjF2eHZZVG04RFN5aDc5SmxhUUZ0T2YtU1ZLMA?oc=5",
+      "content": "Two young Pembertonians bound for 2026 IDO World Acrobatic Dance Championship &nbsp;&nbsp; Pique Newsmagazine",
+      "publishedAt": "2026-11-28T23:00:00.000Z",
+      "collectedAt": "2026-11-29T15:41:09.370Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Irish dance production brings ‘A Celtic Christmas’ to Phoenix - Your Valley",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNajN3dWtMLXlVM081Z1dUOVk5QWxtd3N5cE11VUotdmtsU0wtM3piTWNuLVNVcXZGXzI5RWktTERQYlFJVlZnekV6cjM4SzN5YlluSzFwN1Vfdi1tZ0xwU3JhLXdrUzBOaTVEMzhGZEpjN0p4SGo0c2EycER4QWJHOGtWa3hhUUxpRWZ0NzlhcGNtZUF5V1U5TWZMTlZlN0xtLVZn?oc=5",
+      "content": "Irish dance production brings ‘A Celtic Christmas’ to Phoenix &nbsp;&nbsp; Your Valley",
+      "publishedAt": "2026-11-28T17:00:00.000Z",
+      "collectedAt": "2026-11-29T15:41:09.370Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
-        "primaryCategory": "ADJACENT_DOMAIN",
+        "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
-          "DANCE_WORLD": [
-            "grand prix"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
+          "CORE_DANCE": [
+            "dance"
           ]
         },
         "context": {
@@ -135,15 +163,71 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4a2Z2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWltYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Agius to bow out of Moto2 from pole as Championship twists again - www.motogp.com",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FaDdoa2EyOEJuLUgxRHlKTWRLMzVTVFRZLUdmckdPdkN6ZnowV3Bya3h6MWtqWmhaZHZPSFk2c08wZXF2ejNDSlRzNXRQeHd6OVpoYUZJLUlBOWZRVmc?oc=5",
-      "content": "Agius to bow out of Moto2 from pole as Championship twists again &nbsp;&nbsp; www.motogp.com",
-      "publishedAt": "2026-11-28T14:08:59.000Z",
-      "collectedAt": "2026-11-28T15:39:45.794Z",
+      "title": "Wales Routs Japan 40-10 to Take Ninth in Nations Championship - Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0IwYjV6a0NZM2U1SGJLbm1ndGZXT0tpTF9uemttdF81VkNvck9ObU44QkZTUnJLOXBjV1RKOG53QnhJZkl1VHlPZkw2MFVjLThBMVhydVp6ZFFPUVIxcW9nZnJMUFl3Zk0zUW5UXzNhSTRKMXR2U05iR2NiZ01XS2tUbGpHam5WNC1vWE16ZWpfazlaSXg1aQ?oc=5",
+      "content": "Wales Routs Japan 40-10 to Take Ninth in Nations Championship &nbsp;&nbsp; Daily Voice Of Asia",
+      "publishedAt": "2026-11-29T03:59:57.000Z",
+      "collectedAt": "2026-11-29T15:41:09.371Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Luke Humphries joins the big name casualties in Players Championship Finals - Hillingdon Times",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUmJOenJfdkRueWhiR25PU3hSQk95dWFIUTE0WVlqNGdEcThlYlM2ZzhSbERhVXNzZVNwMzZ3cHFEUmtiZV9pT2Q0UUg4VXdtRmRVZEtNZkp2WG5BYkh6NkxpV1BNU2E0anBtZFJfQ1dXYm5EdUFoSHpxMlpnRGN3Z01tam5DbzdWRzBPQk5PR19WUTg1NE1Jd01jeHg4cnR5S2s1TEZUcWdhckxfOThiSUVFVS1fblZWUnZlRGo0N1pKNng1RUE?oc=5",
+      "content": "Luke Humphries joins the big name casualties in Players Championship Finals &nbsp;&nbsp; Hillingdon Times",
+      "publishedAt": "2026-11-28T22:13:41.000Z",
+      "collectedAt": "2026-11-29T15:41:09.371Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "No breakthrough yet in World chess championship match - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFpEdzlyOFVQT3RjVHNNVm5zOEhRZmhCeHpxdngxZzMyZG9sMTBJZWYwQmwxQW43dkR6TDdjMlFQb3Z1SHdyTG5MeTEzZnd6TklqZHJpbmZmTGhFU2JSSEh4X0lfU29wb0RhN1BuN0Vyb05xcVBTTVhGZ2dNd0hnb28yR1NaNkdkUFJZLXZCMWdENFA4c3YxSXg4bnE5bTFES1VoZHN0NNIBrgFBVV95cUxNWThLNDhMREZEX0w3TXRHOHE1UkZZZV95NjRueUxZbjhKUmUxa3o0dHRwSFZxb2lWU2lmWkhudWRGaG5NNjNSTmVpTHdveGpldDVYYlVTUEZmMHpRZ1paQm9iQ0p1Nk9uRGI5eVh6eUdPQ0tVRmFST2RUaThibTZOU25QQ1dTdDZPZ0dBSi1mT3cyeU9tVXhaRkpDQ2VLRjRWQnVhVjVNVDdjdXFleXc?oc=5",
+      "content": "No breakthrough yet in World chess championship match &nbsp;&nbsp; The Hindu",
+      "publishedAt": "2026-11-28T19:22:10.000Z",
+      "collectedAt": "2026-11-29T15:41:09.371Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
