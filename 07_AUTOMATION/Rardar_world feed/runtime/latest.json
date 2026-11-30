@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-11-29T15:41:10.179Z",
+  "runAt": "2026-11-30T19:27:57.963Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,75 +15,75 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 25,
-    "uniqueFacts": 15,
+    "rawFacts": 36,
+    "uniqueFacts": 26,
     "duplicatesRemoved": 10,
-    "classifiedFacts": 15,
-    "relevantSignals": 6,
-    "durationMs": 2306
+    "classifiedFacts": 26,
+    "relevantSignals": 7,
+    "durationMs": 2062
   },
   "distribution": {
-    "DANCE_WORLD": 1,
+    "DANCE_WORLD": 2,
     "CORE_DANCE": 5
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
-      "count": 1,
-      "durationMs": 392,
+      "count": 0,
+      "durationMs": 295,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 1,
-      "durationMs": 290,
+      "count": 3,
+      "durationMs": 275,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
-      "count": 0,
-      "durationMs": 472,
+      "count": 2,
+      "durationMs": 338,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 341,
+      "durationMs": 390,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 8,
-      "durationMs": 400,
+      "count": 15,
+      "durationMs": 389,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
-      "count": 0,
-      "durationMs": 406,
+      "count": 1,
+      "durationMs": 370,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5ZWZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Braving sea sickness at Dragon World Championship as Hong Kong sailing rides waves - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalpMVjZSWWF1Vkh4bEJDOW04dzJ4R2RHS3NfM1lZM0lMT2NINC1rMHBtRUJrc3FLVHplTEkyaVFXR2tPUy1hSi1FMThmdFNiZDFKR21qRjE5SnRXcDBsSjFtUUxPc2pmdlFrOW9vRE1aS1pqNjZfNkhuRTJhNWRONktRdENBbHlCcXNxNk1vWVFERW80eUtnTEtyc3JTVnpiSWdET0VzX0JCdF9mUVU0X3dMakhRVEtFbmpzbTFlTzhZWGxXTGYwTkhjNETSAcwBQVVfeXFMTVJZWkdYTDRxNFFqWXF1b0lFRWtDd3NHZVJuZzhwN0gxV3lWZE1sdWNBb09iZHpDNHpwMU94eXR0cFQ0VWxSWmlkaFoxamo2Y09iRnRpRzRycEdiR2JsdzdQTGRGOVJuTUd5aFVTaEtndnhnaVpJZ1doX1AzQVU4d040MDJBSmZOQkVxTU5LRzlFeDJndW5RM0VNTUlXWEFiVFRlZ0RJazBOZkNXLXhJZ21CRnhfaEx4MFc4VU5CV1VsZWZOYnZPYkFBc1RC?oc=5",
-      "content": "Braving sea sickness at Dragon World Championship as Hong Kong sailing rides waves &nbsp;&nbsp; South China Morning Post",
-      "publishedAt": "2026-11-29T11:03:15.000Z",
-      "collectedAt": "2026-11-29T15:41:09.370Z",
+      "title": "Cavaliers Competing at Short Course World Championships in Beijing - Virginia Sports",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1ZGthTDZfbktTRm9ra3l2NzB0Yy1oMi1sMzlfdk90dWJsSGVORU9HVzhlV1BTaEtxNmR3eGZCdUdYODlGQlNrTlpFcFdHMDBIRjZoV2Z2M29kemZVUXN4cw?oc=5",
+      "content": "Cavaliers Competing at Short Course World Championships in Beijing &nbsp;&nbsp; Virginia Sports",
+      "publishedAt": "2026-11-30T14:31:13.000Z",
+      "collectedAt": "2026-11-30T19:27:57.200Z",
       "analysis": {
-        "relevance": 68,
-        "relevanceLevel": "MEDIUM",
+        "relevance": 100,
+        "relevanceLevel": "HIGH",
         "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
@@ -91,6 +91,9 @@
           ],
           "DANCE_WORLD": [
             "world championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
           ]
         },
         "context": {
@@ -103,23 +106,84 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5d2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Two young Pembertonians bound for 2026 IDO World Acrobatic Dance Championship - Pique Newsmagazine",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFAwS2dZeFA5bjA2dmJQZzFJRk4tTWtvdGxoYXJMZkZWOFNVaWlVM0lsV1VWd0ZZNGQ3YktDZjJET3VLa1lBM1pLNzR0d1lWZjVBdTlyTmxMMURGOWtKZmM1SW1WR3RRRXRia1F1SC0yVnFQM21DcnNPVUZPMHJGc3dsWFVmd1g3Q29IdGNNVlp3b1lsc0c4MTM3SnNqUGNxLV9Xam43Z085VVpUZjZ6VjF2eHZZVG04RFN5aDc5SmxhUUZ0T2YtU1ZLMA?oc=5",
-      "content": "Two young Pembertonians bound for 2026 IDO World Acrobatic Dance Championship &nbsp;&nbsp; Pique Newsmagazine",
-      "publishedAt": "2026-11-28T23:00:00.000Z",
-      "collectedAt": "2026-11-29T15:41:09.370Z",
+      "title": "Where to watch World Short Course Swimming Championships: Schedule, times, channels, live streams for 2026 - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWQ4cmM2QXdvWjJ4SjMzblJjcTV5bXhrU1h5cFVkSXRRVXhSTEh2QmVmUWdYam5NR3Y2NlFaTGlzRUZxVHVnTEMtdzNXcVJhS283dXdfdS1rUndKM01yS3lUajBtTGtwcW9jRnVaWndubGlNdVV5azBDb2t2VHNKc2VpaUZ3ZlY3YkwtQWpxRGc?oc=5",
+      "content": "Where to watch World Short Course Swimming Championships: Schedule, times, channels, live streams for 2026 &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-11-30T15:45:45.000Z",
+      "collectedAt": "2026-11-30T19:27:57.200Z",
       "analysis": {
-        "relevance": 41,
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "RED BULL DANCE YOUR STYLE WORLD FINAL 2027 IS COMING TO LONDON’S COPPER BOX ARENA! - vergemagazine.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUlZejcxMXYzOUN6ZDctaXRaRnBUNUJHa1hqbUs4b1ZWS2tGUXNteVpJZmxvazZWb05ndWZOX29FUFdrSDhyWjBVQkUybkczVTlsX3JuWEMtdzZMV1p3Zm9NMkw0aHNnYnFxbVRSb1dNaDhYQzFrT3NiXzdkR0JGNi02eGVfMDMxaGlPOWtpTW96N1pFZXFLekZjQlFnd0R3Y1lHTE02aU1QMkF5RGc?oc=5",
+      "content": "RED BULL DANCE YOUR STYLE WORLD FINAL 2027 IS COMING TO LONDON’S COPPER BOX ARENA! &nbsp;&nbsp; vergemagazine.co.uk",
+      "publishedAt": "2026-11-30T14:45:02.000Z",
+      "collectedAt": "2026-11-30T19:27:57.200Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "DANCE_WORLD": [
+            "world final"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpZ2ZidnY5",
+      "source": "Google News — dance children development",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.8,
+      "title": "A bilingual dance party - Aspen Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzJ6cm00cnFvN2VBM1dGdFRLSGpyNFRZRFota3VCT2JHRk1MU0c3aFJ3TXNuUTB6REJtSkg5eHVoMGw5OUVJalVEMTNKREttZ3BNRG9YM3d6YmJLZ1BYMjNYOERMU1I3STlKZVNaMU1SNHNCTWJCWnBXazVUV2R1UHlmNjF6THpXelE?oc=5",
+      "content": "A bilingual dance party &nbsp;&nbsp; Aspen Daily News",
+      "publishedAt": "2026-11-30T09:59:08.000Z",
+      "collectedAt": "2026-11-30T19:27:56.811Z",
+      "analysis": {
+        "relevance": 36,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance",
-            "championship"
+            "dance"
           ],
           "CONTENT_SIGNAL": [
             "new"
@@ -135,15 +199,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvd2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWluYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Irish dance production brings ‘A Celtic Christmas’ to Phoenix - Your Valley",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNajN3dWtMLXlVM081Z1dUOVk5QWxtd3N5cE11VUotdmtsU0wtM3piTWNuLVNVcXZGXzI5RWktTERQYlFJVlZnekV6cjM4SzN5YlluSzFwN1Vfdi1tZ0xwU3JhLXdrUzBOaTVEMzhGZEpjN0p4SGo0c2EycER4QWJHOGtWa3hhUUxpRWZ0NzlhcGNtZUF5V1U5TWZMTlZlN0xtLVZn?oc=5",
-      "content": "Irish dance production brings ‘A Celtic Christmas’ to Phoenix &nbsp;&nbsp; Your Valley",
-      "publishedAt": "2026-11-28T17:00:00.000Z",
-      "collectedAt": "2026-11-29T15:41:09.370Z",
+      "title": "AASCF Awards 29 Bids to the 2027 Cheerleading and Dance Worlds - Cheer Daily",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmd1dkpZMXpXVUtHazhic3F4VmVyOHFrX1NxTG8tWXZHS1pVTXB6Nkw0bi1YeXJLWVJoOGxOU2VJbC1PSEJZY1ZxS3ZyMWo5TXpUZXNQdXBtUGFpWVJVblQxNEdfRWNIYUprTEg5czlqeUhxNXVNYmQ0aV94cmQ0M2xqSTVLVmZNbTc5bmF4TU9PcmJ1Ukx1U3RpcEo?oc=5",
+      "content": "AASCF Awards 29 Bids to the 2027 Cheerleading and Dance Worlds &nbsp;&nbsp; Cheer Daily",
+      "publishedAt": "2026-11-30T06:03:18.000Z",
+      "collectedAt": "2026-11-30T19:27:57.200Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -163,15 +227,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWltYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2pidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Wales Routs Japan 40-10 to Take Ninth in Nations Championship - Daily Voice Of Asia",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0IwYjV6a0NZM2U1SGJLbm1ndGZXT0tpTF9uemttdF81VkNvck9ObU44QkZTUnJLOXBjV1RKOG53QnhJZkl1VHlPZkw2MFVjLThBMVhydVp6ZFFPUVIxcW9nZnJMUFl3Zk0zUW5UXzNhSTRKMXR2U05iR2NiZ01XS2tUbGpHam5WNC1vWE16ZWpfazlaSXg1aQ?oc=5",
-      "content": "Wales Routs Japan 40-10 to Take Ninth in Nations Championship &nbsp;&nbsp; Daily Voice Of Asia",
-      "publishedAt": "2026-11-29T03:59:57.000Z",
-      "collectedAt": "2026-11-29T15:41:09.371Z",
+      "title": "How Gukesh became his worst enemy, blundered, and lost his first World Chess Championship game against Si - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQnJoYVNoVnlHbnZpalRaOEpfTUVxNDRHRzlCTW1TU1V6TDZLakdTME5MMFlRcWZnNHdaVGlDc2x2ZEFmamxvRmdFc2NpNVpuODVuM3hLM1lTZmR1LW1sZGxmc0xmX2xGbTAxdWo5THhaU1FfWjRvalR2Z1hXWEVpZjF1ak1pelpBXzE0d0lQNFV5STJVNjZhbkhfSllZWDQ5TFlOVTlOZEtzQXZkT19yNVNmVWFfSzdYRXZJTEZFUXNhZEJZajd2dHJyVGFNTnV0QzZIeWZEXzdicnpxaHJXb2dIRHdqa1BmbFlpdWlFQjVURlhiVkh2ZjhGc09yNlJYSFRLcVZtQjFTOS1abWp6UzhB0gGXAkFVX3lxTE1zcWtncU1ibXpvbjVjSG51VUJGWWVfa3g1YWhQcnN5V1pPc0gzRUN4VkF5TUI4Um9iM3h0VDh0RlVJcmEtbmpEeGYtdUNtemdaN1hycF9kNnQ4VmVsWlJZc0xyWGUtX181WW00QWRRek9yUkNDYVAxQVRzUVNlTFE1VERDUk5FeFJuU25Uc3U3eDZsRmNaT0I0WHNpcUI3b2VzQ0ViRjRLQ3hKTVl6N1pZRTJkX1dST2c4UWFNWFlkZFQxSUpLQ2hGUGRqalJaYzdWeTRFSzdPU1M4dUZyZl9QZHgza25iaEtPRVdhTE4tV0gyZUtpRkJmenluR0VQTFk5cmFxNzctM2QyQ0FZSkNXVkh0eW5uaw?oc=5",
+      "content": "How Gukesh became his worst enemy, blundered, and lost his first World Chess Championship game against Si &nbsp;&nbsp; The Times of India",
+      "publishedAt": "2026-11-30T01:51:00.000Z",
+      "collectedAt": "2026-11-30T19:27:57.200Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -191,43 +255,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4ZWZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Luke Humphries joins the big name casualties in Players Championship Finals - Hillingdon Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUmJOenJfdkRueWhiR25PU3hSQk95dWFIUTE0WVlqNGdEcThlYlM2ZzhSbERhVXNzZVNwMzZ3cHFEUmtiZV9pT2Q0UUg4VXdtRmRVZEtNZkp2WG5BYkh6NkxpV1BNU2E0anBtZFJfQ1dXYm5EdUFoSHpxMlpnRGN3Z01tam5DbzdWRzBPQk5PR19WUTg1NE1Jd01jeHg4cnR5S2s1TEZUcWdhckxfOThiSUVFVS1fblZWUnZlRGo0N1pKNng1RUE?oc=5",
-      "content": "Luke Humphries joins the big name casualties in Players Championship Finals &nbsp;&nbsp; Hillingdon Times",
-      "publishedAt": "2026-11-28T22:13:41.000Z",
-      "collectedAt": "2026-11-29T15:41:09.371Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwd2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "No breakthrough yet in World chess championship match - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFpEdzlyOFVQT3RjVHNNVm5zOEhRZmhCeHpxdngxZzMyZG9sMTBJZWYwQmwxQW43dkR6TDdjMlFQb3Z1SHdyTG5MeTEzZnd6TklqZHJpbmZmTGhFU2JSSEh4X0lfU29wb0RhN1BuN0Vyb05xcVBTTVhGZ2dNd0hnb28yR1NaNkdkUFJZLXZCMWdENFA4c3YxSXg4bnE5bTFES1VoZHN0NNIBrgFBVV95cUxNWThLNDhMREZEX0w3TXRHOHE1UkZZZV95NjRueUxZbjhKUmUxa3o0dHRwSFZxb2lWU2lmWkhudWRGaG5NNjNSTmVpTHdveGpldDVYYlVTUEZmMHpRZ1paQm9iQ0p1Nk9uRGI5eVh6eUdPQ0tVRmFST2RUaThibTZOU25QQ1dTdDZPZ0dBSi1mT3cyeU9tVXhaRkpDQ2VLRjRWQnVhVjVNVDdjdXFleXc?oc=5",
-      "content": "No breakthrough yet in World chess championship match &nbsp;&nbsp; The Hindu",
-      "publishedAt": "2026-11-28T19:22:10.000Z",
-      "collectedAt": "2026-11-29T15:41:09.371Z",
+      "title": "PDC Schedules 2027 World Darts Championship Draw for November 23 - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lVlU3YlhNRGF0VVhXOFdVRlR2M2d6Y2NGbnlpcnRTVm9hTG9XWnM3S0VIUnY0OTU5MnpnbHlwb0w1OFo5bU1VbGh6ZGttWUI5UkJzT2Y1OTR3S0Fn?oc=5",
+      "content": "PDC Schedules 2027 World Darts Championship Draw for November 23 &nbsp;&nbsp; Demokratis.co.id",
+      "publishedAt": "2026-11-30T19:12:00.000Z",
+      "collectedAt": "2026-11-30T19:27:57.200Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
