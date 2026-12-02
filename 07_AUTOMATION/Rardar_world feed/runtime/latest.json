@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-11-30T19:27:57.963Z",
+  "runAt": "2026-12-02T02:58:07.518Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -16,210 +16,154 @@
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
     "rawFacts": 36,
-    "uniqueFacts": 26,
-    "duplicatesRemoved": 10,
-    "classifiedFacts": 26,
-    "relevantSignals": 7,
-    "durationMs": 2062
+    "uniqueFacts": 18,
+    "duplicatesRemoved": 18,
+    "classifiedFacts": 18,
+    "relevantSignals": 5,
+    "durationMs": 2264
   },
   "distribution": {
-    "DANCE_WORLD": 2,
-    "CORE_DANCE": 5
+    "LOCAL_DANCE": 2,
+    "LOCAL_ECOSYSTEM": 1,
+    "CORE_DANCE": 2
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 295,
+      "durationMs": 381,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 3,
-      "durationMs": 275,
+      "count": 4,
+      "durationMs": 328,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 2,
-      "durationMs": 338,
+      "durationMs": 385,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 390,
+      "durationMs": 463,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
       "count": 15,
-      "durationMs": 389,
+      "durationMs": 377,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
-      "count": 1,
-      "durationMs": 370,
+      "count": 0,
+      "durationMs": 323,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5ZWZ2eDNs",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzd2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
       "sourceWeight": 0.9,
-      "title": "Cavaliers Competing at Short Course World Championships in Beijing - Virginia Sports",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1ZGthTDZfbktTRm9ra3l2NzB0Yy1oMi1sMzlfdk90dWJsSGVORU9HVzhlV1BTaEtxNmR3eGZCdUdYODlGQlNrTlpFcFdHMDBIRjZoV2Z2M29kemZVUXN4cw?oc=5",
-      "content": "Cavaliers Competing at Short Course World Championships in Beijing &nbsp;&nbsp; Virginia Sports",
-      "publishedAt": "2026-11-30T14:31:13.000Z",
-      "collectedAt": "2026-11-30T19:27:57.200Z",
+      "title": "Электрощелкунчик в Челябинске | Новый год Щелкунчик | Театр современного танца - Урал-пресс-информ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSEcxODlEelVfTG9KQTFFM09lRVZyQW5PdzhCRmE1bmhmbm1fSklWWUlkTWg0Qlpqbm0xTVEya25MRllFd2d6empVXzMtcmNKZ0wxV3BZeEJ6elc2S1M5RkRDTVhVdDVmMER3eV9vcngwRTZ3UkdhbVIwN08xUEpidkp3ai02ZTdWWFR3SmQ2OTFuU3VZaHgwbmNSOGxtRkM4cV9TR3Rfa2Z3Y2NKWFdDdUVNMA?oc=5",
+      "content": "Электрощелкунчик в Челябинске | Новый год Щелкунчик | Театр современного танца &nbsp;&nbsp; Урал-пресс-информ",
+      "publishedAt": "2026-12-01T12:51:35.000Z",
+      "collectedAt": "2026-12-02T02:58:05.966Z",
       "analysis": {
-        "relevance": 100,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "DANCE_WORLD",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ],
-          "DANCE_WORLD": [
-            "world championship"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrYWZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Where to watch World Short Course Swimming Championships: Schedule, times, channels, live streams for 2026 - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWQ4cmM2QXdvWjJ4SjMzblJjcTV5bXhrU1h5cFVkSXRRVXhSTEh2QmVmUWdYam5NR3Y2NlFaTGlzRUZxVHVnTEMtdzNXcVJhS283dXdfdS1rUndKM01yS3lUajBtTGtwcW9jRnVaWndubGlNdVV5azBDb2t2VHNKc2VpaUZ3ZlY3YkwtQWpxRGc?oc=5",
-      "content": "Where to watch World Short Course Swimming Championships: Schedule, times, channels, live streams for 2026 &nbsp;&nbsp; Yahoo Sports",
-      "publishedAt": "2026-11-30T15:45:45.000Z",
-      "collectedAt": "2026-11-30T19:27:57.200Z",
-      "analysis": {
-        "relevance": 72,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyZ2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "RED BULL DANCE YOUR STYLE WORLD FINAL 2027 IS COMING TO LONDON’S COPPER BOX ARENA! - vergemagazine.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUlZejcxMXYzOUN6ZDctaXRaRnBUNUJHa1hqbUs4b1ZWS2tGUXNteVpJZmxvazZWb05ndWZOX29FUFdrSDhyWjBVQkUybkczVTlsX3JuWEMtdzZMV1p3Zm9NMkw0aHNnYnFxbVRSb1dNaDhYQzFrT3NiXzdkR0JGNi02eGVfMDMxaGlPOWtpTW96N1pFZXFLekZjQlFnd0R3Y1lHTE02aU1QMkF5RGc?oc=5",
-      "content": "RED BULL DANCE YOUR STYLE WORLD FINAL 2027 IS COMING TO LONDON’S COPPER BOX ARENA! &nbsp;&nbsp; vergemagazine.co.uk",
-      "publishedAt": "2026-11-30T14:45:02.000Z",
-      "collectedAt": "2026-11-30T19:27:57.200Z",
-      "analysis": {
-        "relevance": 68,
+        "relevance": 63,
         "relevanceLevel": "MEDIUM",
-        "primaryCategory": "DANCE_WORLD",
+        "primaryCategory": "LOCAL_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance"
+            "танц"
           ],
-          "DANCE_WORLD": [
-            "world final"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpZ2ZidnY5",
-      "source": "Google News — dance children development",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.8,
-      "title": "A bilingual dance party - Aspen Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzJ6cm00cnFvN2VBM1dGdFRLSGpyNFRZRFota3VCT2JHRk1MU0c3aFJ3TXNuUTB6REJtSkg5eHVoMGw5OUVJalVEMTNKREttZ3BNRG9YM3d6YmJLZ1BYMjNYOERMU1I3STlKZVNaMU1SNHNCTWJCWnBXazVUV2R1UHlmNjF6THpXelE?oc=5",
-      "content": "A bilingual dance party &nbsp;&nbsp; Aspen Daily News",
-      "publishedAt": "2026-11-30T09:59:08.000Z",
-      "collectedAt": "2026-11-30T19:27:56.811Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance"
+          "LOCAL_ECOSYSTEM": [
+            "танц"
           ],
           "CONTENT_SIGNAL": [
-            "new"
+            "нов"
           ]
         },
         "context": {
-          "local": false,
-          "russia": false,
-          "global": true
+          "local": true,
+          "russia": true,
+          "global": false
         },
         "isFact": true,
         "confidence": 0.8
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWluYWZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
       "sourceWeight": 0.9,
-      "title": "AASCF Awards 29 Bids to the 2027 Cheerleading and Dance Worlds - Cheer Daily",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmd1dkpZMXpXVUtHazhic3F4VmVyOHFrX1NxTG8tWXZHS1pVTXB6Nkw0bi1YeXJLWVJoOGxOU2VJbC1PSEJZY1ZxS3ZyMWo5TXpUZXNQdXBtUGFpWVJVblQxNEdfRWNIYUprTEg5czlqeUhxNXVNYmQ0aV94cmQ0M2xqSTVLVmZNbTc5bmF4TU9PcmJ1Ukx1U3RpcEo?oc=5",
-      "content": "AASCF Awards 29 Bids to the 2027 Cheerleading and Dance Worlds &nbsp;&nbsp; Cheer Daily",
-      "publishedAt": "2026-11-30T06:03:18.000Z",
-      "collectedAt": "2026-11-30T19:27:57.200Z",
+      "title": "Танцы, родные языки и шашечный турнир: межнациональный фестиваль прошёл в Биробиджане - prospect.com.ru",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmxmT3hzbE5QczJtdUdieFc4OUUyTnpQeklGZ29wVm9xRFdDZmdrNFNlS0NRZHYxTzJxUk9TNlR0SW8yT3o2X3hoWkExZENIYkcxeG5qSmlBNl8xWmRGWTg2cVpJVUtLdTVJVnE1UDFCMS1TRDRrUHBMRGtMTFR5dlAwSzNQVUI3VjVpMGRGRldpVlJ4R0N5Rm5NOE05QVpLSTRfUGhUemNwSEVjMzBKWkxMRGc5RW5MbjktWnR5Y25QTUp0M1lWZ3BR?oc=5",
+      "content": "Танцы, родные языки и шашечный турнир: межнациональный фестиваль прошёл в Биробиджане &nbsp;&nbsp; prospect.com.ru",
+      "publishedAt": "2026-12-01T23:50:47.000Z",
+      "collectedAt": "2026-12-02T02:58:05.966Z",
       "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance"
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "фестиваль",
+            "танц"
           ]
         },
         "context": {
-          "local": false,
-          "russia": false,
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxd2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Четверо курсантов из Костромы отправятся в Москву на Международный Кремлевский кадетский бал - TOP24 • Кострома",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTnlncjA0eUpETGUxZ1VTLWwzQ1pGNjVGOG1OaUY3Z2hBRE1jN3Bfb0FSWWNTT2RZcEc4OFE4R2VhM09sTXdqU1hPOEoxX1VRSVUtOUFiZkNxbXZpTF8tQkZzcXBoeVh3VXJKTkFGdDF3SjMta09jdTh2TEFXRWE0VUc2QmpnRm45TWNYQWY3Q2NhZkZjR3MtS1NyTk1GcXctMUZPY3RiWU5RVWkyR2tRTlhXdmt1NWtJbDNITU1zSUlMRmxocjhXby1iZnVXcVM3UHVXUkNEbw?oc=5",
+      "content": "Четверо курсантов из Костромы отправятся в Москву на Международный Кремлевский кадетский бал &nbsp;&nbsp; TOP24 • Кострома",
+      "publishedAt": "2026-12-01T12:01:22.000Z",
+      "collectedAt": "2026-12-02T02:58:05.966Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "детск"
+          ],
+          "DANCE_WORLD": [
+            "международн",
+            "международ"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
           "global": true
         },
         "isFact": true,
@@ -227,15 +171,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2pidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2d2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "How Gukesh became his worst enemy, blundered, and lost his first World Chess Championship game against Si - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQnJoYVNoVnlHbnZpalRaOEpfTUVxNDRHRzlCTW1TU1V6TDZLakdTME5MMFlRcWZnNHdaVGlDc2x2ZEFmamxvRmdFc2NpNVpuODVuM3hLM1lTZmR1LW1sZGxmc0xmX2xGbTAxdWo5THhaU1FfWjRvalR2Z1hXWEVpZjF1ak1pelpBXzE0d0lQNFV5STJVNjZhbkhfSllZWDQ5TFlOVTlOZEtzQXZkT19yNVNmVWFfSzdYRXZJTEZFUXNhZEJZajd2dHJyVGFNTnV0QzZIeWZEXzdicnpxaHJXb2dIRHdqa1BmbFlpdWlFQjVURlhiVkh2ZjhGc09yNlJYSFRLcVZtQjFTOS1abWp6UzhB0gGXAkFVX3lxTE1zcWtncU1ibXpvbjVjSG51VUJGWWVfa3g1YWhQcnN5V1pPc0gzRUN4VkF5TUI4Um9iM3h0VDh0RlVJcmEtbmpEeGYtdUNtemdaN1hycF9kNnQ4VmVsWlJZc0xyWGUtX181WW00QWRRek9yUkNDYVAxQVRzUVNlTFE1VERDUk5FeFJuU25Uc3U3eDZsRmNaT0I0WHNpcUI3b2VzQ0ViRjRLQ3hKTVl6N1pZRTJkX1dST2c4UWFNWFlkZFQxSUpLQ2hGUGRqalJaYzdWeTRFSzdPU1M4dUZyZl9QZHgza25iaEtPRVdhTE4tV0gyZUtpRkJmenluR0VQTFk5cmFxNzctM2QyQ0FZSkNXVkh0eW5uaw?oc=5",
-      "content": "How Gukesh became his worst enemy, blundered, and lost his first World Chess Championship game against Si &nbsp;&nbsp; The Times of India",
-      "publishedAt": "2026-11-30T01:51:00.000Z",
-      "collectedAt": "2026-11-30T19:27:57.200Z",
+      "title": "UNC Charlotte Mascot Norm the Niner Qualifies for First National Mascot Championship - Country 103.7",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGxHRXRTSHFSbFZIYUo1Vko0a1QwY2gwT2VURW1jSDRhMGp0a0lYM0ZMOTN3QWlVbFFwN2NJQVE3Q0xyZmtnY1c2VjhkdURhTHJmWnJBdFdrRmR5bGtURXdlM21xc1A5X0dIdkFoTElPNHI1SjZxYVpsd3JwYWtuNWpkZmtOeEU5dWg1S2Q1RUw3RXk2R2hrRUZlOXhvUEJudTEwdE5WQ0diSGN6RXMzbFdSQ2pMc29xbkJOcTdfaw?oc=5",
+      "content": "UNC Charlotte Mascot Norm the Niner Qualifies for First National Mascot Championship &nbsp;&nbsp; Country 103.7",
+      "publishedAt": "2026-12-01T19:59:52.000Z",
+      "collectedAt": "2026-12-02T02:58:06.815Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -255,15 +199,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4ZWZ2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxZ2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "PDC Schedules 2027 World Darts Championship Draw for November 23 - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lVlU3YlhNRGF0VVhXOFdVRlR2M2d6Y2NGbnlpcnRTVm9hTG9XWnM3S0VIUnY0OTU5MnpnbHlwb0w1OFo5bU1VbGh6ZGttWUI5UkJzT2Y1OTR3S0Fn?oc=5",
-      "content": "PDC Schedules 2027 World Darts Championship Draw for November 23 &nbsp;&nbsp; Demokratis.co.id",
-      "publishedAt": "2026-11-30T19:12:00.000Z",
-      "collectedAt": "2026-11-30T19:27:57.200Z",
+      "title": "World Aquatics Swimming Championships (25m) 2026: Can Léon Marchand repeat his Paris 2024 four-gold feat in Beijing? - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRGFCN3NZNU1LS1JvZnNLdU10MkEyWTZzdGl0Y1QtSWVnUWFsZEFGeWlZUGh0X3AwdjgtS1hXbVNYbkNFemtadGg2RVZlQWNrTmZXWXVTT3pjS1hLWGVHeVM4T2tXcll0cTl6QUc0ZVRmNkNrZy1HMjg5UnltdVNGam54NGlDbjJ2NlNQZ0ptZmZ1MG5mU2R5VUI5d0M0bXhRRXVaekR0NThYdw?oc=5",
+      "content": "World Aquatics Swimming Championships (25m) 2026: Can Léon Marchand repeat his Paris 2024 four-gold feat in Beijing? &nbsp;&nbsp; Olympics",
+      "publishedAt": "2026-12-01T12:15:00.000Z",
+      "collectedAt": "2026-12-02T02:58:06.815Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",

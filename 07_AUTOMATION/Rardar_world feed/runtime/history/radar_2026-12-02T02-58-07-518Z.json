@@ -1,0 +1,230 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-02T02:58:07.518Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 36,
+    "uniqueFacts": 18,
+    "duplicatesRemoved": 18,
+    "classifiedFacts": 18,
+    "relevantSignals": 5,
+    "durationMs": 2264
+  },
+  "distribution": {
+    "LOCAL_DANCE": 2,
+    "LOCAL_ECOSYSTEM": 1,
+    "CORE_DANCE": 2
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 381,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 4,
+      "durationMs": 328,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 2,
+      "durationMs": 385,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 463,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 377,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 323,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzd2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Электрощелкунчик в Челябинске | Новый год Щелкунчик | Театр современного танца - Урал-пресс-информ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSEcxODlEelVfTG9KQTFFM09lRVZyQW5PdzhCRmE1bmhmbm1fSklWWUlkTWg0Qlpqbm0xTVEya25MRllFd2d6empVXzMtcmNKZ0wxV3BZeEJ6elc2S1M5RkRDTVhVdDVmMER3eV9vcngwRTZ3UkdhbVIwN08xUEpidkp3ai02ZTdWWFR3SmQ2OTFuU3VZaHgwbmNSOGxtRkM4cV9TR3Rfa2Z3Y2NKWFdDdUVNMA?oc=5",
+      "content": "Электрощелкунчик в Челябинске | Новый год Щелкунчик | Театр современного танца &nbsp;&nbsp; Урал-пресс-информ",
+      "publishedAt": "2026-12-01T12:51:35.000Z",
+      "collectedAt": "2026-12-02T02:58:05.966Z",
+      "analysis": {
+        "relevance": 63,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Танцы, родные языки и шашечный турнир: межнациональный фестиваль прошёл в Биробиджане - prospect.com.ru",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmxmT3hzbE5QczJtdUdieFc4OUUyTnpQeklGZ29wVm9xRFdDZmdrNFNlS0NRZHYxTzJxUk9TNlR0SW8yT3o2X3hoWkExZENIYkcxeG5qSmlBNl8xWmRGWTg2cVpJVUtLdTVJVnE1UDFCMS1TRDRrUHBMRGtMTFR5dlAwSzNQVUI3VjVpMGRGRldpVlJ4R0N5Rm5NOE05QVpLSTRfUGhUemNwSEVjMzBKWkxMRGc5RW5MbjktWnR5Y25QTUp0M1lWZ3BR?oc=5",
+      "content": "Танцы, родные языки и шашечный турнир: межнациональный фестиваль прошёл в Биробиджане &nbsp;&nbsp; prospect.com.ru",
+      "publishedAt": "2026-12-01T23:50:47.000Z",
+      "collectedAt": "2026-12-02T02:58:05.966Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "фестиваль",
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxd2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Четверо курсантов из Костромы отправятся в Москву на Международный Кремлевский кадетский бал - TOP24 • Кострома",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTnlncjA0eUpETGUxZ1VTLWwzQ1pGNjVGOG1OaUY3Z2hBRE1jN3Bfb0FSWWNTT2RZcEc4OFE4R2VhM09sTXdqU1hPOEoxX1VRSVUtOUFiZkNxbXZpTF8tQkZzcXBoeVh3VXJKTkFGdDF3SjMta09jdTh2TEFXRWE0VUc2QmpnRm45TWNYQWY3Q2NhZkZjR3MtS1NyTk1GcXctMUZPY3RiWU5RVWkyR2tRTlhXdmt1NWtJbDNITU1zSUlMRmxocjhXby1iZnVXcVM3UHVXUkNEbw?oc=5",
+      "content": "Четверо курсантов из Костромы отправятся в Москву на Международный Кремлевский кадетский бал &nbsp;&nbsp; TOP24 • Кострома",
+      "publishedAt": "2026-12-01T12:01:22.000Z",
+      "collectedAt": "2026-12-02T02:58:05.966Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "детск"
+          ],
+          "DANCE_WORLD": [
+            "международн",
+            "международ"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "UNC Charlotte Mascot Norm the Niner Qualifies for First National Mascot Championship - Country 103.7",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGxHRXRTSHFSbFZIYUo1Vko0a1QwY2gwT2VURW1jSDRhMGp0a0lYM0ZMOTN3QWlVbFFwN2NJQVE3Q0xyZmtnY1c2VjhkdURhTHJmWnJBdFdrRmR5bGtURXdlM21xc1A5X0dIdkFoTElPNHI1SjZxYVpsd3JwYWtuNWpkZmtOeEU5dWg1S2Q1RUw3RXk2R2hrRUZlOXhvUEJudTEwdE5WQ0diSGN6RXMzbFdSQ2pMc29xbkJOcTdfaw?oc=5",
+      "content": "UNC Charlotte Mascot Norm the Niner Qualifies for First National Mascot Championship &nbsp;&nbsp; Country 103.7",
+      "publishedAt": "2026-12-01T19:59:52.000Z",
+      "collectedAt": "2026-12-02T02:58:06.815Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Aquatics Swimming Championships (25m) 2026: Can Léon Marchand repeat his Paris 2024 four-gold feat in Beijing? - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRGFCN3NZNU1LS1JvZnNLdU10MkEyWTZzdGl0Y1QtSWVnUWFsZEFGeWlZUGh0X3AwdjgtS1hXbVNYbkNFemtadGg2RVZlQWNrTmZXWXVTT3pjS1hLWGVHeVM4T2tXcll0cTl6QUc0ZVRmNkNrZy1HMjg5UnltdVNGam54NGlDbjJ2NlNQZ0ptZmZ1MG5mU2R5VUI5d0M0bXhRRXVaekR0NThYdw?oc=5",
+      "content": "World Aquatics Swimming Championships (25m) 2026: Can Léon Marchand repeat his Paris 2024 four-gold feat in Beijing? &nbsp;&nbsp; Olympics",
+      "publishedAt": "2026-12-01T12:15:00.000Z",
+      "collectedAt": "2026-12-02T02:58:06.815Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
