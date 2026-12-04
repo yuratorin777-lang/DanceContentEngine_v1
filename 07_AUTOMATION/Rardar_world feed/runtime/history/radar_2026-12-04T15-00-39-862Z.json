@@ -1,0 +1,224 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-04T15:00:39.862Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 29,
+    "uniqueFacts": 20,
+    "duplicatesRemoved": 9,
+    "classifiedFacts": 20,
+    "relevantSignals": 5,
+    "durationMs": 1647
+  },
+  "distribution": {
+    "CORE_DANCE": 4,
+    "DANCE_WORLD": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 244,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 3,
+      "durationMs": 263,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 238,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 411,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 11,
+      "durationMs": 269,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 216,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Where to watch World Spirit Federation Grand Nationals: Schedule, channel, live stream for 2026 WSF competition - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcHV4ZG1SVHllbk40UU94VUxWLXAwV1FENW96NHEzS1BjWGxNTEItU1ItdURJcnpKSm9qOThpWW5vWDZpajltZDFfcE5SZFM0cG9WRG12TmlqOHFqZEpYSW8tQzJ0NHJ1SnNkLUVFUVlHYjZiaFU4MG5wdGJsRDNEUzQ2R0ZSQnNQYmwta0RxTXJWYnZlY0RtS2FLYUVpOHlp?oc=5",
+      "content": "Where to watch World Spirit Federation Grand Nationals: Schedule, channel, live stream for 2026 WSF competition &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-12-04T06:30:00.000Z",
+      "collectedAt": "2026-12-04T15:00:39.374Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "competition"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "FROM DUT TO THE WORLD STAGE: NONHLANHLA MBATHA’S DANCESPORT JOURNEY - Durban University of Technology",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdC1iUkIxU1RfMmJlWmxVZjlrNGduOXczQUpJYlZnUDNkR1hYbzkzazBfWnZRbUNacEVhOEZ4RVNjV0VXbmVXLWhqVDRkYm9ZZFNaSW1tdmJFN0dSUGQzQnJoU2RVVU5EdjVnMEZpRm1VOWd3TjhfTGFWZGRNOG1nR25tdHlDTzR6R3U1OWV4NmpfUQ?oc=5",
+      "content": "FROM DUT TO THE WORLD STAGE: NONHLANHLA MBATHA’S DANCESPORT JOURNEY &nbsp;&nbsp; Durban University of Technology",
+      "publishedAt": "2026-12-04T05:33:57.000Z",
+      "collectedAt": "2026-12-04T15:00:39.375Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk4d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Davidson County jujitsu fighter captures world championship on a torn ACL - Lexington Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOLVRYa0NBRWF5THFpM0E5b2c1VVVNanZRQjYtZTBMOHZiZDluY1FfVGMzbHZHZVk5YkZKSkVpS1VCTDRQQzlkaVRYUVpQN0FBWENZX25PcE9CTWtDZ3B1cmRkVWxqamE4NlpLaUZjZ2JtNkdLdDNOMTh2Tk9xN1dsNVAwVWZxaUMzbWdpZThiVkpYeHNWcW1RNlRndlRjOW93N0p2bUJkMUhQcVBnSGU5b0Nha2NmM2pRNmMyYUswYTJlODAwc1ZKTWx0dWhkQlNQbHdPRmJidlpjaDd3dU9IZ2ZmbXM5YzF2V2Etbnc4dHQ5Y0k?oc=5",
+      "content": "Davidson County jujitsu fighter captures world championship on a torn ACL &nbsp;&nbsp; Lexington Dispatch",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "collectedAt": "2026-12-04T15:00:39.375Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWllMGZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Knoxville Dance Team Competing at State Today - KNIA - KRLS",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QRGNWQXRfQ0RUMFNoSjRnV1dxeWNsbVZwYm03aHc1MWFobDVPZ3U5RzVOVmZ4NFJTVElFMjY1bW1wZC11c0lDZGFLMUZ5MHNXWnB2T1NZNVU2MU1xaVR4aXJKZU1tUXAxeFRkZm40MXNHM094ejVXWmJ5UQ?oc=5",
+      "content": "Knoxville Dance Team Competing at State Today &nbsp;&nbsp; KNIA - KRLS",
+      "publishedAt": "2026-12-04T11:03:24.000Z",
+      "collectedAt": "2026-12-04T15:00:39.374Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Chevalier Crowned Mid-Atlantic Irish Dance Champion - MyVeronaNJ",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXp1aTVOcDAtcFA3S1YwTHo3M2Zoa1lUcDJTbE92a0E1RTJzck8xYlJKR3JSSXBHekszNFoxWll5QW1LbVdvWlNiRU01Q3RIcnFKZ0EyanJFZ3RrbTRYelFkYzh4dEdZRHFGOHk1SUJxWHNQSm5KOERuRGtuQk1jajZ5WVNjUXUyTXZhZjRfNA?oc=5",
+      "content": "Chevalier Crowned Mid-Atlantic Irish Dance Champion &nbsp;&nbsp; MyVeronaNJ",
+      "publishedAt": "2026-12-03T22:42:44.000Z",
+      "collectedAt": "2026-12-04T15:00:39.374Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}

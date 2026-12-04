@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-03T07:45:40.814Z",
+  "runAt": "2026-12-04T15:00:39.862Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,32 +15,30 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 34,
-    "uniqueFacts": 23,
-    "duplicatesRemoved": 11,
-    "classifiedFacts": 23,
-    "relevantSignals": 7,
-    "durationMs": 1636
+    "rawFacts": 29,
+    "uniqueFacts": 20,
+    "duplicatesRemoved": 9,
+    "classifiedFacts": 20,
+    "relevantSignals": 5,
+    "durationMs": 1647
   },
   "distribution": {
     "CORE_DANCE": 4,
-    "DANCE_WORLD": 1,
-    "LOCAL_DANCE": 1,
-    "ADJACENT_DOMAIN": 1
+    "DANCE_WORLD": 1
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 213,
+      "durationMs": 244,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 4,
-      "durationMs": 292,
+      "count": 3,
+      "durationMs": 263,
       "error": null
     },
     {
@@ -54,43 +52,42 @@
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 306,
+      "durationMs": 411,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 15,
-      "durationMs": 314,
+      "count": 11,
+      "durationMs": 269,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
       "count": 0,
-      "durationMs": 268,
+      "durationMs": 216,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "PARIS HOSTS THE BEST BREAKERS AND HIP-HOP FREESTYLE DANCERS ON EARTH, AND YOU CAN WATCH ON THE PANAM SPORTS CHANNEL - Panam Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ3I3ZGd0NTl6SWNoZ2x6S3pPVlk3TzJmblZuM1MzSlJZbm1nRUtSNUtqU1FPX3VaRXlqN1VzXzdEdG15bWZlRmY5c1NVNjRDUDJVN2xEMXNuSHQzWHZHNmV4N3U1aE9Dc2k5dm9abVBfRFQtUTN5ZXRJWTlzVzBVYVZRSjNDVnJrcXU4ZUpkOW14VFRVeWVvTDNwNkJQOUN2QXZidmx2bzVGb0hEZTRvZ2JoX2xzdklleXNfMl9tRGhVZEs4SlRwU2U5djVrUkYwWjBoaHV4ejNONnlPTzU2eG5iY01JU2oxb3RfV01B?oc=5",
-      "content": "PARIS HOSTS THE BEST BREAKERS AND HIP-HOP FREESTYLE DANCERS ON EARTH, AND YOU CAN WATCH ON THE PANAM SPORTS CHANNEL &nbsp;&nbsp; Panam Sports",
-      "publishedAt": "2026-12-02T16:31:01.000Z",
-      "collectedAt": "2026-12-03T07:45:40.229Z",
+      "title": "Where to watch World Spirit Federation Grand Nationals: Schedule, channel, live stream for 2026 WSF competition - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcHV4ZG1SVHllbk40UU94VUxWLXAwV1FENW96NHEzS1BjWGxNTEItU1ItdURJcnpKSm9qOThpWW5vWDZpajltZDFfcE5SZFM0cG9WRG12TmlqOHFqZEpYSW8tQzJ0NHJ1SnNkLUVFUVlHYjZiaFU4MG5wdGJsRDNEUzQ2R0ZSQnNQYmwta0RxTXJWYnZlY0RtS2FLYUVpOHlp?oc=5",
+      "content": "Where to watch World Spirit Federation Grand Nationals: Schedule, channel, live stream for 2026 WSF competition &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-12-04T06:30:00.000Z",
+      "collectedAt": "2026-12-04T15:00:39.374Z",
       "analysis": {
         "relevance": 72,
         "relevanceLevel": "HIGH",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance",
-            "hip-hop"
+            "competition"
           ],
           "ACTIVITY_CONTEXT": [
             "sport"
@@ -106,15 +103,46 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Muirkirk darts star Cameron Menzies learns first World Championship opponent - Cumnock Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaWJMcnJsaHpod1F3Y2Rpd21IRk1sSFc1VTdDeUhQZjNSRUZhQS1qREdJeWpQTEJPTkxOMHJXU2FTUU01WUdCVEpUWWdhY0hSeGNISmJleHl2a2VxdEZodWRzUW5ScUJSR2pUX2Y4WkFJU0wxN2E4TmRyWUdLb2dZZkozYkVUWTBTMjl5Uk9vQkU3MFY2YWxHdEp2QnFTX2N1TmM2N05rbG8?oc=5",
-      "content": "Muirkirk darts star Cameron Menzies learns first World Championship opponent &nbsp;&nbsp; Cumnock Chronicle",
-      "publishedAt": "2026-12-02T11:46:21.000Z",
-      "collectedAt": "2026-12-03T07:45:40.229Z",
+      "title": "FROM DUT TO THE WORLD STAGE: NONHLANHLA MBATHA’S DANCESPORT JOURNEY - Durban University of Technology",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdC1iUkIxU1RfMmJlWmxVZjlrNGduOXczQUpJYlZnUDNkR1hYbzkzazBfWnZRbUNacEVhOEZ4RVNjV0VXbmVXLWhqVDRkYm9ZZFNaSW1tdmJFN0dSUGQzQnJoU2RVVU5EdjVnMEZpRm1VOWd3TjhfTGFWZGRNOG1nR25tdHlDTzR6R3U1OWV4NmpfUQ?oc=5",
+      "content": "FROM DUT TO THE WORLD STAGE: NONHLANHLA MBATHA’S DANCESPORT JOURNEY &nbsp;&nbsp; Durban University of Technology",
+      "publishedAt": "2026-12-04T05:33:57.000Z",
+      "collectedAt": "2026-12-04T15:00:39.375Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk4d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Davidson County jujitsu fighter captures world championship on a torn ACL - Lexington Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOLVRYa0NBRWF5THFpM0E5b2c1VVVNanZRQjYtZTBMOHZiZDluY1FfVGMzbHZHZVk5YkZKSkVpS1VCTDRQQzlkaVRYUVpQN0FBWENZX25PcE9CTWtDZ3B1cmRkVWxqamE4NlpLaUZjZ2JtNkdLdDNOMTh2Tk9xN1dsNVAwVWZxaUMzbWdpZThiVkpYeHNWcW1RNlRndlRjOW93N0p2bUJkMUhQcVBnSGU5b0Nha2NmM2pRNmMyYUswYTJlODAwc1ZKTWx0dWhkQlNQbHdPRmJidlpjaDd3dU9IZ2ZmbXM5YzF2V2Etbnc4dHQ5Y0k?oc=5",
+      "content": "Davidson County jujitsu fighter captures world championship on a torn ACL &nbsp;&nbsp; Lexington Dispatch",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "collectedAt": "2026-12-04T15:00:39.375Z",
       "analysis": {
         "relevance": 68,
         "relevanceLevel": "MEDIUM",
@@ -137,47 +165,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk1d2ZidnY5",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "Всемарийский детский ансамбль танца «Волгенче» признан одним самых талантливых детских коллективов страны - МЭТР - Марий Эл Телерадио",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVllbGctT1FwcmJIbmpyWFMyWEVuY0pRd3lRNnlVNzIwM21XdWtsenJfMVJWZkMyNW1rdEE3NXdyLUR3dzA1SWFtbDVucU1OMzY2dkVYZFlNNDRkVTcyZ2dUZTJtN1d4OUU5UVhtLW5BTlFka3M2a2ZlM3V0ZHc5RWJfOUtOQ3cwcEVQOWxTZk5NVV9zeS1kT1ZYbGRJUFg4VGcxS2ZRSElUVDBXVWxIOWgxR01INlBYcGM5QmFpWnZ1UWNFU2JKUno4aU9MNy0tcDh1TlluWjVuU3ZaRnJsYTE3WjMxVTQ?oc=5",
-      "content": "Всемарийский детский ансамбль танца «Волгенче» признан одним самых талантливых детских коллективов страны &nbsp;&nbsp; МЭТР - Марий Эл Телерадио",
-      "publishedAt": "2026-12-02T08:15:26.000Z",
-      "collectedAt": "2026-12-03T07:45:39.685Z",
-      "analysis": {
-        "relevance": 59,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "LOCAL_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "танц"
-          ],
-          "LOCAL_ECOSYSTEM": [
-            "детск",
-            "танц"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": true,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpYWpidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWllMGZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Step into the spotlight: Vote now for SA’s top young dancer - Adelaide Now",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbG93NHNOYVNnb01GMDRoLThpa0ZLOHZQUVk3TjFKQjQycjRXU3h0V3VnYnoteFRxeHNpSkx6b1E5Y1FVbld1VmxuNkRKOVk2UjBMbUFhVTBhUHNmd3J5eWNFbTdoNExaSGhDRFNVZVZEMlJucldzZFNldkNQSWdkU083VndVT09udXBqZGNxa3k0STlxYlUxSHJfR3huYjdoRjJwSGVnaWIxNkRQQVQ2OWNtVGhYcFM0d1VzdmdCRXVKQ3NRdlBsaUthTk1neThXVzBhdWE3bUFrZ04zNjlTWXhYdWdZQmIwcjN5ajIxcTZWUHp0WUhsdDROMS1iLU1xaDh4bmgwOXQ?oc=5",
-      "content": "Step into the spotlight: Vote now for SA’s top young dancer &nbsp;&nbsp; Adelaide Now",
-      "publishedAt": "2026-12-03T03:00:12.000Z",
-      "collectedAt": "2026-12-03T07:45:40.229Z",
+      "title": "Knoxville Dance Team Competing at State Today - KNIA - KRLS",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QRGNWQXRfQ0RUMFNoSjRnV1dxeWNsbVZwYm03aHc1MWFobDVPZ3U5RzVOVmZ4NFJTVElFMjY1bW1wZC11c0lDZGFLMUZ5MHNXWnB2T1NZNVU2MU1xaVR4aXJKZU1tUXAxeFRkZm40MXNHM094ejVXWmJ5UQ?oc=5",
+      "content": "Knoxville Dance Team Competing at State Today &nbsp;&nbsp; KNIA - KRLS",
+      "publishedAt": "2026-12-04T11:03:24.000Z",
+      "collectedAt": "2026-12-04T15:00:39.374Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -197,15 +193,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Behind the Glitter of the Costumes: The Hard Work of Professional Dancers - Silk Way TV",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHZJTENESGUzMXlZQ0w4S2hyZWNTTHE2NUxoSTlkZGdjLVRxa1FRdWRIUEZyRFFEZlpjdlZKcTVPZzNZa0ZoNS14dTFqWE53d3hDbXgwUTNpMlU4QmJpTkJSdkZFMHZUSlJ5SzFxTnd5Q0dRLVYxRjZIMlJWaHVkMUNyRy1BcGpDWkpzV0NJWW5XU1dha0sxVktULUszNHFuOTBRUw?oc=5",
-      "content": "Behind the Glitter of the Costumes: The Hard Work of Professional Dancers &nbsp;&nbsp; Silk Way TV",
-      "publishedAt": "2026-12-02T17:49:47.000Z",
-      "collectedAt": "2026-12-03T07:45:40.229Z",
+      "title": "Chevalier Crowned Mid-Atlantic Irish Dance Champion - MyVeronaNJ",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXp1aTVOcDAtcFA3S1YwTHo3M2Zoa1lUcDJTbE92a0E1RTJzck8xYlJKR3JSSXBHekszNFoxWll5QW1LbVdvWlNiRU01Q3RIcnFKZ0EyanJFZ3RrbTRYelFkYzh4dEdZRHFGOHk1SUJxWHNQSm5KOERuRGtuQk1jajZ5WVNjUXUyTXZhZjRfNA?oc=5",
+      "content": "Chevalier Crowned Mid-Atlantic Irish Dance Champion &nbsp;&nbsp; MyVeronaNJ",
+      "publishedAt": "2026-12-03T22:42:44.000Z",
+      "collectedAt": "2026-12-04T15:00:39.374Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -213,69 +209,6 @@
         "matchedCategories": {
           "CORE_DANCE": [
             "dance"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyZ2pidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "UK Championship Snooker 2026: Wednesday order of play, prize money, results so far, format, watch - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNRFZEMGhQbHlUVk5Wc0FlV1ZFLVVrT1hhZzZBdE54b1lxRWYzNlItSW1ZZGhhMTl2WnFXd0RITHgwQTQ5VWZXb3hoQmo3alVGa2U4cWE4c1A4UXhsNVh3Zlp1SWNDQkhkMGh6QnJfWkRxSGdWWEFlQVE5MldiZXRZaWZCX1NCaWE5YTJnMUcxYlZXcG1QTUwwY1JnbzJjSURhclZrY0s1NkpiaWM4XzJQZmswbmhqU0dlUTljdWV2YVUySVlqV0FPcDFEbkVySGgxa3BiTUpuWm5RbGtRZms2SHNHanBYaDV0SERodFhLZFFaU2JsZGpzNF9ZdXpNQkNCVVY5dEZtUmlRUFJXbFZxMHh5RHU3bUVONDM5Uk9FYmxTcnJzOGNkS0ZTNVFGUQ?oc=5",
-      "content": "UK Championship Snooker 2026: Wednesday order of play, prize money, results so far, format, watch &nbsp;&nbsp; The Scotsman",
-      "publishedAt": "2026-12-02T09:46:00.000Z",
-      "collectedAt": "2026-12-03T07:45:40.229Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1YWZidnY5",
-      "source": "Google News — child physical activity",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.7,
-      "title": "Scotland joint bottom in international study of children's screen time limits - University of Strathclyde",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdmdiQUNPaW04dW9VSEw0R2o5NXBnemlXQlFPWDF4cmE4R3pZMkJuOXVyTi14U3liVW16R0dxUHF0bldmUDNRYUdMLXcwUmFQM1ExU091OFpIakEzaUdhVS1oeHpBbEs3cXE2ZHdDTGJGaG1kcUlfXzJHZjhlcVlyN0NCeVIwZko0TDdHeF9SZDZqelpvRjBtOTlLXzhuaWtlTlVYc1FrWWlYNXRfQVRVaV9YNFl2clZh?oc=5",
-      "content": "Scotland joint bottom in international study of children's screen time limits &nbsp;&nbsp; University of Strathclyde",
-      "publishedAt": "2026-12-02T11:00:48.000Z",
-      "collectedAt": "2026-12-03T07:45:40.544Z",
-      "analysis": {
-        "relevance": 31,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "ADJACENT_DOMAIN",
-        "matchedCategories": {
-          "CHILD_DEVELOPMENT": [
-            "child",
-            "children"
-          ],
-          "DANCE_WORLD": [
-            "international"
-          ],
-          "CONTENT_SIGNAL": [
-            "study"
           ]
         },
         "context": {
