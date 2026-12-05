@@ -1,0 +1,411 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-05T15:45:38.397Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 30,
+    "uniqueFacts": 24,
+    "duplicatesRemoved": 6,
+    "classifiedFacts": 24,
+    "relevantSignals": 11,
+    "durationMs": 1885
+  },
+  "distribution": {
+    "CORE_DANCE": 9,
+    "DANCE_WORLD": 1,
+    "LOCAL_DANCE": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 218,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 3,
+      "durationMs": 331,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 1,
+      "durationMs": 322,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 367,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 11,
+      "durationMs": 352,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 290,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWltd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "2026 Champion Cheer and Dance Grand Nationals Results: Here's How To Find Scores - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHlZeHE2U3A1cm9rNENDT1RNclpQUHR5MTlfSkt5RFliclpRZHc5dXpzSjJoNmEzR3Y5VTM0NHNuaHFsYU9RMDZVbVR1dmM3RUFFMGIzY3VKaXowbjU2bnV5VTlub2lRbWtNOFAxVk52VFFwMUcydGJXN3ZRQXl3RE44a1FvYk92ZHB0aXlQOUFoUV9kN0xqUlpRRQ?oc=5",
+      "content": "2026 Champion Cheer and Dance Grand Nationals Results: Here's How To Find Scores &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-12-05T13:01:55.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 77,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "how to"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Minsk turns into dancesport capital for two days: What’s on tournament’s program - BelTA – News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV0VEUlByYmdNTzh3NVNDR2F5YzhlOGFubElHNTBTRS1rYlcwX1BObUpPZjVkNVVhRUdmVzU5Y1JmVGxtUTBsVFdDMzMxTlVWbHowR2F3d0FHNU40Vzg3cFJ6eTF4RnBneDNlcC1Ocmt2WE5jVzdVQUpwMXg1QXRTN19MUDdOdml0M2xkNjhncFluUF84RVhXdUJBWEt0NTBVbkVHZ1JMZVhrUDZ6YVp6QnpyOGlpV1hRQml0YWhZYw?oc=5",
+      "content": "Minsk turns into dancesport capital for two days: What’s on tournament’s program &nbsp;&nbsp; BelTA – News",
+      "publishedAt": "2026-12-05T10:35:00.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 77,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlia2Z2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship prize money: full £5m breakdown - Dave.Sport",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtNlkxMVhTemZGZEV1OTg3a0FrQ2pNbF9fdXdGbkowdnplUUpMWU5tSngzeWRtekk3Q2t4WGpQTkc0RGRMUGhOMjhELXRxV0xEajBWbmlrbGQ4TzRCQlM5TU5OTUg2aGdteUlvYnJR?oc=5",
+      "content": "World Darts Championship prize money: full £5m breakdown &nbsp;&nbsp; Dave.Sport",
+      "publishedAt": "2026-12-05T15:13:29.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzZWZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Istanbul hosts second edition of No-Gi Jiu-Jitsu World Championship - سانا",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xdVRMUWNBZlJENGdnRzNtS196V2UtcVdIdGVGSW5tZm5FTEVOMEVVWENSVzZSdFloTEZhOXB1VzRheDdsMENmNA?oc=5",
+      "content": "Istanbul hosts second edition of No-Gi Jiu-Jitsu World Championship &nbsp;&nbsp; سانا",
+      "publishedAt": "2026-12-05T08:04:08.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwd2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Утро — с пробежки, вечер — с танцев: как провести выходные в Раменском - REGIONS.ru",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnBTVkgxMmlYNHNYOVNnNzNhYUU0bFNLb1RmR2xKNmJfSWFuZXJ6SWNxbXItUGkwLWtMMlVUSVpTekR1NmVva3JuTGNLbzJoeHdPWTA4MlZ5UmlzNkI1MTNiMndfWUUyd3ZWNnlOS1ZON2VJYWZUTW9rLXROcUU3YlktNTVNZ1JMZ2NuTERkc3h2WkNYTlJlLVo0VHQ0SXlBOEZCa1k0cw?oc=5",
+      "content": "Утро — с пробежки, вечер — с танцев: как провести выходные в Раменском &nbsp;&nbsp; REGIONS.ru",
+      "publishedAt": "2026-12-05T05:38:00.000Z",
+      "collectedAt": "2026-12-05T15:45:37.062Z",
+      "analysis": {
+        "relevance": 63,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ],
+          "CONTENT_SIGNAL": [
+            "как"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Georgia-Texas get the SEC’s last dance, but Indiana and UCLA have the most to lose in conference title finale - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkoxaFlDRC1QY0pONE9kekxoQTBaRmE5YzFETERrazVaVGZGVnRIeW9vcHIwMG1fSUdGRXNTMGJ6VkNycFBkZDFsZ2NmQXowRXFqR1cxUE1QWE0tRVhhRk1OeWdFQmtJSS13NXdEU19YZ05udUlTRXZDcmZRbEtKbDBZSXF0Q0YwYlNoLURwZWZpZGw4cEtmSGJ2NzlYQ24tLVR5SG4xQXR4dTlvczhYdjBEMnJIQlhzSnNESlg2amh5Zw?oc=5",
+      "content": "Georgia-Texas get the SEC’s last dance, but Indiana and UCLA have the most to lose in conference title finale &nbsp;&nbsp; Fox News",
+      "publishedAt": "2026-12-05T12:25:43.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Marcelo Contreras Ávalos vs Federico Noguera 2026 ADCC Latin America Championship - FloWrestling",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSVpZbThFYjQ5UDdvNzlDVDJJcXYxQ05vLVFZSzY5aGJFdTEtUmRYM3g0MThnalc1aC1KTFBSYXRjcEI3WVV3LWNic0FiVzRPcFpobmdPZ05QQlhudU9BWDNGd2J2QlVtMXpRYjBXcm03Y2NvVHVEU0padmtXUDNGVk1VWHRkNHBVenlydlU2ME5vb1VxSnFXZ0x1eVYySVc2ZlNrZXltQTcwSzBnWHU2allzUmdnYTFSZEFRcW9jVldsZ0k?oc=5",
+      "content": "Marcelo Contreras Ávalos vs Federico Noguera 2026 ADCC Latin America Championship &nbsp;&nbsp; FloWrestling",
+      "publishedAt": "2026-12-05T14:57:16.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Ali Salam vs Angelo Cortes 2026 ADCC Latin America Championship - FloGrappling",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUFdpMXExdGhsLUc1NG5SSUFrb2ktQ2doVlFPVlN2WmZISV9NbVowMW9FWTYyNUlEOS03bXpNU3lvcmFmVzk5bm5FVlNCQ2luWmFNaEV5TGgtUEtGdmZ1eXhNRHNZV05FZVQ2WkFqR0lMNVgwaDRoX3FsZ3VRVHBnNXdNNDhhM29TZkxPV2lRUXQ3RGpTWmNPLS0weHNtek9aMVlNek5sMlR3b2M?oc=5",
+      "content": "Ali Salam vs Angelo Cortes 2026 ADCC Latin America Championship &nbsp;&nbsp; FloGrappling",
+      "publishedAt": "2026-12-05T13:00:42.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlma2Z2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "2026 VX One NSW Championship at Royal Prince Alfred Yacht Club - Day 1 - Sail-World.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DczMwS3NIbTZDcjhnNm5NRWhiRU9iOEMtcl94VS0xSXVvMXlEWWE2NEFVYS13cGY0OWg4WU1VVEdEQXRIVF9RclEwNVhEYjNjcE1PandiNW5BZWtIVU50bjMwbWhDZkxIdTg3TjNXWnlzWUlkNE5NYS1yY29lQQ?oc=5",
+      "content": "2026 VX One NSW Championship at Royal Prince Alfred Yacht Club - Day 1 &nbsp;&nbsp; Sail-World.com",
+      "publishedAt": "2026-12-05T08:30:00.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World chess championship: ‘It was a crazy game,’ says Sindarov after 41-move draw with Gukesh - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONTl5UkUxWlYyQkZKb083cDRiWk5oQURKa3poQTRMdU12U1hlc3NQX3NncHF3SURpZFlEeUxDd3d3d2lPeVdEWkZDNDYwaENjQUQxZG4tZkkzemNmVnoxNF9BeVUxQ3R6bU8tMTdSLUdVQTBEOFdyaHdYNzExZDd4QTRJTWxvZWlLUU1TVmNYeFVKejdOeVdJZndCaXhJUGxqVDNGZHplRVZWb0hSTnZhRm1yeXVYOUthc1MyTU9LUklCNExweWxqMWRLUEhwN1laNkU0UWZyTdIB3gFBVV95cUxQam1mcFdWRURiZlRKWnNvVlgwb21GVGNkdmxZMGpOUHROSVMzXzVpeFZSWXN1dGdoMFZTVjZLSURtVldsQ0xGZnFyRXpDQ2JyYnpOdFRaeVgxdGZQZUY2WEVSSkpxdko3QmVBQTlGVnJsWGZkaXRUb0NKS1VmenFpV0RwQjdsLW1PcC1fRXFmZlJWMkNzYmFMX3pEYXh4anUyb2lrN0NXQTFvbm1ZeWZjNGQxSmhvZ1VnbnQ3d0hUcTFtaHB4dEI4dS1xbG80aWFCWjZzejJIeEs2VlJYaUE?oc=5",
+      "content": "World chess championship: ‘It was a crazy game,’ says Sindarov after 41-move draw with Gukesh &nbsp;&nbsp; The Hindu",
+      "publishedAt": "2026-12-05T08:16:18.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Bruno Valderrama vs Agustín Sepulveda Mellado 2026 ADCC Latin America Championship - FloWrestling",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVm5EN0IzcTcwcXBLX011Y21LYTVPR1ZmR2tQTEJxVXFMbkgtektBOFRpdG9nR25SZlpPQkxLWU5jUGdTNXBTbFhfLVJRTFZ4dDZhbnZuYTNjS3Vvczc0Y3ZmVDB6YUpBVVliaV9maDBZcF82WVpPeXZiVXNIbkFkbWM2Zk5BY0c0aVlUM2hmZ3BxME1VNHlUQmFaZmxMTnVrd0xFd25hWkdPOUN0UDlNMF9qNFFER0R1TEdGRV9QWExKQWJW?oc=5",
+      "content": "Bruno Valderrama vs Agustín Sepulveda Mellado 2026 ADCC Latin America Championship &nbsp;&nbsp; FloWrestling",
+      "publishedAt": "2026-12-05T13:38:54.000Z",
+      "collectedAt": "2026-12-05T15:45:37.752Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
