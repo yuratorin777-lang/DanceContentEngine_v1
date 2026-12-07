@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-06T15:47:02.119Z",
+  "runAt": "2026-12-07T19:52:57.909Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -16,85 +16,146 @@
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
     "rawFacts": 31,
-    "uniqueFacts": 16,
-    "duplicatesRemoved": 15,
-    "classifiedFacts": 16,
-    "relevantSignals": 8,
-    "durationMs": 1872
+    "uniqueFacts": 17,
+    "duplicatesRemoved": 14,
+    "classifiedFacts": 17,
+    "relevantSignals": 6,
+    "durationMs": 2213
   },
   "distribution": {
-    "LOCAL_DANCE": 2,
-    "CORE_DANCE": 6
+    "CORE_DANCE": 3,
+    "DANCE_WORLD": 1,
+    "ADJACENT_DOMAIN": 1,
+    "LOCAL_DANCE": 1
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 249,
+      "durationMs": 350,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 6,
-      "durationMs": 247,
+      "count": 4,
+      "durationMs": 441,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 0,
-      "durationMs": 307,
+      "durationMs": 371,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 406,
+      "durationMs": 386,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 10,
-      "durationMs": 306,
+      "count": 11,
+      "durationMs": 361,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
-      "count": 0,
-      "durationMs": 353,
+      "count": 1,
+      "durationMs": 301,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxZ2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "It’s a sweep for St. Scholastica’s College Manila as its Sularaya Dance Troupe wins the juniors division and the Danz Edge the seniors category of the 57th WNCAA Street Dance Competition, presented by Akari, held at Chiang Kai Shek College in Tondo on Sunday (Dec. 6, 2026). Assumption Antipolo and De La Salle Zobel were runners-up in juniors, while San Beda College Alabang and College of St. Benilde Antipolo completed the podium in the seniors level. The midgets division was included for the first time but only as exhibition numbers, participated in by St. Scholastica, Assumption Antipolo and St. Paul College Pasig. | Photos: St. Scholastica Manila Basic Education - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPanVEQWdzUnlVN3NtUjdWS0pmQ2JyNkhTTEFtdXVUeXdhN0FEem1Da1c0cnNXeHVMUGY4MjZvVDJmZ1ZkaUN3cklZcmRuVXhXUHl4d0hCelJoVUxtX0pkZGxUVTlsS1l3QzgzYmRDZExoTHl4ZWNFd3dfSUxBS1lMTjhPRjdXWm9qdzFlZ0FfZGtIM254WHA4bnZkS1A1ZnMydVpKblpXamYyMWNlQndiOTRtU3lGMEZiMTNjam1sV1BYSVZLQzB5NXFQM1BEcF82U2N5dw?oc=5",
+      "content": "It’s a sweep for St. Scholastica’s College Manila as its Sularaya Dance Troupe wins the juniors division and the Danz Edge the seniors category of the 57th WNCAA Street Dance Competition, presented by Akari, held at Chiang Kai Shek College in Tondo on Sunday (Dec. 6, 2026). Assumption Antipolo and De La Salle Zobel were runners-up in juniors, while San Beda College Alabang and College of St. Benilde Antipolo completed the podium in the seniors level. The midgets division was included for the first time but only as exhibition numbers, participated in by St. Scholastica, Assumption Antipolo and St. Paul College Pasig. | Photos: St. Scholastica Manila Basic Education &nbsp;&nbsp; Facebook",
+      "publishedAt": "2026-12-07T15:58:25.000Z",
+      "collectedAt": "2026-12-07T19:52:57.245Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "competition"
+          ],
+          "PSYCHOLOGY_PEDAGOGY": [
+            "education"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Guam's Studio B Dance Company 2, Japan's Shiki take top spots at Guam International Dance Festival - guampdn.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOamIxLTctcEJkajhtVlg3MzFMcXZzaHV6R1BDNVhnTldMbjEwellEbUE4ZzRXc19tYUoxaEkxb0s1emFneFc3b2Q0ZzlZTk0wRFRQLVNMZjRxRWk0cmUxWmg4WXBNZVBvYjJEQkFoa3h1S2swVlgxLWlYM0tfS1h2ZWd3MERUc0U5dTlZV1YyS3d3NkNDTkllZDFaZVdqck51TDFqWVFSemMyQzFPWWk3M2FmZ3VGVG9ieXVvYi1pTFlscDJ5WVlCVTZBRWZUZDgxZEpWSjNDbEM3R3ZtV3NmTm5sM2Y0RjZ1MFlBTHF3ekdreHEyTjFLeQ?oc=5",
+      "content": "Guam's Studio B Dance Company 2, Japan's Shiki take top spots at Guam International Dance Festival &nbsp;&nbsp; guampdn.com",
+      "publishedAt": "2026-12-07T06:53:00.000Z",
+      "collectedAt": "2026-12-07T19:52:57.245Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "DANCE_WORLD": [
+            "international"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2ZidnY5",
       "source": "Google News — детские танцы Россия",
       "sourceScope": "RUSSIA",
       "sourceWeight": 0.9,
-      "title": "Тихонова и Лысов показали лучшую технику в дебютном международном ритм-танце, Жабина и Башуров стали вторыми - irbis.spb.ru",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmMzbmoyX29WOGtXVDN4aUVOdk1WU29EVjI5NV81OU4tYTFYbFJfa3NwR3JjcDlzQkZ1VkNDcHFsLUtWLS1Ic3NhUWhkQnF5ZnN5U1NGMURyTThkTk1IQXFXei1VXzZ4NUtEZzZRTDBXZzhreVBzRWNORmRRVkNhMW5Uc2JOZGplT0ZDSjFYZWxTX3FqVGFKd2NGaFdibEM3YUs5RllhX0FwQ0xlbFhXN3V1bGVCOHpNdnBCSDQ1OUNoclkxQzlvbldBVkFYdGJNdDcyU0Vn?oc=5",
-      "content": "Тихонова и Лысов показали лучшую технику в дебютном международном ритм-танце, Жабина и Башуров стали вторыми &nbsp;&nbsp; irbis.spb.ru",
-      "publishedAt": "2026-12-06T06:32:15.000Z",
-      "collectedAt": "2026-12-06T15:47:00.744Z",
+      "title": "​Детский Новый год: включи и пой - Вести образования",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnlEYUUyS2FvelJjRS16WlRhaS00MVlmR1BOaHh4alFhSk9VdUlxbzZRRVNqOTV1a2RXcm1DZ2oyNVBsWlBuYTFqSHllVzAzMGJYMWcwa0hteEotQWtnUTEwYlRBUE8tWjE2X2RjMU1ubUxqdUJaREh4b1FGSERER3JnZ0NwQVE3cnpWVG1Law?oc=5",
+      "content": "​Детский Новый год: включи и пой &nbsp;&nbsp; Вести образования",
+      "publishedAt": "2026-12-07T11:14:42.000Z",
+      "collectedAt": "2026-12-07T19:52:56.488Z",
       "analysis": {
-        "relevance": 95,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "LOCAL_DANCE",
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "ADJACENT_DOMAIN",
         "matchedCategories": {
-          "CORE_DANCE": [
-            "танц"
+          "PSYCHOLOGY_PEDAGOGY": [
+            "образован"
           ],
           "LOCAL_ECOSYSTEM": [
-            "танц"
-          ],
-          "DANCE_WORLD": [
-            "международн",
-            "международ"
+            "детск"
           ],
           "CONTENT_SIGNAL": [
             "нов"
@@ -103,88 +164,22 @@
         "context": {
           "local": true,
           "russia": true,
-          "global": true
+          "global": false
         },
         "isFact": true,
         "confidence": 0.8
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Where to watch Pop Warner Cheer and Dance Nationals: Schedule, live stream to watch 2026 spirit championships - Sporting News AU",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblg1eHI4UEQ0dmFBbE1oUmJReFJUQ29Da3BMZU1hTUtXcVFfMDlNc3VPUlpxV1dLOUJFUndFQzBMMFlfcUtJMDhTeC02bWo5MURPQ0lxZDNYbU5hVFRQTXFTbzBiUEFUd1g3cGZiSEZJa1RIYm43b3FRNlYyQWFKLVRXTWhMNlBrV09zSGw5VjlZVHVzcDVzNllpdXpib2YtLS1PU0tPRlpSUnZ1NlNpb05WNll6VGVkVFNTV3hzQTN0TS13YnFZYXFR?oc=5",
-      "content": "Where to watch Pop Warner Cheer and Dance Nationals: Schedule, live stream to watch 2026 spirit championships &nbsp;&nbsp; Sporting News AU",
-      "publishedAt": "2026-12-06T07:00:01.000Z",
-      "collectedAt": "2026-12-06T15:47:01.457Z",
-      "analysis": {
-        "relevance": 77,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance",
-            "championship"
-          ],
-          "CONTENT_SIGNAL": [
-            "new"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWljMGZ2eDNs",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "World Darts Championship starts 11 December: TV and dates - Dave.Sport",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByeEI5YTU0UU9BV3VEalhjMkFkb0I4T0VqcVhIZ0E1RlFWWm9CcDA2aDFKT2xxRldzY0tEMm5tZ2NVcjVjaUNPRUpKcEpHMXplXy0zV1FmOUQ2aUpDQ2F0bFBIOVo0UjBYdTc2VHVNcjhPWUE?oc=5",
-      "content": "World Darts Championship starts 11 December: TV and dates &nbsp;&nbsp; Dave.Sport",
-      "publishedAt": "2026-12-06T11:01:50.000Z",
-      "collectedAt": "2026-12-06T15:47:01.457Z",
-      "analysis": {
-        "relevance": 72,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0Z2ZidnY5",
       "source": "Google News — детские танцы Россия",
       "sourceScope": "RUSSIA",
       "sourceWeight": 0.9,
-      "title": "Вице-губернатор Борис Пиотровский: для танцоров на колясках мы построим дворец - Вечерний Санкт-Петербург",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeElodkd2eDVzNS1SUFpJQ0paUFhWOW9abk1LZUxMNXRGUjBmTndCclQ0ME91Y2QxUVhFcXpzUWpCZFM1Z3JWeGxwam5LSkY5a1daVXZYVmY1TUpZblF3dUZBWDBuZnBrbmZwNjhxbTV6UnBZenl6WDR4UFBPUzBOa1BDVTkwekZmWVl6WThlZTZZdUVpNmJLSW51REY0NE1uVzMtNzI0aGE4ZEUzWmp4ZXN1dlh3MUl5?oc=5",
-      "content": "Вице-губернатор Борис Пиотровский: для танцоров на колясках мы построим дворец &nbsp;&nbsp; Вечерний Санкт-Петербург",
-      "publishedAt": "2026-12-06T12:25:49.000Z",
-      "collectedAt": "2026-12-06T15:47:00.744Z",
+      "title": "В Петербурге проходит детский фестиваль по танцам на колясках «Лучик света» - Питерец.ру",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUy1id2tTaDBvS3d1VEJhVXE5SVpodjdhUkQzUjFfTElOQWJSbllPSlJhQWVWZ3hwemtqaXczcEpsb0pCajhESHNNX1owQW5LX3B4S3BvcUhhUzBINnRGdVVqeERqUGpNdGdLazE5TEU2RXc2MGd1ZWVpM0MzQ3E5UERZS2NPSnlfVWhXaDdpWEs1ekJpbXgxMHJ0TmZOOTQ1a2FBc2VlOG54bTY4NHFzX0JTN2pJdw?oc=5",
+      "content": "В Петербурге проходит детский фестиваль по танцам на колясках «Лучик света» &nbsp;&nbsp; Питерец.ру",
+      "publishedAt": "2026-12-07T09:02:33.000Z",
+      "collectedAt": "2026-12-07T19:52:56.488Z",
       "analysis": {
         "relevance": 59,
         "relevanceLevel": "MEDIUM",
@@ -194,6 +189,8 @@
             "танц"
           ],
           "LOCAL_ECOSYSTEM": [
+            "фестиваль",
+            "детск",
             "танц"
           ]
         },
@@ -207,15 +204,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Marc Márquez: The Last Dance of #MM93 — A Champion Who Gave Everything to MotoGP - Newswav",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2d4LXB6M1JSN01HU0F5MlJiZkVMb0VEalU0WUhoRDFQQUd5MllVSEJFdThSM3E1R2ZDX1pmN3c5N3NkSUs1Q1ZQMGRjc1h6MkIyazE5dTdEM3ZyUU9qY0xob0xia0ZpUlZkWlEwdE8zQk1Ec0lycDVwNWJ0NFFEWVlQTnpnNFhGbkdMQ21nQ3c2cElnTVEtemxCdGFfUEZMTlFxWlZiYkxIZEpsZnJhOWZPNjhDVFFTdlBQQkRn?oc=5",
-      "content": "Marc Márquez: The Last Dance of #MM93 — A Champion Who Gave Everything to MotoGP &nbsp;&nbsp; Newswav",
-      "publishedAt": "2026-12-05T23:00:08.000Z",
-      "collectedAt": "2026-12-06T15:47:01.457Z",
+      "title": "Hull dance school celebrates national titles after breathing new life into historic venue - Hull Live",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlUtdUM3ZWFuR3hZZ1h2RUFkcUxUbTZrLWRsTmVCOFJiSkNmYS0tenMzRVUxbEZvSzRVVmNudzZMZTZlWnlfTURLY25ZUHotYURmYUVTVWtxNGFNSWpwTHlWSzdsQ21NeVZXRnRWUVVWc0VXQ1hyS1ZibEJIOU1DTERVcXpldmUyMFY2N1REUUM3UTFtWFE0Qmh1QkJQaW5ORjlienh0ZllkeHJz?oc=5",
+      "content": "Hull dance school celebrates national titles after breathing new life into historic venue &nbsp;&nbsp; Hull Live",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "collectedAt": "2026-12-07T19:52:57.245Z",
       "analysis": {
         "relevance": 41,
         "relevanceLevel": "LOW",
@@ -238,72 +235,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlnd2pidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWllMGZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Photo Gallery: Springville is Hip Hop Class I runner-up, North Linn is 3rd and Montezuma 6th in Class II, Cascade ties for 4th in Class IV at ISDTA state dance event (12/3/26) - The Gazette",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYzFIYVhIRC1nSnhqamlMRC04ZGp4VU0tb2lfNm5iRkVrSHM3REF1UV9Ud1FneXhfVFB1NjJUS05ybkY3Z051d1JBS1pVazYyTVRERWhfWl9YTFNiWHJvSnlqQlJnXzFvQWxWRVU2TG5uRk5lWTFibENmRDlEX0JUR0RqeC1ZdXdZaTJYcF91MGdXV3lTWDU3YUpQcXhxR1VUZ3Vvd3Z3QW1aZHpCQ3lrdjlScndQSlk5N3o4ZUN2WndyMDB2Z25Sd0xFV1YyT1pBbVVvT2RwRXRTNnFEOTVYU0lxdF9mQWFYa04zUGtQTFluQkJHYVp0YjY3cFZRWGNWZWkw?oc=5",
-      "content": "Photo Gallery: Springville is Hip Hop Class I runner-up, North Linn is 3rd and Montezuma 6th in Class II, Cascade ties for 4th in Class IV at ISDTA state dance event (12/3/26) &nbsp;&nbsp; The Gazette",
-      "publishedAt": "2026-12-06T13:00:00.000Z",
-      "collectedAt": "2026-12-06T15:47:01.457Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance",
-            "hip hop"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzYWZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Roger Dominguez vs Jose Seguel 2026 ADCC Latin America Championship - FloGrappling",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTW9jd0lOZnIyb2UtX1lPVGFlZEs5QnVLRjB5cndNSTA1THR5TnFKWXFJY1VwR0pHYVdJVjRzTWF6WGZRTTJ3Vl9uV1Y4S0h4N05qUkVyQ3AwV1ZPZS16SzdZbGtHd3RIaDF1aElBUjlSbkZTZFhkTDZRUUNZbEY3emxYRHIwRUlRbUVWOC0wN0trLVAzeWUybDdwa211eUNfRHktM3Vkd2tXc3ZWVktNeA?oc=5",
-      "content": "Roger Dominguez vs Jose Seguel 2026 ADCC Latin America Championship &nbsp;&nbsp; FloGrappling",
-      "publishedAt": "2026-12-05T20:46:59.000Z",
-      "collectedAt": "2026-12-06T15:47:01.457Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyd2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Dance couple from Karelia flashed skill at the cup \"Spartak\" in Moscow · EIA - eia.media",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWG9zX1g5QzlDMDNKUlhaZ0RqT25ma0ctWmJtZ1Y3REdJM2QwZVNIa2xKb0gtNUs5aWsxZ2NVN28zUlMxc2NKU1gzaXloMnFfdEV1RTlIRmp2eUFkbUFxWm5GZ01tTEJ3cDZMQXdJWDJBcm5Qd3BuNVlURTZLT0hscmFfQkhBVmRyTVFOOHB4dmxXblpDUlFyVExaOVJuNm56WjJjZ080b2QwZWVtelI0?oc=5",
-      "content": "Dance couple from Karelia flashed skill at the cup \"Spartak\" in Moscow · EIA &nbsp;&nbsp; eia.media",
-      "publishedAt": "2026-12-05T18:05:24.000Z",
-      "collectedAt": "2026-12-06T15:47:01.457Z",
+      "title": "South African Dancers Bring Home Seven World Titles From Slovenia - Good Things Guy",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UZmdsX29DUEVDTnNNTE84VUhsWXRtRjdvUG9lUUh4NVEyaEFva2c4LUljZnczV01WUEt3ZmEyY2NaTS15enpYSHc3STlXamhLTV9TQjZQTE45RTl6UDczNmFwdUhrR3NXdFZLNFlva2hDQzNJc1JJTGdrVQ?oc=5",
+      "content": "South African Dancers Bring Home Seven World Titles From Slovenia &nbsp;&nbsp; Good Things Guy",
+      "publishedAt": "2026-12-07T08:00:50.000Z",
+      "collectedAt": "2026-12-07T19:52:57.245Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
