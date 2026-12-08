@@ -1,0 +1,200 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-08T18:44:15.786Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 33,
+    "uniqueFacts": 23,
+    "duplicatesRemoved": 10,
+    "classifiedFacts": 23,
+    "relevantSignals": 4,
+    "durationMs": 1995
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "LOCAL_ECOSYSTEM": 1,
+    "CORE_DANCE": 2
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 251,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 3,
+      "durationMs": 298,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 312,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 372,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 473,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 282,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Minnesota Frost players bring world championship gold back for the PWHL season - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3EyelRlNTM5cnJkNFE2Sm9ZR3A4aktEWEp5TVZMUFFvcG9MZFJMTFY0SXU0ZXRCLUJGUFFjMTFQVUdSOS1WUVVUQUJxRlRqZzVrcmVUaVRHMUFhRWZ6UjVnX19GbGxqSmNpUHl6N0paUG5YV0NtM2o2dVczNllWb1gtT2JHWjJGYmVlblpuTTYyREZrR1ItcVVhNno2a2hHOUxES1NqNHRmc013VElYSENmZVBrd0xnT05V?oc=5",
+      "content": "Minnesota Frost players bring world championship gold back for the PWHL season &nbsp;&nbsp; CBS News",
+      "publishedAt": "2026-12-08T00:06:00.000Z",
+      "collectedAt": "2026-12-08T18:44:15.028Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWluYWZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Студия «Галатея» победила в пяти номинациях на международном конкурсе: кто руководитель - SmolNarod.ru",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUNseUF2QjFfa3FmNElNSm1KbVlReFF3UG5TenA3VFdIT2I0YjAtdURsMExTaFczRFdwdVpUV0lwYUozaWptWFRoOFlyWUg4TzlCSnk2empDNi01Nm9jaGpLSUNSYk4zajNRVWpweE9Ia3VQNHVhY3BJUUk3WFRPVktNbmFhZExmcW5UTWN4TmJORkNzeDdaMVNJeFU?oc=5",
+      "content": "Студия «Галатея» победила в пяти номинациях на международном конкурсе: кто руководитель &nbsp;&nbsp; SmolNarod.ru",
+      "publishedAt": "2026-12-08T08:39:15.000Z",
+      "collectedAt": "2026-12-08T18:44:14.343Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "конкурс"
+          ],
+          "DANCE_WORLD": [
+            "международн",
+            "международ"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Hillsborough Dukes - Medium [2026 Peewee Show Cheer 2] 2026 Pop Warner National Cheer & Dance Championship - FloCheer",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUJ1VTU0VTQyN2h4X0NvaGF3WnZndEhnU0pBcDdld1hJRVoyaHUwYTZVT29SYjZpc1FyZGxlcXZYSEFwSDhXSGN4ZGRqZGpFVTlkVlVJMDFPcWZnOWtPLUktaVUxWklKbWc5eGRIUzk0eGtlZ1Zxck93ck9HVENtRGZ1Y2ZRN0JuN3A3TXdiZ0ZXVGhtdmpLbHFPTkxIUUhHSXdmZW1vRTZyQmtkN0VJdFI3SG96a1JNQ3ByVmYwZnJZY1JzS0Yxc0Y1WWlwMHNoUE43TU1yYw?oc=5",
+      "content": "Hillsborough Dukes - Medium [2026 Peewee Show Cheer 2] 2026 Pop Warner National Cheer & Dance Championship &nbsp;&nbsp; FloCheer",
+      "publishedAt": "2026-12-08T15:59:46.000Z",
+      "collectedAt": "2026-12-08T18:44:15.027Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk4Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Plainfeld Saints Golden Elite Jr Varsity - Day 2 [2026 Show Cheer 2 Large] 2026 Pop Warner National Cheer & Dance Championship - FloCheer",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLWVQMGZlUk9TX0U2YXRsS1dCdjd6OE5qMHEyS05pb3QzNXVSSnRPWHBpcVJuSXJPUW5HMVN1cWxNa0VlN2o1c2Uzc0FWbDlwLXJKcHdvT0NUTG1JcFNMV2Rldjl4VEM1Q0lVTjlXUEtSc3VsS04tTFFRS05YakEwSFNBTzdpQWN0Y3pWV0czUmVpNThBbkFCT2cyZUlQRzVoaExWcnVtWU1yNlpqMll2a0NFdlo4LUtEVU41Xy12aWwzQlpSV2VRbW5RM21rMFlLZVF4dmtXX1dKVXpCSkVDdVdxRUcxQjFqVkJLbV9MY2U2QQ?oc=5",
+      "content": "Plainfeld Saints Golden Elite Jr Varsity - Day 2 [2026 Show Cheer 2 Large] 2026 Pop Warner National Cheer & Dance Championship &nbsp;&nbsp; FloCheer",
+      "publishedAt": "2026-12-07T23:28:56.000Z",
+      "collectedAt": "2026-12-08T18:44:15.028Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}

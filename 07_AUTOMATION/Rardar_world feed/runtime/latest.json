@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-07T19:52:57.909Z",
+  "runAt": "2026-12-08T18:44:15.786Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,211 +15,83 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 31,
-    "uniqueFacts": 17,
-    "duplicatesRemoved": 14,
-    "classifiedFacts": 17,
-    "relevantSignals": 6,
-    "durationMs": 2213
+    "rawFacts": 33,
+    "uniqueFacts": 23,
+    "duplicatesRemoved": 10,
+    "classifiedFacts": 23,
+    "relevantSignals": 4,
+    "durationMs": 1995
   },
   "distribution": {
-    "CORE_DANCE": 3,
     "DANCE_WORLD": 1,
-    "ADJACENT_DOMAIN": 1,
-    "LOCAL_DANCE": 1
+    "LOCAL_ECOSYSTEM": 1,
+    "CORE_DANCE": 2
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 350,
+      "durationMs": 251,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 4,
-      "durationMs": 441,
+      "count": 3,
+      "durationMs": 298,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 0,
-      "durationMs": 371,
+      "durationMs": 312,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 386,
+      "durationMs": 372,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 11,
-      "durationMs": 361,
+      "count": 15,
+      "durationMs": 473,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
-      "count": 1,
-      "durationMs": 301,
+      "count": 0,
+      "durationMs": 282,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1d2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "It’s a sweep for St. Scholastica’s College Manila as its Sularaya Dance Troupe wins the juniors division and the Danz Edge the seniors category of the 57th WNCAA Street Dance Competition, presented by Akari, held at Chiang Kai Shek College in Tondo on Sunday (Dec. 6, 2026). Assumption Antipolo and De La Salle Zobel were runners-up in juniors, while San Beda College Alabang and College of St. Benilde Antipolo completed the podium in the seniors level. The midgets division was included for the first time but only as exhibition numbers, participated in by St. Scholastica, Assumption Antipolo and St. Paul College Pasig. | Photos: St. Scholastica Manila Basic Education - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPanVEQWdzUnlVN3NtUjdWS0pmQ2JyNkhTTEFtdXVUeXdhN0FEem1Da1c0cnNXeHVMUGY4MjZvVDJmZ1ZkaUN3cklZcmRuVXhXUHl4d0hCelJoVUxtX0pkZGxUVTlsS1l3QzgzYmRDZExoTHl4ZWNFd3dfSUxBS1lMTjhPRjdXWm9qdzFlZ0FfZGtIM254WHA4bnZkS1A1ZnMydVpKblpXamYyMWNlQndiOTRtU3lGMEZiMTNjam1sV1BYSVZLQzB5NXFQM1BEcF82U2N5dw?oc=5",
-      "content": "It’s a sweep for St. Scholastica’s College Manila as its Sularaya Dance Troupe wins the juniors division and the Danz Edge the seniors category of the 57th WNCAA Street Dance Competition, presented by Akari, held at Chiang Kai Shek College in Tondo on Sunday (Dec. 6, 2026). Assumption Antipolo and De La Salle Zobel were runners-up in juniors, while San Beda College Alabang and College of St. Benilde Antipolo completed the podium in the seniors level. The midgets division was included for the first time but only as exhibition numbers, participated in by St. Scholastica, Assumption Antipolo and St. Paul College Pasig. | Photos: St. Scholastica Manila Basic Education &nbsp;&nbsp; Facebook",
-      "publishedAt": "2026-12-07T15:58:25.000Z",
-      "collectedAt": "2026-12-07T19:52:57.245Z",
+      "title": "Minnesota Frost players bring world championship gold back for the PWHL season - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3EyelRlNTM5cnJkNFE2Sm9ZR3A4aktEWEp5TVZMUFFvcG9MZFJMTFY0SXU0ZXRCLUJGUFFjMTFQVUdSOS1WUVVUQUJxRlRqZzVrcmVUaVRHMUFhRWZ6UjVnX19GbGxqSmNpUHl6N0paUG5YV0NtM2o2dVczNllWb1gtT2JHWjJGYmVlblpuTTYyREZrR1ItcVVhNno2a2hHOUxES1NqNHRmc013VElYSENmZVBrd0xnT05V?oc=5",
+      "content": "Minnesota Frost players bring world championship gold back for the PWHL season &nbsp;&nbsp; CBS News",
+      "publishedAt": "2026-12-08T00:06:00.000Z",
+      "collectedAt": "2026-12-08T18:44:15.028Z",
       "analysis": {
         "relevance": 72,
         "relevanceLevel": "HIGH",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance",
-            "competition"
-          ],
-          "PSYCHOLOGY_PEDAGOGY": [
-            "education"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktYWZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Guam's Studio B Dance Company 2, Japan's Shiki take top spots at Guam International Dance Festival - guampdn.com",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOamIxLTctcEJkajhtVlg3MzFMcXZzaHV6R1BDNVhnTldMbjEwellEbUE4ZzRXc19tYUoxaEkxb0s1emFneFc3b2Q0ZzlZTk0wRFRQLVNMZjRxRWk0cmUxWmg4WXBNZVBvYjJEQkFoa3h1S2swVlgxLWlYM0tfS1h2ZWd3MERUc0U5dTlZV1YyS3d3NkNDTkllZDFaZVdqck51TDFqWVFSemMyQzFPWWk3M2FmZ3VGVG9ieXVvYi1pTFlscDJ5WVlCVTZBRWZUZDgxZEpWSjNDbEM3R3ZtV3NmTm5sM2Y0RjZ1MFlBTHF3ekdreHEyTjFLeQ?oc=5",
-      "content": "Guam's Studio B Dance Company 2, Japan's Shiki take top spots at Guam International Dance Festival &nbsp;&nbsp; guampdn.com",
-      "publishedAt": "2026-12-07T06:53:00.000Z",
-      "collectedAt": "2026-12-07T19:52:57.245Z",
-      "analysis": {
-        "relevance": 68,
-        "relevanceLevel": "MEDIUM",
         "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance"
+            "championship"
           ],
           "DANCE_WORLD": [
-            "international"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2ZidnY5",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "​Детский Новый год: включи и пой - Вести образования",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnlEYUUyS2FvelJjRS16WlRhaS00MVlmR1BOaHh4alFhSk9VdUlxbzZRRVNqOTV1a2RXcm1DZ2oyNVBsWlBuYTFqSHllVzAzMGJYMWcwa0hteEotQWtnUTEwYlRBUE8tWjE2X2RjMU1ubUxqdUJaREh4b1FGSERER3JnZ0NwQVE3cnpWVG1Law?oc=5",
-      "content": "​Детский Новый год: включи и пой &nbsp;&nbsp; Вести образования",
-      "publishedAt": "2026-12-07T11:14:42.000Z",
-      "collectedAt": "2026-12-07T19:52:56.488Z",
-      "analysis": {
-        "relevance": 59,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "ADJACENT_DOMAIN",
-        "matchedCategories": {
-          "PSYCHOLOGY_PEDAGOGY": [
-            "образован"
-          ],
-          "LOCAL_ECOSYSTEM": [
-            "детск"
-          ],
-          "CONTENT_SIGNAL": [
-            "нов"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": true,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0Z2ZidnY5",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "В Петербурге проходит детский фестиваль по танцам на колясках «Лучик света» - Питерец.ру",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUy1id2tTaDBvS3d1VEJhVXE5SVpodjdhUkQzUjFfTElOQWJSbllPSlJhQWVWZ3hwemtqaXczcEpsb0pCajhESHNNX1owQW5LX3B4S3BvcUhhUzBINnRGdVVqeERqUGpNdGdLazE5TEU2RXc2MGd1ZWVpM0MzQ3E5UERZS2NPSnlfVWhXaDdpWEs1ekJpbXgxMHJ0TmZOOTQ1a2FBc2VlOG54bTY4NHFzX0JTN2pJdw?oc=5",
-      "content": "В Петербурге проходит детский фестиваль по танцам на колясках «Лучик света» &nbsp;&nbsp; Питерец.ру",
-      "publishedAt": "2026-12-07T09:02:33.000Z",
-      "collectedAt": "2026-12-07T19:52:56.488Z",
-      "analysis": {
-        "relevance": 59,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "LOCAL_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "танц"
-          ],
-          "LOCAL_ECOSYSTEM": [
-            "фестиваль",
-            "детск",
-            "танц"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": true,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyYWZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Hull dance school celebrates national titles after breathing new life into historic venue - Hull Live",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlUtdUM3ZWFuR3hZZ1h2RUFkcUxUbTZrLWRsTmVCOFJiSkNmYS0tenMzRVUxbEZvSzRVVmNudzZMZTZlWnlfTURLY25ZUHotYURmYUVTVWtxNGFNSWpwTHlWSzdsQ21NeVZXRnRWUVVWc0VXQ1hyS1ZibEJIOU1DTERVcXpldmUyMFY2N1REUUM3UTFtWFE0Qmh1QkJQaW5ORjlienh0ZllkeHJz?oc=5",
-      "content": "Hull dance school celebrates national titles after breathing new life into historic venue &nbsp;&nbsp; Hull Live",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "collectedAt": "2026-12-07T19:52:57.245Z",
-      "analysis": {
-        "relevance": 41,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance"
+            "world championship"
           ],
           "CONTENT_SIGNAL": [
             "new"
@@ -235,22 +107,84 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWllMGZ2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWluYWZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Студия «Галатея» победила в пяти номинациях на международном конкурсе: кто руководитель - SmolNarod.ru",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUNseUF2QjFfa3FmNElNSm1KbVlReFF3UG5TenA3VFdIT2I0YjAtdURsMExTaFczRFdwdVpUV0lwYUozaWptWFRoOFlyWUg4TzlCSnk2empDNi01Nm9jaGpLSUNSYk4zajNRVWpweE9Ia3VQNHVhY3BJUUk3WFRPVktNbmFhZExmcW5UTWN4TmJORkNzeDdaMVNJeFU?oc=5",
+      "content": "Студия «Галатея» победила в пяти номинациях на международном конкурсе: кто руководитель &nbsp;&nbsp; SmolNarod.ru",
+      "publishedAt": "2026-12-08T08:39:15.000Z",
+      "collectedAt": "2026-12-08T18:44:14.343Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "конкурс"
+          ],
+          "DANCE_WORLD": [
+            "международн",
+            "международ"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkxd2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "South African Dancers Bring Home Seven World Titles From Slovenia - Good Things Guy",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UZmdsX29DUEVDTnNNTE84VUhsWXRtRjdvUG9lUUh4NVEyaEFva2c4LUljZnczV01WUEt3ZmEyY2NaTS15enpYSHc3STlXamhLTV9TQjZQTE45RTl6UDczNmFwdUhrR3NXdFZLNFlva2hDQzNJc1JJTGdrVQ?oc=5",
-      "content": "South African Dancers Bring Home Seven World Titles From Slovenia &nbsp;&nbsp; Good Things Guy",
-      "publishedAt": "2026-12-07T08:00:50.000Z",
-      "collectedAt": "2026-12-07T19:52:57.245Z",
+      "title": "Hillsborough Dukes - Medium [2026 Peewee Show Cheer 2] 2026 Pop Warner National Cheer & Dance Championship - FloCheer",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUJ1VTU0VTQyN2h4X0NvaGF3WnZndEhnU0pBcDdld1hJRVoyaHUwYTZVT29SYjZpc1FyZGxlcXZYSEFwSDhXSGN4ZGRqZGpFVTlkVlVJMDFPcWZnOWtPLUktaVUxWklKbWc5eGRIUzk0eGtlZ1Zxck93ck9HVENtRGZ1Y2ZRN0JuN3A3TXdiZ0ZXVGhtdmpLbHFPTkxIUUhHSXdmZW1vRTZyQmtkN0VJdFI3SG96a1JNQ3ByVmYwZnJZY1JzS0Yxc0Y1WWlwMHNoUE43TU1yYw?oc=5",
+      "content": "Hillsborough Dukes - Medium [2026 Peewee Show Cheer 2] 2026 Pop Warner National Cheer & Dance Championship &nbsp;&nbsp; FloCheer",
+      "publishedAt": "2026-12-08T15:59:46.000Z",
+      "collectedAt": "2026-12-08T18:44:15.027Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance"
+            "dance",
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk4Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Plainfeld Saints Golden Elite Jr Varsity - Day 2 [2026 Show Cheer 2 Large] 2026 Pop Warner National Cheer & Dance Championship - FloCheer",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLWVQMGZlUk9TX0U2YXRsS1dCdjd6OE5qMHEyS05pb3QzNXVSSnRPWHBpcVJuSXJPUW5HMVN1cWxNa0VlN2o1c2Uzc0FWbDlwLXJKcHdvT0NUTG1JcFNMV2Rldjl4VEM1Q0lVTjlXUEtSc3VsS04tTFFRS05YakEwSFNBTzdpQWN0Y3pWV0czUmVpNThBbkFCT2cyZUlQRzVoaExWcnVtWU1yNlpqMll2a0NFdlo4LUtEVU41Xy12aWwzQlpSV2VRbW5RM21rMFlLZVF4dmtXX1dKVXpCSkVDdVdxRUcxQjFqVkJLbV9MY2U2QQ?oc=5",
+      "content": "Plainfeld Saints Golden Elite Jr Varsity - Day 2 [2026 Show Cheer 2 Large] 2026 Pop Warner National Cheer & Dance Championship &nbsp;&nbsp; FloCheer",
+      "publishedAt": "2026-12-07T23:28:56.000Z",
+      "collectedAt": "2026-12-08T18:44:15.028Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
           ]
         },
         "context": {
