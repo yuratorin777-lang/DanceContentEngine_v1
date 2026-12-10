@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-09T21:18:15.347Z",
+  "runAt": "2026-12-10T23:02:22.463Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -13,80 +13,82 @@
   },
   "statistics": {
     "sourcesConfigured": 6,
-    "sourcesSucceeded": 6,
-    "sourcesFailed": 0,
-    "rawFacts": 32,
-    "uniqueFacts": 16,
-    "duplicatesRemoved": 16,
-    "classifiedFacts": 16,
-    "relevantSignals": 5,
-    "durationMs": 1574
+    "sourcesSucceeded": 5,
+    "sourcesFailed": 1,
+    "rawFacts": 34,
+    "uniqueFacts": 21,
+    "duplicatesRemoved": 13,
+    "classifiedFacts": 21,
+    "relevantSignals": 6,
+    "durationMs": 2143
   },
   "distribution": {
     "CORE_DANCE": 4,
-    "LOCAL_ECOSYSTEM": 1
+    "DANCE_WORLD": 1,
+    "LOCAL_DANCE": 1
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 240,
+      "durationMs": 289,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 2,
-      "durationMs": 205,
+      "count": 3,
+      "durationMs": 301,
       "error": null
     },
     {
       "source": "Google News — dance children development",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "durationMs": 250,
-      "error": null
+      "durationMs": 342,
+      "error": "HTTP 429"
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 340,
+      "durationMs": 519,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
       "count": 15,
-      "durationMs": 310,
+      "durationMs": 378,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
-      "count": 0,
-      "durationMs": 225,
+      "count": 1,
+      "durationMs": 307,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWltYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Meet the cult heroes ready to light up World Darts Championship: David Munyua, Nitin Kumar, Motomu Sakai, and more! - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWt3b2k1TDdhaGJzX3ZlY193TXAxN292d01vNUtXenhvOHpIb19laG0zSVptSGhkS2lETXZNZ0tDdzU5eExxWHZKQ29CY0RfdElnMzM1YVJSd0ZpemRHTmJ3cWpSeWNSaFp4Q2ZRNFU2RGlUcWstZEZxNVE0LU1NX0xJMTBwZWtMclM1aHljdUN3VTRqcmVJNV9Nb1JGQXJtb3lTblNUbDlZRkwwUXJfUEZST2JORUYtanQxb0JBOHVhSU9ia0RrMFlISXM0bktUcHdWNnFBMmh4NGFnRy1jWU41cjdBdG1iX09veg?oc=5",
-      "content": "Meet the cult heroes ready to light up World Darts Championship: David Munyua, Nitin Kumar, Motomu Sakai, and more! &nbsp;&nbsp; Sky Sports",
-      "publishedAt": "2026-12-09T07:03:29.000Z",
-      "collectedAt": "2026-12-09T21:18:14.810Z",
+      "title": "Peter Wright, Wayne Mardle and more! World Darts Championship: The best dance moves - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjRpaE9uc2pCTlBfaE9TeHpfVk1aMlBvVVpYc1IzUk9jbWR6MWQ5ZC1pRzNRRXJKcTdlNU02VndodHh2SnBvNGpLVE0tZ1lqNW5QYmoxT29RVG9QR3FnajdjcXZabWtjbGJFNjRHV2daQTZVQUZ1amZUaHk5anRvdk4yUzgySHlMMFhIRjR4M1V0eXR0M3NLUA?oc=5",
+      "content": "Peter Wright, Wayne Mardle and more! World Darts Championship: The best dance moves &nbsp;&nbsp; Sky Sports",
+      "publishedAt": "2026-12-10T17:43:26.000Z",
+      "collectedAt": "2026-12-10T23:02:21.774Z",
       "analysis": {
         "relevance": 72,
         "relevanceLevel": "HIGH",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
+            "dance",
             "championship"
           ],
           "ACTIVITY_CONTEXT": [
@@ -103,25 +105,25 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5d2pidnY5",
-      "source": "Google News — child physical activity",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2pidnY5",
+      "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
-      "sourceWeight": 0.7,
-      "title": "FF EAI Robotics (FFR) Publishes Technical Paper on Its Competition-Winning OmniMind™ Brain, Advances Five-Layer Platform to Build the No. 1 Brain for Physical AI Education - Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQWWM2NTVWQVQ2cTdBd0Mwek5hZ29IcVZETUdYdC1nTUhINVhxbmpHbmV2LWplUGc4UjdOS0kzaGlQMk1MeTI4U2puXzlDbHFhek9LZjdDVmYwU09RQmRYeDlYWjM1VVBlRFc1TmVGd3ZzLUd4ZjllY1A3WGlQa191amxJQUVWcG5QNmJ2eGpEZnF2VEFVMVZkeWhTcEpGUWJOTHc3dVZDUllhcGNaSjhfSHBvTGc2M1pjdV82MXlZdklBX29GQ0VjMVNDdy0tTENxSzRTZjhDc2xnN2I3UmN5d2hMMEQ3UnpGSTkwZVdHZWt0djkxWm5ncjRuV2szaDR1Z08tS1JqbUkwU3BmNnZlQU9aQWNRUTVaMWgwemFnQVA3N3ljS190NjhxbmM2aDNwSmVxNzBuYXpqcWJzOWZCMU9Kc0UyYXVPVU9F?oc=5",
-      "content": "FF EAI Robotics (FFR) Publishes Technical Paper on Its Competition-Winning OmniMind™ Brain, Advances Five-Layer Platform to Build the No. 1 Brain for Physical AI Education &nbsp;&nbsp; Morningstar",
-      "publishedAt": "2026-12-09T13:30:00.000Z",
-      "collectedAt": "2026-12-09T21:18:15.119Z",
+      "sourceWeight": 0.9,
+      "title": "Luke Littler believes there will never be another like him as he goes for World Championship treble as a teenager - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQU0wWG5ubWhjVWdqbVQ4S3l4MU5oVWJLc3pPVWNubExjQUJLekE2Mmx5aktBOUd0WGxaQkZXX0xVZXJNZk1WZWZhUGNaaG10dTFzUmtnMWFYbEo5eGdSYXBKbFo1V2hGUjZPZnJfeURIaDBtZlFFekVPbnFTM2JLaEhXeFhBS2tOdmhYOEI0SjNNZ19fdGhXMzg0el9XWk80WjZzRGg3VTZYa1B5RG5kR0hONFB2TjJJZ2ZqbWxaWDZCcndJVHg3NUN1VmhjVlFqSE96SGlnMk0zNGJGWHRtdW8tbW52Z1pObEE4UzA2MzFZRnl5cHBvNEhZc0ljRnpaS3lXVTljUzZoT3BnT21n?oc=5",
+      "content": "Luke Littler believes there will never be another like him as he goes for World Championship treble as a teenager &nbsp;&nbsp; Irish Independent",
+      "publishedAt": "2026-12-10T16:15:51.000Z",
+      "collectedAt": "2026-12-10T23:02:21.775Z",
       "analysis": {
-        "relevance": 56,
+        "relevance": 68,
         "relevanceLevel": "MEDIUM",
-        "primaryCategory": "CORE_DANCE",
+        "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
-            "competition"
+            "championship"
           ],
-          "PSYCHOLOGY_PEDAGOGY": [
-            "education"
+          "DANCE_WORLD": [
+            "world championship"
           ]
         },
         "context": {
@@ -134,22 +136,87 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk0Z2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "На финале всероссийского конкурса хореографического искусства отличились мичуринские танцоры - Мичуринская правда",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3FVSTNpMlVlNnBfVHVtN0g0RDVrTUh0NVlNbnRNaUJMWm10MHE2YW9IanZaU1I0T09ZQTNvRGQ2Vlp1M25OYTNfMXRaN2RzQ3FUV1FzYXhibHRTMTlZaHhNaG9XN1hvd3dicDVJNDBMekI3VDAzSWF4bTdpUHVsYy1lc1d2b2pBT05xUEllYW1vcmFITTdxT2NkU3BBYkozLTltMU1ma2dFeEc1V1BvMEZmTXlHWG9rM3l6NmM3cHRKUGV0TFBJT1kxYTNZZzJkdnQtNV9BMWlEMTZaTWhYbzFR?oc=5",
+      "content": "На финале всероссийского конкурса хореографического искусства отличились мичуринские танцоры &nbsp;&nbsp; Мичуринская правда",
+      "publishedAt": "2026-12-10T06:42:00.000Z",
+      "collectedAt": "2026-12-10T23:02:20.914Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц",
+            "хореограф"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "конкурс",
+            "хореограф",
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlud2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "DMPS Dance Earns High Marks at State Championships! - Des Moines Public Schools",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzBmcWpwQWp0UF9BNl95VGhtb1hBbWhnRmY2eC13MmJ3UzJGUUZJMG5UTnJnMUExMXU2ejU2NlNsaFgtTlFJTUJiQU9qUXh2cVQ1dVJycGZ5VFZGaGxnNFhLWlVDdG1XdEc5R05LZTNXaEFqRW1NUWdmTG5SZDRUeG8zS1E3Yy1WS2dEaA?oc=5",
-      "content": "DMPS Dance Earns High Marks at State Championships! &nbsp;&nbsp; Des Moines Public Schools",
-      "publishedAt": "2026-12-09T01:22:29.000Z",
-      "collectedAt": "2026-12-09T21:18:14.809Z",
+      "title": "Change to PDC Dancers ahead of World Darts Championship as 'new chapter' is announced - The Sun",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFVWMTNYYkU2UE4wZFYwWlFhMHdwTkhmZzU0WE1HcEZVRmtJeEFoOWtjZXRaa01hNkVLcFl6TE9fa1FscVRHbGM3c3ctdXJucEw1cDJnT3NRemQyLTRVVEk1a3dMWUR2QkpCVFlIWm1JY3g2UWNjUlVCcVFORkRyNExNN0JRb04xU1h1OW5sbmwwOWIyQmpNSkR0ckpmQlE?oc=5",
+      "content": "Change to PDC Dancers ahead of World Darts Championship as 'new chapter' is announced &nbsp;&nbsp; The Sun",
+      "publishedAt": "2026-12-10T11:38:00.000Z",
+      "collectedAt": "2026-12-10T23:02:21.774Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Replay: Mat 4 - 2026 World IBJJF Jiu-Jitsu No-Gi Championship | Dec 10 @ 10 AM - FloGrappling",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdXpqVEV5R3hCSWxERTJyY0hCLUNVTGFUa29OZ2ZpMzlmQ1FCYUFza0tvelMtUVh5cURkYnIyTHUxVlU5TzBLMF93Nm1NWG81ZHVodDdTSmxXWGl0b0h6SEhrQlFHVDMxTjBaMFI4ZW5RVzhLN3o2QTY0QU4yMFFLaWJOZmo4T3N3U29qc2pNNW5tS1FSX3Z5cmZ4NlZsTDNONk9TTWp3OW8zY1Z4MEZ1SkxWNnE0Zw?oc=5",
+      "content": "Replay: Mat 4 - 2026 World IBJJF Jiu-Jitsu No-Gi Championship | Dec 10 @ 10 AM &nbsp;&nbsp; FloGrappling",
+      "publishedAt": "2026-12-10T17:39:47.000Z",
+      "collectedAt": "2026-12-10T23:02:21.774Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance",
             "championship"
           ]
         },
@@ -163,15 +230,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpYWpidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Double triumph for Year 7 pupil as she is crowned Irish Dance World Champion - Northamptonshire Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3ZxTXBsa3pvLXBabVNVa0I3c0FYenlNM2ZLNkUzMzFsejhVQzRWM0d6TUZiQVdoRm1GRHJDRnhEdFp0aFNveldvdWhwVGwteUc3Z0lHem1DcE1nMnYtYVVOLUZWaUZfZFZtbWpZdmlmdWctMlFDVE5Pclp2TVpQTjlVa3JyUG4teW02TDRwR0w0NkJrR3FPWF9yOG9wRXd6NlJkQkZpU3pCLWxWVGs2SG1wU3E5aXllU25aRG9CSzB2NG9XcWdTenpOVjk?oc=5",
-      "content": "Double triumph for Year 7 pupil as she is crowned Irish Dance World Champion &nbsp;&nbsp; Northamptonshire Telegraph",
-      "publishedAt": "2026-12-09T09:02:00.000Z",
-      "collectedAt": "2026-12-09T21:18:14.809Z",
+      "title": "SA’s top young dancer winner revealed soon - Adelaide Now",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbG93NHNOYVNnb01GMDRoLThpa0ZLOHZQUVk3TjFKQjQycjRXU3h0V3VnYnoteFRxeHNpSkx6b1E5Y1FVbld1VmxuNkRKOVk2UjBMbUFhVTBhUHNmd3J5eWNFbTdoNExaSGhDRFNVZVZEMlJucldzZFNldkNQSWdkU083VndVT09udXBqZGNxa3k0STlxYlUxSHJfR3huYjdoRjJwSGVnaWIxNkRQQVQ2OWNtVGhYcFM0d1VzdmdCRXVKQ3NRdlBsaUthTk1neThXVzBhdWE3bUFrZ04zNjlTWXhYdWdZQmIwcjN5ajIxcTZWUHp0WUhsdDROMS1iLU1xaDh4bmgwOXQ?oc=5",
+      "content": "SA’s top young dancer winner revealed soon &nbsp;&nbsp; Adelaide Now",
+      "publishedAt": "2026-12-10T09:55:10.000Z",
+      "collectedAt": "2026-12-10T23:02:21.775Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -185,37 +252,6 @@
           "local": false,
           "russia": false,
           "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2MGZ2eDNs",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "В Новой Зеландии детский танец хака вызвал споры - Haberler",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92cm4wY0FxUjhCRTBuTlhta1JzZVJHR0NVQ1dFaENTZHBVYVhILTBRS3NZNC1wSFlldldyczUtX3F6TXRpM2JwLVk4WUdoeFVKVV9wSzBfRQ?oc=5",
-      "content": "В Новой Зеландии детский танец хака вызвал споры &nbsp;&nbsp; Haberler",
-      "publishedAt": "2026-12-09T12:46:04.000Z",
-      "collectedAt": "2026-12-09T21:18:14.220Z",
-      "analysis": {
-        "relevance": 27,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "LOCAL_ECOSYSTEM",
-        "matchedCategories": {
-          "LOCAL_ECOSYSTEM": [
-            "детск"
-          ],
-          "CONTENT_SIGNAL": [
-            "нов"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": true,
-          "global": false
         },
         "isFact": true,
         "confidence": 0.8
