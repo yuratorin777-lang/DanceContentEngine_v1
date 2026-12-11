@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-10T23:02:22.463Z",
+  "runAt": "2026-12-11T23:43:00.551Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -13,110 +13,79 @@
   },
   "statistics": {
     "sourcesConfigured": 6,
-    "sourcesSucceeded": 5,
-    "sourcesFailed": 1,
-    "rawFacts": 34,
-    "uniqueFacts": 21,
-    "duplicatesRemoved": 13,
-    "classifiedFacts": 21,
-    "relevantSignals": 6,
-    "durationMs": 2143
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 30,
+    "uniqueFacts": 18,
+    "duplicatesRemoved": 12,
+    "classifiedFacts": 18,
+    "relevantSignals": 8,
+    "durationMs": 1973
   },
   "distribution": {
-    "CORE_DANCE": 4,
     "DANCE_WORLD": 1,
-    "LOCAL_DANCE": 1
+    "LOCAL_DANCE": 3,
+    "CORE_DANCE": 3,
+    "ADJACENT_DOMAIN": 1
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 289,
+      "durationMs": 290,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 3,
-      "durationMs": 301,
+      "count": 4,
+      "durationMs": 305,
       "error": null
     },
     {
       "source": "Google News — dance children development",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "durationMs": 342,
-      "error": "HTTP 429"
+      "durationMs": 324,
+      "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 519,
+      "durationMs": 438,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 15,
-      "durationMs": 378,
+      "count": 11,
+      "durationMs": 343,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
-      "count": 1,
-      "durationMs": 307,
+      "count": 0,
+      "durationMs": 268,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWltYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Peter Wright, Wayne Mardle and more! World Darts Championship: The best dance moves - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjRpaE9uc2pCTlBfaE9TeHpfVk1aMlBvVVpYc1IzUk9jbWR6MWQ5ZC1pRzNRRXJKcTdlNU02VndodHh2SnBvNGpLVE0tZ1lqNW5QYmoxT29RVG9QR3FnajdjcXZabWtjbGJFNjRHV2daQTZVQUZ1amZUaHk5anRvdk4yUzgySHlMMFhIRjR4M1V0eXR0M3NLUA?oc=5",
-      "content": "Peter Wright, Wayne Mardle and more! World Darts Championship: The best dance moves &nbsp;&nbsp; Sky Sports",
-      "publishedAt": "2026-12-10T17:43:26.000Z",
-      "collectedAt": "2026-12-10T23:02:21.774Z",
+      "title": "A New Era for TVS Racing: TVS Motor Enters Moto2 World Championship with 50% Ownership of REDS Racing - Macau Business",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzVvU2F5Z2VFY1ZZMWF0ZWNERmFMODNVWjJRMko4NENndVRGT2RCQ1otcWNMeVZkUWczQUxLRlR1TkNzOTZSME1LMjROSVRsX29YS2VwUGFrWU5oWC1XUDNZN0cyTFZuSHRzekdOa0tXRDl3UjJUbFNiUnlrUDJKbHNydl9ScnhXTmgtYXVSS1FidHM0amx2bF9sT0NhTExPZ24ySGx1SnVsaWRlTndqRlFtTVUzT2pRdXMtSlU0UDQtX2tC?oc=5",
+      "content": "A New Era for TVS Racing: TVS Motor Enters Moto2 World Championship with 50% Ownership of REDS Racing &nbsp;&nbsp; Macau Business",
+      "publishedAt": "2026-12-11T13:59:20.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
       "analysis": {
         "relevance": 72,
         "relevanceLevel": "HIGH",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance",
-            "championship"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2pidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Luke Littler believes there will never be another like him as he goes for World Championship treble as a teenager - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQU0wWG5ubWhjVWdqbVQ4S3l4MU5oVWJLc3pPVWNubExjQUJLekE2Mmx5aktBOUd0WGxaQkZXX0xVZXJNZk1WZWZhUGNaaG10dTFzUmtnMWFYbEo5eGdSYXBKbFo1V2hGUjZPZnJfeURIaDBtZlFFekVPbnFTM2JLaEhXeFhBS2tOdmhYOEI0SjNNZ19fdGhXMzg0el9XWk80WjZzRGg3VTZYa1B5RG5kR0hONFB2TjJJZ2ZqbWxaWDZCcndJVHg3NUN1VmhjVlFqSE96SGlnMk0zNGJGWHRtdW8tbW52Z1pObEE4UzA2MzFZRnl5cHBvNEhZc0ljRnpaS3lXVTljUzZoT3BnT21n?oc=5",
-      "content": "Luke Littler believes there will never be another like him as he goes for World Championship treble as a teenager &nbsp;&nbsp; Irish Independent",
-      "publishedAt": "2026-12-10T16:15:51.000Z",
-      "collectedAt": "2026-12-10T23:02:21.775Z",
-      "analysis": {
-        "relevance": 68,
-        "relevanceLevel": "MEDIUM",
         "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
@@ -124,69 +93,6 @@
           ],
           "DANCE_WORLD": [
             "world championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk0Z2ZidnY5",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "На финале всероссийского конкурса хореографического искусства отличились мичуринские танцоры - Мичуринская правда",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3FVSTNpMlVlNnBfVHVtN0g0RDVrTUh0NVlNbnRNaUJMWm10MHE2YW9IanZaU1I0T09ZQTNvRGQ2Vlp1M25OYTNfMXRaN2RzQ3FUV1FzYXhibHRTMTlZaHhNaG9XN1hvd3dicDVJNDBMekI3VDAzSWF4bTdpUHVsYy1lc1d2b2pBT05xUEllYW1vcmFITTdxT2NkU3BBYkozLTltMU1ma2dFeEc1V1BvMEZmTXlHWG9rM3l6NmM3cHRKUGV0TFBJT1kxYTNZZzJkdnQtNV9BMWlEMTZaTWhYbzFR?oc=5",
-      "content": "На финале всероссийского конкурса хореографического искусства отличились мичуринские танцоры &nbsp;&nbsp; Мичуринская правда",
-      "publishedAt": "2026-12-10T06:42:00.000Z",
-      "collectedAt": "2026-12-10T23:02:20.914Z",
-      "analysis": {
-        "relevance": 59,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "LOCAL_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "танц",
-            "хореограф"
-          ],
-          "LOCAL_ECOSYSTEM": [
-            "конкурс",
-            "хореограф",
-            "танц"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": true,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlud2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Change to PDC Dancers ahead of World Darts Championship as 'new chapter' is announced - The Sun",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFVWMTNYYkU2UE4wZFYwWlFhMHdwTkhmZzU0WE1HcEZVRmtJeEFoOWtjZXRaa01hNkVLcFl6TE9fa1FscVRHbGM3c3ctdXJucEw1cDJnT3NRemQyLTRVVEk1a3dMWUR2QkpCVFlIWm1JY3g2UWNjUlVCcVFORkRyNExNN0JRb04xU1h1OW5sbmwwOWIyQmpNSkR0ckpmQlE?oc=5",
-      "content": "Change to PDC Dancers ahead of World Darts Championship as 'new chapter' is announced &nbsp;&nbsp; The Sun",
-      "publishedAt": "2026-12-10T11:38:00.000Z",
-      "collectedAt": "2026-12-10T23:02:21.774Z",
-      "analysis": {
-        "relevance": 41,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance",
-            "championship"
           ],
           "CONTENT_SIGNAL": [
             "new"
@@ -202,15 +108,108 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlnYWZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Ритмы детства в ритмах танца - Куда сходить в Москве",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLUk2WmVTRUhhbHBmeERMMlBYX3R4VGQyMVBySnliS1VENHhtX3VobE1UMXpORVdDMmhEVndEM0lHVWpDbjZ4XzZmRmFpd3REYVM1VUg5U24xUGYtekdmcXNYQ0FRaGdGcDVseXVGelJoby1TZk5PR2gzOXJmNi0zMA?oc=5",
+      "content": "Ритмы детства в ритмах танца &nbsp;&nbsp; Куда сходить в Москве",
+      "publishedAt": "2026-12-11T06:19:32.000Z",
+      "collectedAt": "2026-12-11T23:42:59.176Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1ZWZ2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Иркутские коллективы «Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» - Глагол. Иркутское обозрение",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ubUFYQ3JsMWp3aEN4X2Rhdzl5b2tjU1lzaUpkcDRxZVh3N0tvWVVnb0NtTVJJbHZ1T2JGa0trV1V5UmctSWVhcEIxbEFEdlFI?oc=5",
+      "content": "Иркутские коллективы «Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» &nbsp;&nbsp; Глагол. Иркутское обозрение",
+      "publishedAt": "2026-12-11T04:54:55.000Z",
+      "collectedAt": "2026-12-11T23:42:59.176Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzZWZ2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "«Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» - НИА-Байкал",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ucDNmMmZGYlZuSGFiNzJPd1ZTZVBydDNWUnZuSVpXUlB4VEhkTUMwU2NtLW5WNXFxdDBRdVhKNjd3U2JWRHptVQ?oc=5",
+      "content": "«Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» &nbsp;&nbsp; НИА-Байкал",
+      "publishedAt": "2026-12-11T06:33:37.000Z",
+      "collectedAt": "2026-12-11T23:42:59.176Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Replay: Mat 4 - 2026 World IBJJF Jiu-Jitsu No-Gi Championship | Dec 10 @ 10 AM - FloGrappling",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdXpqVEV5R3hCSWxERTJyY0hCLUNVTGFUa29OZ2ZpMzlmQ1FCYUFza0tvelMtUVh5cURkYnIyTHUxVlU5TzBLMF93Nm1NWG81ZHVodDdTSmxXWGl0b0h6SEhrQlFHVDMxTjBaMFI4ZW5RVzhLN3o2QTY0QU4yMFFLaWJOZmo4T3N3U29qc2pNNW5tS1FSX3Z5cmZ4NlZsTDNONk9TTWp3OW8zY1Z4MEZ1SkxWNnE0Zw?oc=5",
-      "content": "Replay: Mat 4 - 2026 World IBJJF Jiu-Jitsu No-Gi Championship | Dec 10 @ 10 AM &nbsp;&nbsp; FloGrappling",
-      "publishedAt": "2026-12-10T17:39:47.000Z",
-      "collectedAt": "2026-12-10T23:02:21.774Z",
+      "title": "Oliver Taza vs Felipe Porto 2026 World IBJJF Jiu-Jitsu No-Gi Championship - FloGrappling",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORUhWcFBwWHBrbGpockVJMGhYcnFRd2Zndy1JUTUxWS1EQkRUeWZDWU9paWhhMlNUSGtlSURnbTg0N2tsQ1R0bXJINThBQTlvT2EzdFNKcDhXemVtbHU4ekdlR29NWEsxWWdxdXFXNC1TeG9QV0ZBRC1CLVRRb3UtOTljcEc4WEk2SjA0NjB1VUJ2OGd5RTRibFpSejZCM3RsRkMzcm9GMXpybThuYUZ0NndnbmkwUTFH?oc=5",
+      "content": "Oliver Taza vs Felipe Porto 2026 World IBJJF Jiu-Jitsu No-Gi Championship &nbsp;&nbsp; FloGrappling",
+      "publishedAt": "2026-12-11T22:10:07.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -230,22 +229,81 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpYWpidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6Z2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "SA’s top young dancer winner revealed soon - Adelaide Now",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbG93NHNOYVNnb01GMDRoLThpa0ZLOHZQUVk3TjFKQjQycjRXU3h0V3VnYnoteFRxeHNpSkx6b1E5Y1FVbld1VmxuNkRKOVk2UjBMbUFhVTBhUHNmd3J5eWNFbTdoNExaSGhDRFNVZVZEMlJucldzZFNldkNQSWdkU083VndVT09udXBqZGNxa3k0STlxYlUxSHJfR3huYjdoRjJwSGVnaWIxNkRQQVQ2OWNtVGhYcFM0d1VzdmdCRXVKQ3NRdlBsaUthTk1neThXVzBhdWE3bUFrZ04zNjlTWXhYdWdZQmIwcjN5ajIxcTZWUHp0WUhsdDROMS1iLU1xaDh4bmgwOXQ?oc=5",
-      "content": "SA’s top young dancer winner revealed soon &nbsp;&nbsp; Adelaide Now",
-      "publishedAt": "2026-12-10T09:55:10.000Z",
-      "collectedAt": "2026-12-10T23:02:21.775Z",
+      "title": "What to watch this weekend in international sports - CBC",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYmk2YTBxVUs3bE5oamptbWVqdDJBVHh0MUhzRXowSFhwdVBkUDlvcXpwclFxN0NpTElJd2xobHdTbXMxRGdPTEpVaWQwRkVRVWVyRmVpY3lFbjE4Rm9tdkU2VnZBRDY3aExiTkR1SG5zeFNMNjlpTERxUGtIbTYzbS0xWVAtUmktUTVQb0F0NjFMLWM1ZFh4aThFS25jM0t5QTdPU0c4Z1RrelNsWC15WERYdVFlNTNqYjdwTTNVYW56Ul9Jd2tvaTRRZ1VtUQ?oc=5",
+      "content": "What to watch this weekend in international sports &nbsp;&nbsp; CBC",
+      "publishedAt": "2026-12-11T22:41:42.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "ADJACENT_DOMAIN",
+        "matchedCategories": {
+          "DANCE_WORLD": [
+            "international"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World's Top Squash Teams Gather in Cheongju for 2026 Championships - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTNDQ3JtUnJxSWVfYkNFdFJqSHJUTWV6M2tPSGIwYjh6S1FVS1FsQUpUM29wTlpwb2cxWW5tdGNuM0I3Yngzbzl2TXJJekpQN25KdjVObXZycTRiVHUzT1ZFdHNjUjZTc0oxNk1OQlV5a3RXSk5xdk12a3VpLWNpUXp3ZXVOUQ?oc=5",
+      "content": "World's Top Squash Teams Gather in Cheongju for 2026 Championships &nbsp;&nbsp; 조선일보",
+      "publishedAt": "2026-12-11T07:27:59.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance"
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "University Student Wins Gold at World Robotics Championship in South Korea - Hungary Today",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFdDYjVweWRmS0dWSVZuNjJIX2JoY1lWckF5blVHaVpmSkFhRXduM0RKSFlOemNCbnpKSUxGLXdBa29GZnhMdDV1dUF2aTJRUG41MTRCVkhuZXlwR2ZLSUdQcGxoX0JjSFdEenpnOW9CdWtaRFIxemtxaHhFc2hKMWdNeXBTUHlzaWdhUWtVZGl3VEZ3OWJ1c1A1TFdFWEdY?oc=5",
+      "content": "University Student Wins Gold at World Robotics Championship in South Korea &nbsp;&nbsp; Hungary Today",
+      "publishedAt": "2026-12-11T08:26:08.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
           ]
         },
         "context": {

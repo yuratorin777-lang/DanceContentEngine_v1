@@ -1,0 +1,319 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-11T23:43:00.551Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 30,
+    "uniqueFacts": 18,
+    "duplicatesRemoved": 12,
+    "classifiedFacts": 18,
+    "relevantSignals": 8,
+    "durationMs": 1973
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "LOCAL_DANCE": 3,
+    "CORE_DANCE": 3,
+    "ADJACENT_DOMAIN": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 290,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 4,
+      "durationMs": 305,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 324,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 438,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 11,
+      "durationMs": 343,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 268,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "A New Era for TVS Racing: TVS Motor Enters Moto2 World Championship with 50% Ownership of REDS Racing - Macau Business",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzVvU2F5Z2VFY1ZZMWF0ZWNERmFMODNVWjJRMko4NENndVRGT2RCQ1otcWNMeVZkUWczQUxLRlR1TkNzOTZSME1LMjROSVRsX29YS2VwUGFrWU5oWC1XUDNZN0cyTFZuSHRzekdOa0tXRDl3UjJUbFNiUnlrUDJKbHNydl9ScnhXTmgtYXVSS1FidHM0amx2bF9sT0NhTExPZ24ySGx1SnVsaWRlTndqRlFtTVUzT2pRdXMtSlU0UDQtX2tC?oc=5",
+      "content": "A New Era for TVS Racing: TVS Motor Enters Moto2 World Championship with 50% Ownership of REDS Racing &nbsp;&nbsp; Macau Business",
+      "publishedAt": "2026-12-11T13:59:20.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlnYWZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Ритмы детства в ритмах танца - Куда сходить в Москве",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLUk2WmVTRUhhbHBmeERMMlBYX3R4VGQyMVBySnliS1VENHhtX3VobE1UMXpORVdDMmhEVndEM0lHVWpDbjZ4XzZmRmFpd3REYVM1VUg5U24xUGYtekdmcXNYQ0FRaGdGcDVseXVGelJoby1TZk5PR2gzOXJmNi0zMA?oc=5",
+      "content": "Ритмы детства в ритмах танца &nbsp;&nbsp; Куда сходить в Москве",
+      "publishedAt": "2026-12-11T06:19:32.000Z",
+      "collectedAt": "2026-12-11T23:42:59.176Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1ZWZ2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Иркутские коллективы «Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» - Глагол. Иркутское обозрение",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ubUFYQ3JsMWp3aEN4X2Rhdzl5b2tjU1lzaUpkcDRxZVh3N0tvWVVnb0NtTVJJbHZ1T2JGa0trV1V5UmctSWVhcEIxbEFEdlFI?oc=5",
+      "content": "Иркутские коллективы «Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» &nbsp;&nbsp; Глагол. Иркутское обозрение",
+      "publishedAt": "2026-12-11T04:54:55.000Z",
+      "collectedAt": "2026-12-11T23:42:59.176Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzZWZ2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "«Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» - НИА-Байкал",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ucDNmMmZGYlZuSGFiNzJPd1ZTZVBydDNWUnZuSVpXUlB4VEhkTUMwU2NtLW5WNXFxdDBRdVhKNjd3U2JWRHptVQ?oc=5",
+      "content": "«Солнышко» и «Шаги» впервые дали совместный концерт «Не стой, танцуй!» &nbsp;&nbsp; НИА-Байкал",
+      "publishedAt": "2026-12-11T06:33:37.000Z",
+      "collectedAt": "2026-12-11T23:42:59.176Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Oliver Taza vs Felipe Porto 2026 World IBJJF Jiu-Jitsu No-Gi Championship - FloGrappling",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORUhWcFBwWHBrbGpockVJMGhYcnFRd2Zndy1JUTUxWS1EQkRUeWZDWU9paWhhMlNUSGtlSURnbTg0N2tsQ1R0bXJINThBQTlvT2EzdFNKcDhXemVtbHU4ekdlR29NWEsxWWdxdXFXNC1TeG9QV0ZBRC1CLVRRb3UtOTljcEc4WEk2SjA0NjB1VUJ2OGd5RTRibFpSejZCM3RsRkMzcm9GMXpybThuYUZ0NndnbmkwUTFH?oc=5",
+      "content": "Oliver Taza vs Felipe Porto 2026 World IBJJF Jiu-Jitsu No-Gi Championship &nbsp;&nbsp; FloGrappling",
+      "publishedAt": "2026-12-11T22:10:07.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "What to watch this weekend in international sports - CBC",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYmk2YTBxVUs3bE5oamptbWVqdDJBVHh0MUhzRXowSFhwdVBkUDlvcXpwclFxN0NpTElJd2xobHdTbXMxRGdPTEpVaWQwRkVRVWVyRmVpY3lFbjE4Rm9tdkU2VnZBRDY3aExiTkR1SG5zeFNMNjlpTERxUGtIbTYzbS0xWVAtUmktUTVQb0F0NjFMLWM1ZFh4aThFS25jM0t5QTdPU0c4Z1RrelNsWC15WERYdVFlNTNqYjdwTTNVYW56Ul9Jd2tvaTRRZ1VtUQ?oc=5",
+      "content": "What to watch this weekend in international sports &nbsp;&nbsp; CBC",
+      "publishedAt": "2026-12-11T22:41:42.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "ADJACENT_DOMAIN",
+        "matchedCategories": {
+          "DANCE_WORLD": [
+            "international"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World's Top Squash Teams Gather in Cheongju for 2026 Championships - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTNDQ3JtUnJxSWVfYkNFdFJqSHJUTWV6M2tPSGIwYjh6S1FVS1FsQUpUM29wTlpwb2cxWW5tdGNuM0I3Yngzbzl2TXJJekpQN25KdjVObXZycTRiVHUzT1ZFdHNjUjZTc0oxNk1OQlV5a3RXSk5xdk12a3VpLWNpUXp3ZXVOUQ?oc=5",
+      "content": "World's Top Squash Teams Gather in Cheongju for 2026 Championships &nbsp;&nbsp; 조선일보",
+      "publishedAt": "2026-12-11T07:27:59.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "University Student Wins Gold at World Robotics Championship in South Korea - Hungary Today",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFdDYjVweWRmS0dWSVZuNjJIX2JoY1lWckF5blVHaVpmSkFhRXduM0RKSFlOemNCbnpKSUxGLXdBa29GZnhMdDV1dUF2aTJRUG41MTRCVkhuZXlwR2ZLSUdQcGxoX0JjSFdEenpnOW9CdWtaRFIxemtxaHhFc2hKMWdNeXBTUHlzaWdhUWtVZGl3VEZ3OWJ1c1A1TFdFWEdY?oc=5",
+      "content": "University Student Wins Gold at World Robotics Championship in South Korea &nbsp;&nbsp; Hungary Today",
+      "publishedAt": "2026-12-11T08:26:08.000Z",
+      "collectedAt": "2026-12-11T23:42:59.938Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
