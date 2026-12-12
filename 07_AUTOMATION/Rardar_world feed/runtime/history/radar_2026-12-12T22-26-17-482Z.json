@@ -1,0 +1,257 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-12T22:26:17.475Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 4,
+    "sourcesFailed": 2,
+    "rawFacts": 25,
+    "uniqueFacts": 16,
+    "duplicatesRemoved": 9,
+    "classifiedFacts": 16,
+    "relevantSignals": 6,
+    "durationMs": 2387
+  },
+  "distribution": {
+    "DANCE_WORLD": 2,
+    "CORE_DANCE": 3,
+    "LOCAL_ECOSYSTEM": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": false,
+      "count": 0,
+      "durationMs": 566,
+      "error": "HTTP 429"
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 2,
+      "durationMs": 402,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 2,
+      "durationMs": 375,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 403,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 6,
+      "durationMs": 336,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": false,
+      "count": 0,
+      "durationMs": 278,
+      "error": "HTTP 429"
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Luke Littler to miss SPOTY to focus on World Championship hat-trick bid - Chelmsford Weekly News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFpTd0M1WldfcFM1N282QkExdFN1LUxkMEZ0S29pb0s1V1czQmdvY19CZ2hmNGJFc21qNTByNFpGOGZRUWdMYnFBdjl0Z0Jhak56OFZkWkpyQUhLeVF0ckc2TGhpdF8yTEUtYTFjWGpfVkgtTGg2N213Q2twU2hZUW1UTlZvZE00M3VaS1hPRTJ1aVRwQWpxSk1zVURpdkUybGM2RTR3OHhFd1pnS0lic1VIYWJWUGJzMkdjalI3MS13dw?oc=5",
+      "content": "Luke Littler to miss SPOTY to focus on World Championship hat-trick bid &nbsp;&nbsp; Chelmsford Weekly News",
+      "publishedAt": "2026-12-12T12:01:53.000Z",
+      "collectedAt": "2026-12-12T22:26:16.835Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3MGZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Blackpool girls selected for world championships face prom ban - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5raDBGNEQtdUtuQnVVVDExOVBKa0lOU0tUcFNQTll5T1E4Xzl4RjR6bWJ6QWdNZWJVdmNhMkVGd08tYm43X2RQalkyMk5EeDJhaGZkbU9fRlVWLTQ?oc=5",
+      "content": "Blackpool girls selected for world championships face prom ban &nbsp;&nbsp; BBC",
+      "publishedAt": "2026-12-12T07:16:04.000Z",
+      "collectedAt": "2026-12-12T22:26:16.834Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship",
+            "Blackpool"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4a2Z2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "NXT Championship - WWE",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yZThJemhTcjNjd1dLa3JyYTVYcUtQY29ZWHNXZVRIWnc5YWdiaDFkajA2clJvNEUwRzNmaWNTS1UtamtkU2p2WUtjckc1enNhakw4RmRQZ3l1b2dYTkE?oc=5",
+      "content": "NXT Championship &nbsp;&nbsp; WWE",
+      "publishedAt": "2026-12-12T16:56:10.000Z",
+      "collectedAt": "2026-12-12T22:26:16.834Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzYWpidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Today at the World Darts Championship 2027: Prize money, full Saturday order of play, trophy, watch - The Scotsman",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPeU9qVUtFaHlkLUt5U2VNYm1PbzJWVnVOUFhKbWJIREVhT0ZpNGJCbWM3aWZ0M3A1WUY1WmJWeFh3amVGeVB1NGpUQVJXa3Y4VHlvQktDdXhoVXB1cGlpNUZ3bXViUzJRX1ctbUJOVjRmakNyUnVTNGJrWHV2TVBBS29pV0FrLUpoMFIzTkN3SGJsOU5rY0dpeHM5ajF1bUdLNThlVG1ONlVGcnRJRjEwNVNJUTZCZVNxNGZkeHI1b3RmaFAweHNuaEVBcjRlejk2eDRWNXhxR3BMUl94T3dyeHhGMVZULUQ4OS1iSTZWS1BKU0V3aDJQTkFkR21jZXlRcm9WT2xhdnJmVTlRUGFNUk9YVzhyTzVoczRjdTVlVkR2QzV4UENNVDhyZGVzUGhF?oc=5",
+      "content": "Today at the World Darts Championship 2027: Prize money, full Saturday order of play, trophy, watch &nbsp;&nbsp; The Scotsman",
+      "publishedAt": "2026-12-12T08:58:00.000Z",
+      "collectedAt": "2026-12-12T22:26:16.835Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship day two features a 16-year-old debutant - Flashscore.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1otUXRXZjR1aUJvVUp6UUI2c1Y1RVlZSklBSklRREdRcWpuVUNZOTFkN3NqSDF5TWdwNmF3Z1BfTTcyR1hSYlZfMGR0RjBSaWRQS0pZNC1MY1BFNXFjWTJuSTZkWFU2cmpMUEZBSFVRTm1oX3VGdG1WUE1ScV9mUldGX0JRX0pxZ3FFeHp4bGZKYUtNZnd3M0EwWEF6eldHck5KZVZR?oc=5",
+      "content": "World Darts Championship day two features a 16-year-old debutant &nbsp;&nbsp; Flashscore.com",
+      "publishedAt": "2026-12-12T12:19:30.000Z",
+      "collectedAt": "2026-12-12T22:26:16.835Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlmMGZ2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Новогодний фестиваль прошел в Музее Победы | Победа РФ | Новость от 12.12.2026 - Российское информационное агентство \"Победа РФ\"",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01ZnRuMmV1dGhYcFVVdlQwVGFvNUZDZTFtcmtibTZBODVGTTlYVmZLUkJXSHJVRERsNk1jNmdJNmlqTHVZeDQxSm5SUVRQbVFQZlFmYXlsRjRkOENid0o1U3Z4a3B0aE1sX1pTZ05HZ3ZYMU1iY2ktaVBsNWVJdE0?oc=5",
+      "content": "Новогодний фестиваль прошел в Музее Победы | Победа РФ | Новость от 12.12.2026 &nbsp;&nbsp; Российское информационное агентство \"Победа РФ\"",
+      "publishedAt": "2026-12-12T16:30:21.000Z",
+      "collectedAt": "2026-12-12T22:26:16.057Z",
+      "analysis": {
+        "relevance": 27,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "фестиваль"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
