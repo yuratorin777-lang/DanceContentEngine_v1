@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-12T22:26:17.475Z",
+  "runAt": "2026-12-13T21:54:08.692Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -13,88 +13,85 @@
   },
   "statistics": {
     "sourcesConfigured": 6,
-    "sourcesSucceeded": 4,
-    "sourcesFailed": 2,
-    "rawFacts": 25,
-    "uniqueFacts": 16,
-    "duplicatesRemoved": 9,
-    "classifiedFacts": 16,
-    "relevantSignals": 6,
-    "durationMs": 2387
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 26,
+    "uniqueFacts": 12,
+    "duplicatesRemoved": 14,
+    "classifiedFacts": 12,
+    "relevantSignals": 4,
+    "durationMs": 1777
   },
   "distribution": {
-    "DANCE_WORLD": 2,
-    "CORE_DANCE": 3,
-    "LOCAL_ECOSYSTEM": 1
+    "DANCE_WORLD": 3,
+    "CORE_DANCE": 1
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "durationMs": 566,
-      "error": "HTTP 429"
+      "durationMs": 246,
+      "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 2,
-      "durationMs": 402,
+      "count": 1,
+      "durationMs": 240,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
-      "count": 2,
-      "durationMs": 375,
+      "count": 0,
+      "durationMs": 290,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 403,
+      "durationMs": 418,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 6,
-      "durationMs": 336,
+      "count": 10,
+      "durationMs": 325,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "durationMs": 278,
-      "error": "HTTP 429"
+      "durationMs": 254,
+      "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzd2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Luke Littler to miss SPOTY to focus on World Championship hat-trick bid - Chelmsford Weekly News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFpTd0M1WldfcFM1N282QkExdFN1LUxkMEZ0S29pb0s1V1czQmdvY19CZ2hmNGJFc21qNTByNFpGOGZRUWdMYnFBdjl0Z0Jhak56OFZkWkpyQUhLeVF0ckc2TGhpdF8yTEUtYTFjWGpfVkgtTGg2N213Q2twU2hZUW1UTlZvZE00M3VaS1hPRTJ1aVRwQWpxSk1zVURpdkUybGM2RTR3OHhFd1pnS0lic1VIYWJWUGJzMkdjalI3MS13dw?oc=5",
-      "content": "Luke Littler to miss SPOTY to focus on World Championship hat-trick bid &nbsp;&nbsp; Chelmsford Weekly News",
-      "publishedAt": "2026-12-12T12:01:53.000Z",
-      "collectedAt": "2026-12-12T22:26:16.835Z",
+      "title": "South Orange Irish Dancers Qualify for Nationals and World Championships - The Village Green",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUhJMFM3YzZSS0RVdWl4NXFhOWJDQ3g2UXRIdV9sVlRaczFvQ1BCM0c4c09jRkZTV0I0QkxyVExPQ0dfUnRFUk1qdG9oZVJfaEQzZTQzekd2SWs2VzVUUUxJSV9rZHY5Wi1NQ2YxLXdvS0g4RWc1RDc1T2doeFotaThKTk5MNWxWbjFhUnJoT0xPOWQ2eElGT2pyaVdHaU1TM1M1dDFPLTVEcEJaOVZQdVBhQQ?oc=5",
+      "content": "South Orange Irish Dancers Qualify for Nationals and World Championships &nbsp;&nbsp; The Village Green",
+      "publishedAt": "2026-12-13T13:00:33.000Z",
+      "collectedAt": "2026-12-13T21:54:08.110Z",
       "analysis": {
-        "relevance": 72,
-        "relevanceLevel": "HIGH",
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
         "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
+            "dance",
             "championship"
           ],
           "DANCE_WORLD": [
             "world championship"
-          ],
-          "CONTENT_SIGNAL": [
-            "new"
           ]
         },
         "context": {
@@ -107,15 +104,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3MGZ2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Blackpool girls selected for world championships face prom ban - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5raDBGNEQtdUtuQnVVVDExOVBKa0lOU0tUcFNQTll5T1E4Xzl4RjR6bWJ6QWdNZWJVdmNhMkVGd08tYm43X2RQalkyMk5EeDJhaGZkbU9fRlVWLTQ?oc=5",
-      "content": "Blackpool girls selected for world championships face prom ban &nbsp;&nbsp; BBC",
-      "publishedAt": "2026-12-12T07:16:04.000Z",
-      "collectedAt": "2026-12-12T22:26:16.834Z",
+      "title": "Beau Greaves becomes second woman ever to win at Darts World Championships - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSTkwSjI2eFhsS1FVZjBJRXl6d2c3NkFPOUNfZ2ZBWVNhM3ltYzNkbmJIVmZTdlN5LTZKNi1WWERpeVMtYW4xUjh3SlNEYkJWYzJKY0xJLUlFVkw3RGFHb200S1JmYmJQUnFWaTJ4elpiejQtcHgxNTZYQmV6TzduT3hhQ09ZWjA5RVdYUGtTZFJZd3lYNDlnYTh6NWZ6NG9pbW8zUkxOa3k2NWNhQ2R6dU02QU5vc2lhTlNzZW5sdzMyVnNEWjFlbg?oc=5",
+      "content": "Beau Greaves becomes second woman ever to win at Darts World Championships &nbsp;&nbsp; The Times",
+      "publishedAt": "2026-12-12T22:17:01.000Z",
+      "collectedAt": "2026-12-13T21:54:08.111Z",
       "analysis": {
         "relevance": 68,
         "relevanceLevel": "MEDIUM",
@@ -125,8 +122,7 @@
             "championship"
           ],
           "DANCE_WORLD": [
-            "world championship",
-            "Blackpool"
+            "world championship"
           ]
         },
         "context": {
@@ -139,115 +135,59 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4a2Z2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2pidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "NXT Championship - WWE",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yZThJemhTcjNjd1dLa3JyYTVYcUtQY29ZWHNXZVRIWnc5YWdiaDFkajA2clJvNEUwRzNmaWNTS1UtamtkU2p2WUtjckc1enNhakw4RmRQZ3l1b2dYTkE?oc=5",
-      "content": "NXT Championship &nbsp;&nbsp; WWE",
-      "publishedAt": "2026-12-12T16:56:10.000Z",
-      "collectedAt": "2026-12-12T22:26:16.834Z",
+      "title": "Beau Greaves becomes second woman to win World Championship match after whitewashing James Wade at Alexandra Palace - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONnNLSTVVMkoyS2xpUG1XME5KRUFXVE02TVdMUi1LRUkzMzlETTdlOUtwX05LRXB0T2RlTmlyU2FCY214WDJ4cUdmMkxMRkFVM1FtTGRKX0V0RDlETEEtNHAxcVZuTGNkc3oyQWtHd0NlZ09CNDhLOGZQWGx1RWQ1SEtxUkhxbUZVTDMwOW00WUh1UjZPNXFSTG45Rm5pZk42aWRmSWJRMjNqQXFzWnJpV0tvclJqVEpqclBDdnVVQUt0N0ItanZRLUxxa2luekNfcE9XTng0VUs2WkdObVppMUU4ZkdMNDZiQTllU19za2dUZEhmVzQzY2I5azY4Qy10Z2ZwczY1dzZIeVJCLWhNQWR3?oc=5",
+      "content": "Beau Greaves becomes second woman to win World Championship match after whitewashing James Wade at Alexandra Palace &nbsp;&nbsp; Irish Independent",
+      "publishedAt": "2026-12-13T08:48:43.000Z",
+      "collectedAt": "2026-12-13T21:54:08.111Z",
       "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
             "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzYWpidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Today at the World Darts Championship 2027: Prize money, full Saturday order of play, trophy, watch - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPeU9qVUtFaHlkLUt5U2VNYm1PbzJWVnVOUFhKbWJIREVhT0ZpNGJCbWM3aWZ0M3A1WUY1WmJWeFh3amVGeVB1NGpUQVJXa3Y4VHlvQktDdXhoVXB1cGlpNUZ3bXViUzJRX1ctbUJOVjRmakNyUnVTNGJrWHV2TVBBS29pV0FrLUpoMFIzTkN3SGJsOU5rY0dpeHM5ajF1bUdLNThlVG1ONlVGcnRJRjEwNVNJUTZCZVNxNGZkeHI1b3RmaFAweHNuaEVBcjRlejk2eDRWNXhxR3BMUl94T3dyeHhGMVZULUQ4OS1iSTZWS1BKU0V3aDJQTkFkR21jZXlRcm9WT2xhdnJmVTlRUGFNUk9YVzhyTzVoczRjdTVlVkR2QzV4UENNVDhyZGVzUGhF?oc=5",
-      "content": "Today at the World Darts Championship 2027: Prize money, full Saturday order of play, trophy, watch &nbsp;&nbsp; The Scotsman",
-      "publishedAt": "2026-12-12T08:58:00.000Z",
-      "collectedAt": "2026-12-12T22:26:16.835Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwZ2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "World Darts Championship day two features a 16-year-old debutant - Flashscore.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1otUXRXZjR1aUJvVUp6UUI2c1Y1RVlZSklBSklRREdRcWpuVUNZOTFkN3NqSDF5TWdwNmF3Z1BfTTcyR1hSYlZfMGR0RjBSaWRQS0pZNC1MY1BFNXFjWTJuSTZkWFU2cmpMUEZBSFVRTm1oX3VGdG1WUE1ScV9mUldGX0JRX0pxZ3FFeHp4bGZKYUtNZnd3M0EwWEF6eldHck5KZVZR?oc=5",
-      "content": "World Darts Championship day two features a 16-year-old debutant &nbsp;&nbsp; Flashscore.com",
-      "publishedAt": "2026-12-12T12:19:30.000Z",
-      "collectedAt": "2026-12-12T22:26:16.835Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlmMGZ2eDNs",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "Новогодний фестиваль прошел в Музее Победы | Победа РФ | Новость от 12.12.2026 - Российское информационное агентство \"Победа РФ\"",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01ZnRuMmV1dGhYcFVVdlQwVGFvNUZDZTFtcmtibTZBODVGTTlYVmZLUkJXSHJVRERsNk1jNmdJNmlqTHVZeDQxSm5SUVRQbVFQZlFmYXlsRjRkOENid0o1U3Z4a3B0aE1sX1pTZ05HZ3ZYMU1iY2ktaVBsNWVJdE0?oc=5",
-      "content": "Новогодний фестиваль прошел в Музее Победы | Победа РФ | Новость от 12.12.2026 &nbsp;&nbsp; Российское информационное агентство \"Победа РФ\"",
-      "publishedAt": "2026-12-12T16:30:21.000Z",
-      "collectedAt": "2026-12-12T22:26:16.057Z",
-      "analysis": {
-        "relevance": 27,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "LOCAL_ECOSYSTEM",
-        "matchedCategories": {
-          "LOCAL_ECOSYSTEM": [
-            "фестиваль"
           ],
-          "CONTENT_SIGNAL": [
-            "нов"
+          "DANCE_WORLD": [
+            "world championship"
           ]
         },
         "context": {
-          "local": true,
-          "russia": true,
-          "global": false
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "2026 Scott USA Cycling Cyclocross National Championships Results - Elite Women & Men - FloBikes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0F6Q3RhVEJPRHhvb3JQV0stVTJ5UzRzSU1ncjNXSjMyelduTmRyTFJYSWs0MXpic1h3RXB2TEdKR0t5bkdRNGk4c2N2dVJDRjlxY1o4TWZnRS12WHBtaXpLcU5OMlI2bmVQa0MzRF85N2hKNTFtd0RpQmk2bEZqcnB1RUozQTc1b2FRV0g2VHdoOUhiel9QTEpkVHBrTXk5dXZxVjkyMmJZLWc?oc=5",
+      "content": "2026 Scott USA Cycling Cyclocross National Championships Results - Elite Women & Men &nbsp;&nbsp; FloBikes",
+      "publishedAt": "2026-12-12T23:37:00.000Z",
+      "collectedAt": "2026-12-13T21:54:08.110Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
         },
         "isFact": true,
         "confidence": 0.8

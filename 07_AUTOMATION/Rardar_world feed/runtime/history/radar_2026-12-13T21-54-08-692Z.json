@@ -1,0 +1,197 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-13T21:54:08.692Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 26,
+    "uniqueFacts": 12,
+    "duplicatesRemoved": 14,
+    "classifiedFacts": 12,
+    "relevantSignals": 4,
+    "durationMs": 1777
+  },
+  "distribution": {
+    "DANCE_WORLD": 3,
+    "CORE_DANCE": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 246,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 1,
+      "durationMs": 240,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 290,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 418,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 10,
+      "durationMs": 325,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 254,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "South Orange Irish Dancers Qualify for Nationals and World Championships - The Village Green",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUhJMFM3YzZSS0RVdWl4NXFhOWJDQ3g2UXRIdV9sVlRaczFvQ1BCM0c4c09jRkZTV0I0QkxyVExPQ0dfUnRFUk1qdG9oZVJfaEQzZTQzekd2SWs2VzVUUUxJSV9rZHY5Wi1NQ2YxLXdvS0g4RWc1RDc1T2doeFotaThKTk5MNWxWbjFhUnJoT0xPOWQ2eElGT2pyaVdHaU1TM1M1dDFPLTVEcEJaOVZQdVBhQQ?oc=5",
+      "content": "South Orange Irish Dancers Qualify for Nationals and World Championships &nbsp;&nbsp; The Village Green",
+      "publishedAt": "2026-12-13T13:00:33.000Z",
+      "collectedAt": "2026-12-13T21:54:08.110Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves becomes second woman ever to win at Darts World Championships - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSTkwSjI2eFhsS1FVZjBJRXl6d2c3NkFPOUNfZ2ZBWVNhM3ltYzNkbmJIVmZTdlN5LTZKNi1WWERpeVMtYW4xUjh3SlNEYkJWYzJKY0xJLUlFVkw3RGFHb200S1JmYmJQUnFWaTJ4elpiejQtcHgxNTZYQmV6TzduT3hhQ09ZWjA5RVdYUGtTZFJZd3lYNDlnYTh6NWZ6NG9pbW8zUkxOa3k2NWNhQ2R6dU02QU5vc2lhTlNzZW5sdzMyVnNEWjFlbg?oc=5",
+      "content": "Beau Greaves becomes second woman ever to win at Darts World Championships &nbsp;&nbsp; The Times",
+      "publishedAt": "2026-12-12T22:17:01.000Z",
+      "collectedAt": "2026-12-13T21:54:08.111Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2pidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves becomes second woman to win World Championship match after whitewashing James Wade at Alexandra Palace - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONnNLSTVVMkoyS2xpUG1XME5KRUFXVE02TVdMUi1LRUkzMzlETTdlOUtwX05LRXB0T2RlTmlyU2FCY214WDJ4cUdmMkxMRkFVM1FtTGRKX0V0RDlETEEtNHAxcVZuTGNkc3oyQWtHd0NlZ09CNDhLOGZQWGx1RWQ1SEtxUkhxbUZVTDMwOW00WUh1UjZPNXFSTG45Rm5pZk42aWRmSWJRMjNqQXFzWnJpV0tvclJqVEpqclBDdnVVQUt0N0ItanZRLUxxa2luekNfcE9XTng0VUs2WkdObVppMUU4ZkdMNDZiQTllU19za2dUZEhmVzQzY2I5azY4Qy10Z2ZwczY1dzZIeVJCLWhNQWR3?oc=5",
+      "content": "Beau Greaves becomes second woman to win World Championship match after whitewashing James Wade at Alexandra Palace &nbsp;&nbsp; Irish Independent",
+      "publishedAt": "2026-12-13T08:48:43.000Z",
+      "collectedAt": "2026-12-13T21:54:08.111Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "2026 Scott USA Cycling Cyclocross National Championships Results - Elite Women & Men - FloBikes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0F6Q3RhVEJPRHhvb3JQV0stVTJ5UzRzSU1ncjNXSjMyelduTmRyTFJYSWs0MXpic1h3RXB2TEdKR0t5bkdRNGk4c2N2dVJDRjlxY1o4TWZnRS12WHBtaXpLcU5OMlI2bmVQa0MzRF85N2hKNTFtd0RpQmk2bEZqcnB1RUozQTc1b2FRV0g2VHdoOUhiel9QTEpkVHBrTXk5dXZxVjkyMmJZLWc?oc=5",
+      "content": "2026 Scott USA Cycling Cyclocross National Championships Results - Elite Women & Men &nbsp;&nbsp; FloBikes",
+      "publishedAt": "2026-12-12T23:37:00.000Z",
+      "collectedAt": "2026-12-13T21:54:08.110Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
