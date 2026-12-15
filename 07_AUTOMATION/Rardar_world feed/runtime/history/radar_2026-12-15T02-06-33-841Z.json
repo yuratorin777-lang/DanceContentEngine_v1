@@ -1,0 +1,380 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-15T02:06:33.841Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 35,
+    "uniqueFacts": 25,
+    "duplicatesRemoved": 10,
+    "classifiedFacts": 25,
+    "relevantSignals": 10,
+    "durationMs": 2113
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "LOCAL_DANCE": 2,
+    "CORE_DANCE": 4,
+    "ADJACENT_DOMAIN": 1,
+    "LOCAL_ECOSYSTEM": 2
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 1,
+      "durationMs": 327,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 4,
+      "durationMs": 342,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 366,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 425,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 353,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 296,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Figure Skating-Finland keeps world championships as ISU warns hosts over neutral athlete restrictions - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlVLWkp5a2c1ajJIRTY2bjI0eVd6VU5YckIxUVZYWDZqdllhVE5uZjVJTGVkVWJ3bHg4U1Q0Vk0xTnROZ2VYQ1h0TGY4OFlkcXNrS182Z3NZWmZWTnVKdl9wVWRwV0RyXzFmdVU2M1k0elEwbjZORzItWUJpNU96MTJoakNPVG1oVDJVdnJuREFkX0d1a1dEMkJoZGhqRExGVENiREFSN3pMLS1USVg4Y0JWM3llYVNjZ3hxZ1JFdDk?oc=5",
+      "content": "Figure Skating-Finland keeps world championships as ISU warns hosts over neutral athlete restrictions &nbsp;&nbsp; The Straits Times",
+      "publishedAt": "2026-12-14T16:05:00.000Z",
+      "collectedAt": "2026-12-15T02:06:33.189Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyZ2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Арт-каток \"Сияние\" в Апатитах вновь приглашает гостей на игры и танцы на льду - ГТРК «Мурман",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGZJNHJjRER6ZDJtaDFYUkVLb0Z2emVCMU1udm80UFhCSDQyZzZqNzBOVTVtZkxZRENGVnREcjhwaC11a0pzN2U2QmN3eUdtd0N0Q0hKOFJ2TnJ5VFdxU0dSb3E0aHh2bzA2WHRTWUV5U3BOS01VQTlGTUFGZjJYclZPSnZFWDJZZXZMNmFGVU9PWFFxLUlZZW1XcXBaYjY4Y3l2X0tWYUlnWS1RdXc?oc=5",
+      "content": "Арт-каток \"Сияние\" в Апатитах вновь приглашает гостей на игры и танцы на льду &nbsp;&nbsp; ГТРК «Мурман",
+      "publishedAt": "2026-12-14T18:21:39.000Z",
+      "collectedAt": "2026-12-15T02:06:32.398Z",
+      "analysis": {
+        "relevance": 63,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlod2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Баймак танцует — и побеждает! - Баймакский вестник",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU51c2xrM3laalAxV19tTVBkUVRnbURMMjdCREFRcnNvQWhoZ2c4d0FGeHRjWkJyOXFhU1lMU283OTRvTkE1ZjZhSDYzNmQ1X0JNRlpaTF9HMkkzTV9DWGtoU05xX2RjWFl6YnFua0RUYS00NnJKMGRWZE9qdFJhN1pNbGw2WlU?oc=5",
+      "content": "Баймак танцует — и побеждает! &nbsp;&nbsp; Баймакский вестник",
+      "publishedAt": "2026-12-14T15:08:15.000Z",
+      "collectedAt": "2026-12-15T02:06:32.398Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "East Texas dancer Acelynn Wilson advances to national competition quarterfinals - Panola Watchman | Carthage, TX",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa3FEcDZFZ2Vtb1lwaXZURk5PUHJmSkQyMjMyM1U4WnV6SjNNRXFMamcwai15QkQwZVpjRjNhc1B1NVM4TkZ2dU9LV0l0VF83Z0ptUlNubW00S0JfVXhjMWszcXVtT1d5V2ZETGgteDRnWFJ6bjF0QmdHbUREaDZXeDJSaUV4VUJENGI5VUdKQWxJTUZoSXR1cEZRakN5VEJKWHNLTXp1cHcwbERiOWE3UFNJaC00WVI5NHc?oc=5",
+      "content": "East Texas dancer Acelynn Wilson advances to national competition quarterfinals &nbsp;&nbsp; Panola Watchman | Carthage, TX",
+      "publishedAt": "2026-12-14T20:51:27.000Z",
+      "collectedAt": "2026-12-15T02:06:33.188Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "competition"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "The Irish brothers who danced to Beyoncé put their iconic footwork to Michael Jackson - Upworthy",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUJIV2x5aTFmRXpqaXE5a3FRQjdQSDlEeGhsYzFUX09aWWVGU05DZG5aMHhiT0JrdlVNdEpCYzBJS1RhZVM4ZllkSTByY1hISWJjaFRXMmhHVHJHLW02TGFQaXNXWkNnUElYUGZUeWR6S3JibTRFNFZxcFlsdjJnLWJjVVZRRTVfZjZfdm5lUHc4YkdFOE1Od1k4a3lXZkdaVm1tVm9Cd0pWd2E0RjFySg?oc=5",
+      "content": "The Irish brothers who danced to Beyoncé put their iconic footwork to Michael Jackson &nbsp;&nbsp; Upworthy",
+      "publishedAt": "2026-12-14T17:16:18.000Z",
+      "collectedAt": "2026-12-15T02:06:33.188Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqYWpidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "RUSSIA: European Union passes 22nd package of sanctions, including ban on Russian symbols in sports, but individual athletes can compete as neutrals - The Sports Examiner",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVHRuQWZFc0RXaWNMQkpqbG1RUDBFck80NEdnSkhjTVF2OHh1NVZQLU1PUzZoVjRHVm5sTXZfRHUzdGM2c1l2WG9LeHJnUzNvMFR6RVdndGYwcThwanJnSktnX19WaVdYZ0tkZHFYQ2Nmb3ZHdlBPVTJVc1BNeUFZTHdmSmZjZWcxeTFfZWdmVklnS0JpdWlXbmxfSEJXM3VpbU40V01pWUFDQklZYk9xNndxdGJyOGZqTzJPYmFJQVpWMUtNS0JuTEZaOHhFYklKRHJfTnVab3hhQW1fMjhoUVJHTzFQRHR6X0RXOXZhNzMtT3AtMG5VbG42eG43NUp6WlIxMDY0Nkp0WDBo?oc=5",
+      "content": "RUSSIA: European Union passes 22nd package of sanctions, including ban on Russian symbols in sports, but individual athletes can compete as neutrals &nbsp;&nbsp; The Sports Examiner",
+      "publishedAt": "2026-12-14T19:56:00.000Z",
+      "collectedAt": "2026-12-15T02:06:33.188Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "ADJACENT_DOMAIN",
+        "matchedCategories": {
+          "DANCE_WORLD": [
+            "european"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpYWpidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "From surgery to the stage: Meet SA’s top tiny dancer - Adelaide Now",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbG93NHNOYVNnb01GMDRoLThpa0ZLOHZQUVk3TjFKQjQycjRXU3h0V3VnYnoteFRxeHNpSkx6b1E5Y1FVbld1VmxuNkRKOVk2UjBMbUFhVTBhUHNmd3J5eWNFbTdoNExaSGhDRFNVZVZEMlJucldzZFNldkNQSWdkU083VndVT09udXBqZGNxa3k0STlxYlUxSHJfR3huYjdoRjJwSGVnaWIxNkRQQVQ2OWNtVGhYcFM0d1VzdmdCRXVKQ3NRdlBsaUthTk1neThXVzBhdWE3bUFrZ04zNjlTWXhYdWdZQmIwcjN5ajIxcTZWUHp0WUhsdDROMS1iLU1xaDh4bmgwOXQ?oc=5",
+      "content": "From surgery to the stage: Meet SA’s top tiny dancer &nbsp;&nbsp; Adelaide Now",
+      "publishedAt": "2026-12-14T22:42:17.000Z",
+      "collectedAt": "2026-12-15T02:06:33.189Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk0Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World No. 1 Anna Leigh Waters brings Championship Pickleball and star power to Manila - GMA Network",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPelMzdkx6YmdiQVhBZy11S3pGTGRCdnh2bW9TWURONmtBck1HU0thbXEwRXZod0ZGZ0o4UXNsOGJaUnpjcFdwRXlpWl9WZVBOVk1NdWdjdVhNWGNGMkhkSEVHcWNKcTBhUEg5ZVNjVW9xbXNIcFBIR0EwelVZdTBFWTBVNDRwakh0aWJSRDNRc0syUzhIcFNRVUFSNF9WbUt5Ykw5ZkFqdHhyNjkzaEJEN1NqTXhOb2RIRWhUOXNtQkljMThrYnl1QlZ2M254XzU3YnJVTEg4MW92SmZSZUVwU25n?oc=5",
+      "content": "World No. 1 Anna Leigh Waters brings Championship Pickleball and star power to Manila &nbsp;&nbsp; GMA Network",
+      "publishedAt": "2026-12-14T04:53:44.000Z",
+      "collectedAt": "2026-12-15T02:06:33.189Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlud2ZidnY5",
+      "source": "Google News — Серпухов дети танцы",
+      "sourceScope": "LOCAL",
+      "sourceWeight": 1,
+      "title": "В Серпухове состоялось новогоднее первенство города по плаванию - ОТВ-Серпухов",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSFpCdVNuUTRPdU9ZMVIzZ1B6QXd5WUFZM29OVk5uVC01Q1lJRFJLX2lNZF9oUTB5MFVENHk5WmVVVWg2RnQ1SW8wa0gwSjZyQ0sySXBHZ2N6SnFfOUZFRjR0NFFHd0FiOFAzNTBTSFJJOHR4OHBEdW5wVHo1SlBWcWNKQmN6SElPM3lqUmczMUdGRkRvZ3cxN0hxdC1laG8?oc=5",
+      "content": "В Серпухове состоялось новогоднее первенство города по плаванию &nbsp;&nbsp; ОТВ-Серпухов",
+      "publishedAt": "2026-12-14T18:42:59.000Z",
+      "collectedAt": "2026-12-15T02:06:32.056Z",
+      "analysis": {
+        "relevance": 30,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "Серпухов"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": false,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlza2Z2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Россия передала помощь детскому дому в Танзании и провела новогодний праздник - ФОНД РУССКИЙ МИР",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51TWdvOVZ2UG1ZWlhJVUdKU0Z3OUo1UVctc1o5bXZ0elROV1Eya3ZWWDZFd1hfRTdDTmpvSk9lQTlwQnBBZzRibWRR?oc=5",
+      "content": "Россия передала помощь детскому дому в Танзании и провела новогодний праздник &nbsp;&nbsp; ФОНД РУССКИЙ МИР",
+      "publishedAt": "2026-12-14T10:11:57.000Z",
+      "collectedAt": "2026-12-15T02:06:32.398Z",
+      "analysis": {
+        "relevance": 27,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "детск"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}

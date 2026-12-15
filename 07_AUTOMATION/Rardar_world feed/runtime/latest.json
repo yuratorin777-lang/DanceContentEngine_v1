@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-13T21:54:08.692Z",
+  "runAt": "2026-12-15T02:06:33.841Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,83 +15,179 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 26,
-    "uniqueFacts": 12,
-    "duplicatesRemoved": 14,
-    "classifiedFacts": 12,
-    "relevantSignals": 4,
-    "durationMs": 1777
+    "rawFacts": 35,
+    "uniqueFacts": 25,
+    "duplicatesRemoved": 10,
+    "classifiedFacts": 25,
+    "relevantSignals": 10,
+    "durationMs": 2113
   },
   "distribution": {
-    "DANCE_WORLD": 3,
-    "CORE_DANCE": 1
+    "DANCE_WORLD": 1,
+    "LOCAL_DANCE": 2,
+    "CORE_DANCE": 4,
+    "ADJACENT_DOMAIN": 1,
+    "LOCAL_ECOSYSTEM": 2
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
-      "count": 0,
-      "durationMs": 246,
+      "count": 1,
+      "durationMs": 327,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 1,
-      "durationMs": 240,
+      "count": 4,
+      "durationMs": 342,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 0,
-      "durationMs": 290,
+      "durationMs": 366,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 418,
+      "durationMs": 425,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 10,
-      "durationMs": 325,
+      "count": 15,
+      "durationMs": 353,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
       "count": 0,
-      "durationMs": 254,
+      "durationMs": 296,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzd2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "South Orange Irish Dancers Qualify for Nationals and World Championships - The Village Green",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUhJMFM3YzZSS0RVdWl4NXFhOWJDQ3g2UXRIdV9sVlRaczFvQ1BCM0c4c09jRkZTV0I0QkxyVExPQ0dfUnRFUk1qdG9oZVJfaEQzZTQzekd2SWs2VzVUUUxJSV9rZHY5Wi1NQ2YxLXdvS0g4RWc1RDc1T2doeFotaThKTk5MNWxWbjFhUnJoT0xPOWQ2eElGT2pyaVdHaU1TM1M1dDFPLTVEcEJaOVZQdVBhQQ?oc=5",
-      "content": "South Orange Irish Dancers Qualify for Nationals and World Championships &nbsp;&nbsp; The Village Green",
-      "publishedAt": "2026-12-13T13:00:33.000Z",
-      "collectedAt": "2026-12-13T21:54:08.110Z",
+      "title": "Figure Skating-Finland keeps world championships as ISU warns hosts over neutral athlete restrictions - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlVLWkp5a2c1ajJIRTY2bjI0eVd6VU5YckIxUVZYWDZqdllhVE5uZjVJTGVkVWJ3bHg4U1Q0Vk0xTnROZ2VYQ1h0TGY4OFlkcXNrS182Z3NZWmZWTnVKdl9wVWRwV0RyXzFmdVU2M1k0elEwbjZORzItWUJpNU96MTJoakNPVG1oVDJVdnJuREFkX0d1a1dEMkJoZGhqRExGVENiREFSN3pMLS1USVg4Y0JWM3llYVNjZ3hxZ1JFdDk?oc=5",
+      "content": "Figure Skating-Finland keeps world championships as ISU warns hosts over neutral athlete restrictions &nbsp;&nbsp; The Straits Times",
+      "publishedAt": "2026-12-14T16:05:00.000Z",
+      "collectedAt": "2026-12-15T02:06:33.189Z",
       "analysis": {
         "relevance": 68,
         "relevanceLevel": "MEDIUM",
         "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyZ2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Арт-каток \"Сияние\" в Апатитах вновь приглашает гостей на игры и танцы на льду - ГТРК «Мурман",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGZJNHJjRER6ZDJtaDFYUkVLb0Z2emVCMU1udm80UFhCSDQyZzZqNzBOVTVtZkxZRENGVnREcjhwaC11a0pzN2U2QmN3eUdtd0N0Q0hKOFJ2TnJ5VFdxU0dSb3E0aHh2bzA2WHRTWUV5U3BOS01VQTlGTUFGZjJYclZPSnZFWDJZZXZMNmFGVU9PWFFxLUlZZW1XcXBaYjY4Y3l2X0tWYUlnWS1RdXc?oc=5",
+      "content": "Арт-каток \"Сияние\" в Апатитах вновь приглашает гостей на игры и танцы на льду &nbsp;&nbsp; ГТРК «Мурман",
+      "publishedAt": "2026-12-14T18:21:39.000Z",
+      "collectedAt": "2026-12-15T02:06:32.398Z",
+      "analysis": {
+        "relevance": 63,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlod2ZidnY5",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Баймак танцует — и побеждает! - Баймакский вестник",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbU51c2xrM3laalAxV19tTVBkUVRnbURMMjdCREFRcnNvQWhoZ2c4d0FGeHRjWkJyOXFhU1lMU283OTRvTkE1ZjZhSDYzNmQ1X0JNRlpaTF9HMkkzTV9DWGtoU05xX2RjWFl6YnFua0RUYS00NnJKMGRWZE9qdFJhN1pNbGw2WlU?oc=5",
+      "content": "Баймак танцует — и побеждает! &nbsp;&nbsp; Баймакский вестник",
+      "publishedAt": "2026-12-14T15:08:15.000Z",
+      "collectedAt": "2026-12-15T02:06:32.398Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "East Texas dancer Acelynn Wilson advances to national competition quarterfinals - Panola Watchman | Carthage, TX",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa3FEcDZFZ2Vtb1lwaXZURk5PUHJmSkQyMjMyM1U4WnV6SjNNRXFMamcwai15QkQwZVpjRjNhc1B1NVM4TkZ2dU9LV0l0VF83Z0ptUlNubW00S0JfVXhjMWszcXVtT1d5V2ZETGgteDRnWFJ6bjF0QmdHbUREaDZXeDJSaUV4VUJENGI5VUdKQWxJTUZoSXR1cEZRakN5VEJKWHNLTXp1cHcwbERiOWE3UFNJaC00WVI5NHc?oc=5",
+      "content": "East Texas dancer Acelynn Wilson advances to national competition quarterfinals &nbsp;&nbsp; Panola Watchman | Carthage, TX",
+      "publishedAt": "2026-12-14T20:51:27.000Z",
+      "collectedAt": "2026-12-15T02:06:33.188Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
             "dance",
-            "championship"
-          ],
-          "DANCE_WORLD": [
-            "world championship"
+            "competition"
           ]
         },
         "context": {
@@ -104,25 +200,22 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Beau Greaves becomes second woman ever to win at Darts World Championships - The Times",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSTkwSjI2eFhsS1FVZjBJRXl6d2c3NkFPOUNfZ2ZBWVNhM3ltYzNkbmJIVmZTdlN5LTZKNi1WWERpeVMtYW4xUjh3SlNEYkJWYzJKY0xJLUlFVkw3RGFHb200S1JmYmJQUnFWaTJ4elpiejQtcHgxNTZYQmV6TzduT3hhQ09ZWjA5RVdYUGtTZFJZd3lYNDlnYTh6NWZ6NG9pbW8zUkxOa3k2NWNhQ2R6dU02QU5vc2lhTlNzZW5sdzMyVnNEWjFlbg?oc=5",
-      "content": "Beau Greaves becomes second woman ever to win at Darts World Championships &nbsp;&nbsp; The Times",
-      "publishedAt": "2026-12-12T22:17:01.000Z",
-      "collectedAt": "2026-12-13T21:54:08.111Z",
+      "title": "The Irish brothers who danced to Beyoncé put their iconic footwork to Michael Jackson - Upworthy",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUJIV2x5aTFmRXpqaXE5a3FRQjdQSDlEeGhsYzFUX09aWWVGU05DZG5aMHhiT0JrdlVNdEpCYzBJS1RhZVM4ZllkSTByY1hISWJjaFRXMmhHVHJHLW02TGFQaXNXWkNnUElYUGZUeWR6S3JibTRFNFZxcFlsdjJnLWJjVVZRRTVfZjZfdm5lUHc4YkdFOE1Od1k4a3lXZkdaVm1tVm9Cd0pWd2E0RjFySg?oc=5",
+      "content": "The Irish brothers who danced to Beyoncé put their iconic footwork to Michael Jackson &nbsp;&nbsp; Upworthy",
+      "publishedAt": "2026-12-14T17:16:18.000Z",
+      "collectedAt": "2026-12-15T02:06:33.188Z",
       "analysis": {
-        "relevance": 68,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "DANCE_WORLD",
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "championship"
-          ],
-          "DANCE_WORLD": [
-            "world championship"
+            "dance"
           ]
         },
         "context": {
@@ -135,25 +228,53 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2pidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqYWpidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Beau Greaves becomes second woman to win World Championship match after whitewashing James Wade at Alexandra Palace - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONnNLSTVVMkoyS2xpUG1XME5KRUFXVE02TVdMUi1LRUkzMzlETTdlOUtwX05LRXB0T2RlTmlyU2FCY214WDJ4cUdmMkxMRkFVM1FtTGRKX0V0RDlETEEtNHAxcVZuTGNkc3oyQWtHd0NlZ09CNDhLOGZQWGx1RWQ1SEtxUkhxbUZVTDMwOW00WUh1UjZPNXFSTG45Rm5pZk42aWRmSWJRMjNqQXFzWnJpV0tvclJqVEpqclBDdnVVQUt0N0ItanZRLUxxa2luekNfcE9XTng0VUs2WkdObVppMUU4ZkdMNDZiQTllU19za2dUZEhmVzQzY2I5azY4Qy10Z2ZwczY1dzZIeVJCLWhNQWR3?oc=5",
-      "content": "Beau Greaves becomes second woman to win World Championship match after whitewashing James Wade at Alexandra Palace &nbsp;&nbsp; Irish Independent",
-      "publishedAt": "2026-12-13T08:48:43.000Z",
-      "collectedAt": "2026-12-13T21:54:08.111Z",
+      "title": "RUSSIA: European Union passes 22nd package of sanctions, including ban on Russian symbols in sports, but individual athletes can compete as neutrals - The Sports Examiner",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVHRuQWZFc0RXaWNMQkpqbG1RUDBFck80NEdnSkhjTVF2OHh1NVZQLU1PUzZoVjRHVm5sTXZfRHUzdGM2c1l2WG9LeHJnUzNvMFR6RVdndGYwcThwanJnSktnX19WaVdYZ0tkZHFYQ2Nmb3ZHdlBPVTJVc1BNeUFZTHdmSmZjZWcxeTFfZWdmVklnS0JpdWlXbmxfSEJXM3VpbU40V01pWUFDQklZYk9xNndxdGJyOGZqTzJPYmFJQVpWMUtNS0JuTEZaOHhFYklKRHJfTnVab3hhQW1fMjhoUVJHTzFQRHR6X0RXOXZhNzMtT3AtMG5VbG42eG43NUp6WlIxMDY0Nkp0WDBo?oc=5",
+      "content": "RUSSIA: European Union passes 22nd package of sanctions, including ban on Russian symbols in sports, but individual athletes can compete as neutrals &nbsp;&nbsp; The Sports Examiner",
+      "publishedAt": "2026-12-14T19:56:00.000Z",
+      "collectedAt": "2026-12-15T02:06:33.188Z",
       "analysis": {
-        "relevance": 68,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "DANCE_WORLD",
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "ADJACENT_DOMAIN",
+        "matchedCategories": {
+          "DANCE_WORLD": [
+            "european"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpYWpidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "From surgery to the stage: Meet SA’s top tiny dancer - Adelaide Now",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbG93NHNOYVNnb01GMDRoLThpa0ZLOHZQUVk3TjFKQjQycjRXU3h0V3VnYnoteFRxeHNpSkx6b1E5Y1FVbld1VmxuNkRKOVk2UjBMbUFhVTBhUHNmd3J5eWNFbTdoNExaSGhDRFNVZVZEMlJucldzZFNldkNQSWdkU083VndVT09udXBqZGNxa3k0STlxYlUxSHJfR3huYjdoRjJwSGVnaWIxNkRQQVQ2OWNtVGhYcFM0d1VzdmdCRXVKQ3NRdlBsaUthTk1neThXVzBhdWE3bUFrZ04zNjlTWXhYdWdZQmIwcjN5ajIxcTZWUHp0WUhsdDROMS1iLU1xaDh4bmgwOXQ?oc=5",
+      "content": "From surgery to the stage: Meet SA’s top tiny dancer &nbsp;&nbsp; Adelaide Now",
+      "publishedAt": "2026-12-14T22:42:17.000Z",
+      "collectedAt": "2026-12-15T02:06:33.189Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "championship"
-          ],
-          "DANCE_WORLD": [
-            "world championship"
+            "dance"
           ]
         },
         "context": {
@@ -166,15 +287,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxd2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk0Z2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "2026 Scott USA Cycling Cyclocross National Championships Results - Elite Women & Men - FloBikes",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0F6Q3RhVEJPRHhvb3JQV0stVTJ5UzRzSU1ncjNXSjMyelduTmRyTFJYSWs0MXpic1h3RXB2TEdKR0t5bkdRNGk4c2N2dVJDRjlxY1o4TWZnRS12WHBtaXpLcU5OMlI2bmVQa0MzRF85N2hKNTFtd0RpQmk2bEZqcnB1RUozQTc1b2FRV0g2VHdoOUhiel9QTEpkVHBrTXk5dXZxVjkyMmJZLWc?oc=5",
-      "content": "2026 Scott USA Cycling Cyclocross National Championships Results - Elite Women & Men &nbsp;&nbsp; FloBikes",
-      "publishedAt": "2026-12-12T23:37:00.000Z",
-      "collectedAt": "2026-12-13T21:54:08.110Z",
+      "title": "World No. 1 Anna Leigh Waters brings Championship Pickleball and star power to Manila - GMA Network",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPelMzdkx6YmdiQVhBZy11S3pGTGRCdnh2bW9TWURONmtBck1HU0thbXEwRXZod0ZGZ0o4UXNsOGJaUnpjcFdwRXlpWl9WZVBOVk1NdWdjdVhNWGNGMkhkSEVHcWNKcTBhUEg5ZVNjVW9xbXNIcFBIR0EwelVZdTBFWTBVNDRwakh0aWJSRDNRc0syUzhIcFNRVUFSNF9WbUt5Ykw5ZkFqdHhyNjkzaEJEN1NqTXhOb2RIRWhUOXNtQkljMThrYnl1QlZ2M254XzU3YnJVTEg4MW92SmZSZUVwU25n?oc=5",
+      "content": "World No. 1 Anna Leigh Waters brings Championship Pickleball and star power to Manila &nbsp;&nbsp; GMA Network",
+      "publishedAt": "2026-12-14T04:53:44.000Z",
+      "collectedAt": "2026-12-15T02:06:33.189Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -188,6 +309,68 @@
           "local": false,
           "russia": false,
           "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlud2ZidnY5",
+      "source": "Google News — Серпухов дети танцы",
+      "sourceScope": "LOCAL",
+      "sourceWeight": 1,
+      "title": "В Серпухове состоялось новогоднее первенство города по плаванию - ОТВ-Серпухов",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSFpCdVNuUTRPdU9ZMVIzZ1B6QXd5WUFZM29OVk5uVC01Q1lJRFJLX2lNZF9oUTB5MFVENHk5WmVVVWg2RnQ1SW8wa0gwSjZyQ0sySXBHZ2N6SnFfOUZFRjR0NFFHd0FiOFAzNTBTSFJJOHR4OHBEdW5wVHo1SlBWcWNKQmN6SElPM3lqUmczMUdGRkRvZ3cxN0hxdC1laG8?oc=5",
+      "content": "В Серпухове состоялось новогоднее первенство города по плаванию &nbsp;&nbsp; ОТВ-Серпухов",
+      "publishedAt": "2026-12-14T18:42:59.000Z",
+      "collectedAt": "2026-12-15T02:06:32.056Z",
+      "analysis": {
+        "relevance": 30,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "Серпухов"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": false,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlza2Z2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Россия передала помощь детскому дому в Танзании и провела новогодний праздник - ФОНД РУССКИЙ МИР",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51TWdvOVZ2UG1ZWlhJVUdKU0Z3OUo1UVctc1o5bXZ0elROV1Eya3ZWWDZFd1hfRTdDTmpvSk9lQTlwQnBBZzRibWRR?oc=5",
+      "content": "Россия передала помощь детскому дому в Танзании и провела новогодний праздник &nbsp;&nbsp; ФОНД РУССКИЙ МИР",
+      "publishedAt": "2026-12-14T10:11:57.000Z",
+      "collectedAt": "2026-12-15T02:06:32.398Z",
+      "analysis": {
+        "relevance": 27,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "детск"
+          ],
+          "CONTENT_SIGNAL": [
+            "нов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
         },
         "isFact": true,
         "confidence": 0.8
