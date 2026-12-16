@@ -1,0 +1,291 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-16T02:27:50.384Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 37,
+    "uniqueFacts": 19,
+    "duplicatesRemoved": 18,
+    "classifiedFacts": 19,
+    "relevantSignals": 7,
+    "durationMs": 1873
+  },
+  "distribution": {
+    "DANCE_WORLD": 3,
+    "CORE_DANCE": 4
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 287,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 4,
+      "durationMs": 269,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 1,
+      "durationMs": 313,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 364,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 343,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 2,
+      "durationMs": 293,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Ninh Binh to host international dance sport championships - The Star",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVE9Jal9YdGdZT1BDWDI0QmIwTzBXaks0SGRLX0RtQjdRbHFfdzloOWh2T0hqdDZiQ28zb3BUUzZVZVgzaWpvREIybTJSaHp5XzNOYTl0QU1SaklJUUVmS1U1eDdNSjhVeWNJOWRQTm00ekVKeXNFRElrT0xYd1FvQ3Y0MHlkSDhUcTZRcy1saEEtU2ZnZHRydWZOQzlkT3dyZXZSc0tfWEtFM0pDZ1hLMWRKRlF4NnBwbHZrOQ?oc=5",
+      "content": "Ninh Binh to host international dance sport championships &nbsp;&nbsp; The Star",
+      "publishedAt": "2026-12-15T08:43:00.000Z",
+      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "analysis": {
+        "relevance": 100,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "dance sport",
+            "international"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "ICYMI: Whistler's Bex Murphy-Bishop prevails at 2026 WNBF World Championship - Pique Newsmagazine",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWYxQVpZUHRFbEk3WjJ3VUE0cmg0WEJwUi1MMTQ3ckpUcG51UmhVZU4xWGw5NnI1SDM1TEhfS3MzWmtpX1A0UEU4SG5QQ09kTkpRdHlmTW4xTU82b0FNTWxTU053Y194eFlUS3ZBMzVSR0lWVG1Dbm13RE5oOFhtdklCTThSQTQtNzFvblVHc2s2ZzBRelVFQ2hNa3RkeDhOcmxKWXMxRVh6TllSN1R2YVZ4ZnRVc3JiVWVfUlM0cHUzbXF6Mm9kd2RB?oc=5",
+      "content": "ICYMI: Whistler's Bex Murphy-Bishop prevails at 2026 WNBF World Championship &nbsp;&nbsp; Pique Newsmagazine",
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Meet the cult heroes ready to light up World Darts Championship: David Munyua, Nitin Kumar, Motomu Sakai, and more! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWt3b2k1TDdhaGJzX3ZlY193TXAxN292d01vNUtXenhvOHpIb19laG0zSVptSGhkS2lETXZNZ0tDdzU5eExxWHZKQ29CY0RfdElnMzM1YVJSd0ZpemRHTmJ3cWpSeWNSaFp4Q2ZRNFU2RGlUcWstZEZxNVE0LU1NX0xJMTBwZWtMclM1aHljdUN3VTRqcmVJNV9Nb1JGQXJtb3lTblNUbDlZRkwwUXJfUEZST2JORUYtanQxb0JBOHVhSU9ia0RrMFlISXM0bktUcHdWNnFBMmh4NGFnRy1jWU41cjdBdG1iX09veg?oc=5",
+      "content": "Meet the cult heroes ready to light up World Darts Championship: David Munyua, Nitin Kumar, Motomu Sakai, and more! &nbsp;&nbsp; Sky Sports",
+      "publishedAt": "2026-12-15T23:21:14.000Z",
+      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "ILCA 6 Youth Sailing World Championships 2026 in Vilamoura, Portugal - Day 1 - Yachts and Yachting Online",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS3g1UUtKMXhUZWsyQnl3Zm81amoxUHhPUktYQW4yQTVxM1lQYzlJa1FNNHA1dmF1eVdzVWYyYlhtRGtCSkpvYjZwMkd6bEh6bXM5Sk1mRHVGN0ZDMlgyekl3Z3dPMzNwMVh1d1oxb2hBWTNBN3I1SHhNUGJweFowdlZ6X2JkZw?oc=5",
+      "content": "ILCA 6 Youth Sailing World Championships 2026 in Vilamoura, Portugal - Day 1 &nbsp;&nbsp; Yachts and Yachting Online",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Mystery solved? Here's why Tiger Woods, son Charlie won't play in PNC Championship - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdko0OTk5MlBsT1RYMWdpbTNDZUtZc0dDWURKTGtUUmdYQVV2OUR5R3VsNVUxbEdfNGEtMXBwbHNjVXhCaVA3SWNmX2pkam9MR19OTE1lbUFENDJ6Qno4djAwSU0wRjBOY0RJcWNEbXlGaS1KQW1sdFhHaDh1ajhUYXYybzY?oc=5",
+      "content": "Mystery solved? Here's why Tiger Woods, son Charlie won't play in PNC Championship &nbsp;&nbsp; Yahoo",
+      "publishedAt": "2026-12-15T22:19:00.000Z",
+      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0Z2pidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship 2027 Today: Prize money, full Tuesday order of play, schedule, trophy - The Scotsman",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNOGlWcnVhX2U3aGF6Yi03OElkbWJVTGZtZEptbkZOX0tEV21STDg5dW5kVEU4X0pyUURvdlhJZUxRWFNKMktqZ252cG1PWGRMQ2pUZ0FIbDhMM3JUMzlBQ3hDdWduTUpkTVlwVW53RFpQVXM0OG1UZnVjbTJtejJfYjUwYVA4cGRTQkZvdHpQOEc4endqZ1NlT1pkWXhtLVZMNVNBci0yWE9lYzBzUjZTZFd0cGU1NDFiSWZ0R0FWd1Vkaktab2xaeVFvUXRGeEwwRGdUSERNZWptLWN2dTNlTDczVHVNOXM0UWNmalhkWkNhSi1LMzBwY0xvak1NOXlPcUZvVDJDRkJXWk9vY3JJb29QSWNmRXMya18yYllqT1RhWGdnbWxpX0FUdjI3anp1b2RGMnJR?oc=5",
+      "content": "World Darts Championship 2027 Today: Prize money, full Tuesday order of play, schedule, trophy &nbsp;&nbsp; The Scotsman",
+      "publishedAt": "2026-12-15T09:58:00.000Z",
+      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpd2ZidnY5",
+      "source": "Google News — dance children development",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.8,
+      "title": "Penn State DuBois announces THON dancers for 2027 - The Pennsylvania State University",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlF1QVpLU2FpVFBOYVZJZFMtRjUwWks3YllOdG5SdVFRTFUyb2xQUGlfUnZRa2lWSng2enozcV9DWHFJNUM5aWNvTktlX3JJOGs2cThQamFLcTRSYTl4cjBYVmIxWWFzZmZWWjBhNzl0QWZYQVFhR05jMmk2QzhBdHRoaXY1bDlQX2l3?oc=5",
+      "content": "Penn State DuBois announces THON dancers for 2027 &nbsp;&nbsp; The Pennsylvania State University",
+      "publishedAt": "2026-12-15T21:21:10.000Z",
+      "collectedAt": "2026-12-16T02:27:49.382Z",
+      "analysis": {
+        "relevance": 32,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
