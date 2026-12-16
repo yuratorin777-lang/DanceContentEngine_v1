@@ -1,0 +1,165 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-16T17:23:21.011Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 30,
+    "uniqueFacts": 10,
+    "duplicatesRemoved": 20,
+    "classifiedFacts": 10,
+    "relevantSignals": 3,
+    "durationMs": 2132
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "CORE_DANCE": 2
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 293,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 2,
+      "durationMs": 300,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 1,
+      "durationMs": 423,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 440,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 12,
+      "durationMs": 359,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 314,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkyZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Sarthak Chavan all set to take the leap overseas in the Moto2 World Championship - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNW8xdkpkdFA1Y3Vmc3AxTi05S05GMDJrdHhfdWFtRDlqNlIxSEh2YXAzdlUtcVNFcWRoZ0Q1QkFPS2UwY2ljRTJZNS15cTZOQmh6MmltaTYxYnpIMDVMeURPay1hbjFQT2ZpMFpla2lnR2xzdWpScC1NMU0xWkI4a3AwcE1YZFhKQTJQU0pJZUF4b2ZEN1VRdFNnM1Q2NExqdk9pQk9zRXQ4OEhfX0p4R1didmtUdEwzV1ZqQS1nLUx5ckZzMTdFVE12ODcxdFRJcnFabDQxUWpWUdIB4AFBVV95cUxOUmd6NjF0QThJUGxfeGo4YmNfc2tIbWxVcXNkVzRnbUY3U3JqN29mWnNFNUc5amxjbExQRGxPM3NUU0NoV2VzVzE1bkZSdVZRNGhicmZxMWZERUZvQzMtc04zeVhGYUVBazk4ejUwdkwwUExDTEdaMTBmV3dvYl83RmhIdTVfdzF4aF9RV2JnVEsteEJmM29QcUNHRUlDczl5djRNZmE4emJkb1Y1cW5TMDFXWGdwWmhNVXd5dTA3ZVE5NnNTYXF1U1RycXhySFU1M01OMmZuLXNwbUZDc3VBdw?oc=5",
+      "content": "Sarthak Chavan all set to take the leap overseas in the Moto2 World Championship &nbsp;&nbsp; The Hindu",
+      "publishedAt": "2026-12-16T12:43:17.000Z",
+      "collectedAt": "2026-12-16T17:23:20.337Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlud2pidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "The 2027 Alpine World Ski Championships Are Coming to One of Switzerland's Sunniest Mountain Resorts - Appalachian News-Express",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORFRyM3dkLW5zLTl1NjhWZ0J1ODc0QVhGbVFWdjhNc1hwTmNoTEh4SjJSaVh4S3FkRkp2azdGcUYxSVhCdzF1RHhvQTRweHlDUGV0dVhmektua29lN0FLd1EyVkdqcjN5azl2WlRoaExCS2xtUmxybjVYemlFR3hmWmhSVHVUckJwQ2hNRzU5cE5YSWFPN05zTkNlQllNYU9yZ0VKUWJxeURhbTFMWkwtTEhMUmhPa3g3OWN1QnFiYWxuSXN0OGdpUERxUWlnWVM4WW1XTGR3Q2tXWGJmVHJkNWQ5OERrUktLNHp2YS1GV1pscnk4SDN5cmEzdkhqMUs4bkZiV1k1SGpvLUZwTXdhZW0xREVjT2dhSFN1V0lpdw?oc=5",
+      "content": "The 2027 Alpine World Ski Championships Are Coming to One of Switzerland's Sunniest Mountain Resorts &nbsp;&nbsp; Appalachian News-Express",
+      "publishedAt": "2026-12-16T16:22:00.000Z",
+      "collectedAt": "2026-12-16T17:23:20.337Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWljMGZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Figure skating: Uno, Honda see progress since debuting as ice dance duo - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tQlFpNU9BOFlvME1BS2Z5TE00NUY2SlpVd0lJVFhHUTAwUURsWmgxQzF1RGlxcjlvMGpuN1BkQ2ZQaG1ZTHJFZmVRdXRXTEtmZDJBRDhCNlE2bUp6YjU5RGt5ZElOUGFCMUhBbExIdVpORHc?oc=5",
+      "content": "Figure skating: Uno, Honda see progress since debuting as ice dance duo &nbsp;&nbsp; 毎日新聞",
+      "publishedAt": "2026-12-16T08:53:46.000Z",
+      "collectedAt": "2026-12-16T17:23:20.337Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}

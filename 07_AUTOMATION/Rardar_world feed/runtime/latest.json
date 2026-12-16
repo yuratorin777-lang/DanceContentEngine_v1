@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-16T02:27:50.384Z",
+  "runAt": "2026-12-16T17:23:21.011Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,173 +15,72 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 37,
-    "uniqueFacts": 19,
-    "duplicatesRemoved": 18,
-    "classifiedFacts": 19,
-    "relevantSignals": 7,
-    "durationMs": 1873
+    "rawFacts": 30,
+    "uniqueFacts": 10,
+    "duplicatesRemoved": 20,
+    "classifiedFacts": 10,
+    "relevantSignals": 3,
+    "durationMs": 2132
   },
   "distribution": {
-    "DANCE_WORLD": 3,
-    "CORE_DANCE": 4
+    "DANCE_WORLD": 1,
+    "CORE_DANCE": 2
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 287,
+      "durationMs": 293,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 4,
-      "durationMs": 269,
+      "count": 2,
+      "durationMs": 300,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 1,
-      "durationMs": 313,
+      "durationMs": 423,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 364,
+      "durationMs": 440,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 15,
-      "durationMs": 343,
+      "count": 12,
+      "durationMs": 359,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
-      "count": 2,
-      "durationMs": 293,
+      "count": 0,
+      "durationMs": 314,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkyZ2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Ninh Binh to host international dance sport championships - The Star",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVE9Jal9YdGdZT1BDWDI0QmIwTzBXaks0SGRLX0RtQjdRbHFfdzloOWh2T0hqdDZiQ28zb3BUUzZVZVgzaWpvREIybTJSaHp5XzNOYTl0QU1SaklJUUVmS1U1eDdNSjhVeWNJOWRQTm00ekVKeXNFRElrT0xYd1FvQ3Y0MHlkSDhUcTZRcy1saEEtU2ZnZHRydWZOQzlkT3dyZXZSc0tfWEtFM0pDZ1hLMWRKRlF4NnBwbHZrOQ?oc=5",
-      "content": "Ninh Binh to host international dance sport championships &nbsp;&nbsp; The Star",
-      "publishedAt": "2026-12-15T08:43:00.000Z",
-      "collectedAt": "2026-12-16T02:27:49.746Z",
-      "analysis": {
-        "relevance": 100,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "DANCE_WORLD",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance",
-            "championship"
-          ],
-          "DANCE_WORLD": [
-            "dance sport",
-            "international"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "ICYMI: Whistler's Bex Murphy-Bishop prevails at 2026 WNBF World Championship - Pique Newsmagazine",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWYxQVpZUHRFbEk3WjJ3VUE0cmg0WEJwUi1MMTQ3ckpUcG51UmhVZU4xWGw5NnI1SDM1TEhfS3MzWmtpX1A0UEU4SG5QQ09kTkpRdHlmTW4xTU82b0FNTWxTU053Y194eFlUS3ZBMzVSR0lWVG1Dbm13RE5oOFhtdklCTThSQTQtNzFvblVHc2s2ZzBRelVFQ2hNa3RkeDhOcmxKWXMxRVh6TllSN1R2YVZ4ZnRVc3JiVWVfUlM0cHUzbXF6Mm9kd2RB?oc=5",
-      "content": "ICYMI: Whistler's Bex Murphy-Bishop prevails at 2026 WNBF World Championship &nbsp;&nbsp; Pique Newsmagazine",
-      "publishedAt": "2026-12-15T21:00:00.000Z",
-      "collectedAt": "2026-12-16T02:27:49.746Z",
-      "analysis": {
-        "relevance": 72,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "DANCE_WORLD",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ],
-          "DANCE_WORLD": [
-            "world championship"
-          ],
-          "CONTENT_SIGNAL": [
-            "new"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3YWZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Meet the cult heroes ready to light up World Darts Championship: David Munyua, Nitin Kumar, Motomu Sakai, and more! - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWt3b2k1TDdhaGJzX3ZlY193TXAxN292d01vNUtXenhvOHpIb19laG0zSVptSGhkS2lETXZNZ0tDdzU5eExxWHZKQ29CY0RfdElnMzM1YVJSd0ZpemRHTmJ3cWpSeWNSaFp4Q2ZRNFU2RGlUcWstZEZxNVE0LU1NX0xJMTBwZWtMclM1aHljdUN3VTRqcmVJNV9Nb1JGQXJtb3lTblNUbDlZRkwwUXJfUEZST2JORUYtanQxb0JBOHVhSU9ia0RrMFlISXM0bktUcHdWNnFBMmh4NGFnRy1jWU41cjdBdG1iX09veg?oc=5",
-      "content": "Meet the cult heroes ready to light up World Darts Championship: David Munyua, Nitin Kumar, Motomu Sakai, and more! &nbsp;&nbsp; Sky Sports",
-      "publishedAt": "2026-12-15T23:21:14.000Z",
-      "collectedAt": "2026-12-16T02:27:49.746Z",
-      "analysis": {
-        "relevance": 72,
-        "relevanceLevel": "HIGH",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ],
-          "ACTIVITY_CONTEXT": [
-            "sport"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "ILCA 6 Youth Sailing World Championships 2026 in Vilamoura, Portugal - Day 1 - Yachts and Yachting Online",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS3g1UUtKMXhUZWsyQnl3Zm81amoxUHhPUktYQW4yQTVxM1lQYzlJa1FNNHA1dmF1eVdzVWYyYlhtRGtCSkpvYjZwMkd6bEh6bXM5Sk1mRHVGN0ZDMlgyekl3Z3dPMzNwMVh1d1oxb2hBWTNBN3I1SHhNUGJweFowdlZ6X2JkZw?oc=5",
-      "content": "ILCA 6 Youth Sailing World Championships 2026 in Vilamoura, Portugal - Day 1 &nbsp;&nbsp; Yachts and Yachting Online",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "title": "Sarthak Chavan all set to take the leap overseas in the Moto2 World Championship - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNW8xdkpkdFA1Y3Vmc3AxTi05S05GMDJrdHhfdWFtRDlqNlIxSEh2YXAzdlUtcVNFcWRoZ0Q1QkFPS2UwY2ljRTJZNS15cTZOQmh6MmltaTYxYnpIMDVMeURPay1hbjFQT2ZpMFpla2lnR2xzdWpScC1NMU0xWkI4a3AwcE1YZFhKQTJQU0pJZUF4b2ZEN1VRdFNnM1Q2NExqdk9pQk9zRXQ4OEhfX0p4R1didmtUdEwzV1ZqQS1nLUx5ckZzMTdFVE12ODcxdFRJcnFabDQxUWpWUdIB4AFBVV95cUxOUmd6NjF0QThJUGxfeGo4YmNfc2tIbWxVcXNkVzRnbUY3U3JqN29mWnNFNUc5amxjbExQRGxPM3NUU0NoV2VzVzE1bkZSdVZRNGhicmZxMWZERUZvQzMtc04zeVhGYUVBazk4ejUwdkwwUExDTEdaMTBmV3dvYl83RmhIdTVfdzF4aF9RV2JnVEsteEJmM29QcUNHRUlDczl5djRNZmE4emJkb1Y1cW5TMDFXWGdwWmhNVXd5dTA3ZVE5NnNTYXF1U1RycXhySFU1M01OMmZuLXNwbUZDc3VBdw?oc=5",
+      "content": "Sarthak Chavan all set to take the leap overseas in the Moto2 World Championship &nbsp;&nbsp; The Hindu",
+      "publishedAt": "2026-12-16T12:43:17.000Z",
+      "collectedAt": "2026-12-16T17:23:20.337Z",
       "analysis": {
         "relevance": 68,
         "relevanceLevel": "MEDIUM",
@@ -204,22 +103,25 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlud2pidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Mystery solved? Here's why Tiger Woods, son Charlie won't play in PNC Championship - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdko0OTk5MlBsT1RYMWdpbTNDZUtZc0dDWURKTGtUUmdYQVV2OUR5R3VsNVUxbEdfNGEtMXBwbHNjVXhCaVA3SWNmX2pkam9MR19OTE1lbUFENDJ6Qno4djAwSU0wRjBOY0RJcWNEbXlGaS1KQW1sdFhHaDh1ajhUYXYybzY?oc=5",
-      "content": "Mystery solved? Here's why Tiger Woods, son Charlie won't play in PNC Championship &nbsp;&nbsp; Yahoo",
-      "publishedAt": "2026-12-15T22:19:00.000Z",
-      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "title": "The 2027 Alpine World Ski Championships Are Coming to One of Switzerland's Sunniest Mountain Resorts - Appalachian News-Express",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORFRyM3dkLW5zLTl1NjhWZ0J1ODc0QVhGbVFWdjhNc1hwTmNoTEh4SjJSaVh4S3FkRkp2azdGcUYxSVhCdzF1RHhvQTRweHlDUGV0dVhmektua29lN0FLd1EyVkdqcjN5azl2WlRoaExCS2xtUmxybjVYemlFR3hmWmhSVHVUckJwQ2hNRzU5cE5YSWFPN05zTkNlQllNYU9yZ0VKUWJxeURhbTFMWkwtTEhMUmhPa3g3OWN1QnFiYWxuSXN0OGdpUERxUWlnWVM4WW1XTGR3Q2tXWGJmVHJkNWQ5OERrUktLNHp2YS1GV1pscnk4SDN5cmEzdkhqMUs4bkZiV1k1SGpvLUZwTXdhZW0xREVjT2dhSFN1V0lpdw?oc=5",
+      "content": "The 2027 Alpine World Ski Championships Are Coming to One of Switzerland's Sunniest Mountain Resorts &nbsp;&nbsp; Appalachian News-Express",
+      "publishedAt": "2026-12-16T16:22:00.000Z",
+      "collectedAt": "2026-12-16T17:23:20.337Z",
       "analysis": {
-        "relevance": 36,
+        "relevance": 41,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
             "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
           ]
         },
         "context": {
@@ -232,45 +134,17 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0Z2pidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWljMGZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "World Darts Championship 2027 Today: Prize money, full Tuesday order of play, schedule, trophy - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNOGlWcnVhX2U3aGF6Yi03OElkbWJVTGZtZEptbkZOX0tEV21STDg5dW5kVEU4X0pyUURvdlhJZUxRWFNKMktqZ252cG1PWGRMQ2pUZ0FIbDhMM3JUMzlBQ3hDdWduTUpkTVlwVW53RFpQVXM0OG1UZnVjbTJtejJfYjUwYVA4cGRTQkZvdHpQOEc4endqZ1NlT1pkWXhtLVZMNVNBci0yWE9lYzBzUjZTZFd0cGU1NDFiSWZ0R0FWd1Vkaktab2xaeVFvUXRGeEwwRGdUSERNZWptLWN2dTNlTDczVHVNOXM0UWNmalhkWkNhSi1LMzBwY0xvak1NOXlPcUZvVDJDRkJXWk9vY3JJb29QSWNmRXMya18yYllqT1RhWGdnbWxpX0FUdjI3anp1b2RGMnJR?oc=5",
-      "content": "World Darts Championship 2027 Today: Prize money, full Tuesday order of play, schedule, trophy &nbsp;&nbsp; The Scotsman",
-      "publishedAt": "2026-12-15T09:58:00.000Z",
-      "collectedAt": "2026-12-16T02:27:49.746Z",
+      "title": "Figure skating: Uno, Honda see progress since debuting as ice dance duo - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tQlFpNU9BOFlvME1BS2Z5TE00NUY2SlpVd0lJVFhHUTAwUURsWmgxQzF1RGlxcjlvMGpuN1BkQ2ZQaG1ZTHJFZmVRdXRXTEtmZDJBRDhCNlE2bUp6YjU5RGt5ZElOUGFCMUhBbExIdVpORHc?oc=5",
+      "content": "Figure skating: Uno, Honda see progress since debuting as ice dance duo &nbsp;&nbsp; 毎日新聞",
+      "publishedAt": "2026-12-16T08:53:46.000Z",
+      "collectedAt": "2026-12-16T17:23:20.337Z",
       "analysis": {
         "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpd2ZidnY5",
-      "source": "Google News — dance children development",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.8,
-      "title": "Penn State DuBois announces THON dancers for 2027 - The Pennsylvania State University",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlF1QVpLU2FpVFBOYVZJZFMtRjUwWks3YllOdG5SdVFRTFUyb2xQUGlfUnZRa2lWSng2enozcV9DWHFJNUM5aWNvTktlX3JJOGs2cThQamFLcTRSYTl4cjBYVmIxWWFzZmZWWjBhNzl0QWZYQVFhR05jMmk2QzhBdHRoaXY1bDlQX2l3?oc=5",
-      "content": "Penn State DuBois announces THON dancers for 2027 &nbsp;&nbsp; The Pennsylvania State University",
-      "publishedAt": "2026-12-15T21:21:10.000Z",
-      "collectedAt": "2026-12-16T02:27:49.382Z",
-      "analysis": {
-        "relevance": 32,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
