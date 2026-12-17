@@ -1,0 +1,294 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-17T13:24:25.168Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 34,
+    "uniqueFacts": 13,
+    "duplicatesRemoved": 21,
+    "classifiedFacts": 13,
+    "relevantSignals": 7,
+    "durationMs": 2225
+  },
+  "distribution": {
+    "CORE_DANCE": 5,
+    "DANCE_WORLD": 1,
+    "LOCAL_DANCE": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 1,
+      "durationMs": 451,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 3,
+      "durationMs": 371,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 301,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 403,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 356,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 338,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Central professor emerita wins World Pro-Am DanceSport Series championship - The Bristol Press",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObHRGOW9OOWxJTTZVNXpuMzNDYXl5blVObzhVNTNVNzU2cDFBZ1dYTUJGcEJqc00tcFZoNVJ3SWdDZ2VXQUlTZ09zSllVdFhaN0hCOTRnTEVQTFMwS3dWRWhFdmRzZGNmTy1RemttenFfOXVqNG05U3VFbnlHa3NxaUFPNFRqMkNPRkNnMWdzNmRLcEl6R01pa3BZSEZ3Q2E4NWtSLTE5WUlUelBULWJueklkazRNbFg2V0pyQi16UVo4RWFWN295Q2pWNXgzb2ZFZS1VbGVPY2xGbzNGX3ZzaHhnUGxEUVlNUXhZOVNPdw?oc=5",
+      "content": "Central professor emerita wins World Pro-Am DanceSport Series championship &nbsp;&nbsp; The Bristol Press",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "collectedAt": "2026-12-17T13:24:24.471Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "16 young women from Zacatecas head to Dubai for the Acrobatic Rock 'n' Roll World Championships - Mexico News Daily",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0MyU2M4Vjd5QzZnOUlwM1lmUTJtSDFoOHlvZlhCSUVjNWFFUjh4aTd1M2kxVWd1SjJJTzJyYkVjVUtGSGNvN1UzWlFabnYtQWdzSlA3a2UyU185YnlpZU42LUJfbmpoSlNYNGxTdk1uUDB5cENfN3JLOTJMNmNNNTdBbmVKVlBpY0Jfa2xVN1NVVElIbWpWQTJsbF9TWlJfd3FjcWZEVFBkLUs4U3NPSms1MXdJTzQ?oc=5",
+      "content": "16 young women from Zacatecas head to Dubai for the Acrobatic Rock 'n' Roll World Championships &nbsp;&nbsp; Mexico News Daily",
+      "publishedAt": "2026-12-16T23:53:46.000Z",
+      "collectedAt": "2026-12-17T13:24:24.471Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3MGZ2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Аналогов в России нет: показываем генеральную репетицию «Щелкунчика» — детского балета из Тюмени - 72.ру",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBINEJvWFhFaGhRNUp2YURoN3MtRlFUQjVRemg3TXF3Z2FwZTN0SlRSUk9RR3RjSXJLdm00ZktoaGRYNFM3Uk43aWVGOXZVWHV6S0d6TFVSQldyVVk?oc=5",
+      "content": "Аналогов в России нет: показываем генеральную репетицию «Щелкунчика» — детского балета из Тюмени &nbsp;&nbsp; 72.ру",
+      "publishedAt": "2026-12-17T01:19:00.000Z",
+      "collectedAt": "2026-12-17T13:24:23.767Z",
+      "analysis": {
+        "relevance": 59,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "балет"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "детск"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Plushenko to make World Junior Championships debut for Azerbaijan - Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTlpfOTlfbVVYTW5jTEZnLW9oQ3E3SWJyWkVVMWVCZkJLX0ZNWGxjRG9xdFVKd2RZbmJSblI1YlpLTjJmcFVsbEhGVmx3MUQzd09JZEhpUjI3bG1aVUdLQk5VYlAzSEliZF9KMUo1MkttSTQyTUZUVG1ILVRHZFpPZlV6M0tMRkVHRl9rQ1lLOA?oc=5",
+      "content": "Plushenko to make World Junior Championships debut for Azerbaijan &nbsp;&nbsp; Latest news from Azerbaijan",
+      "publishedAt": "2026-12-17T11:11:14.000Z",
+      "collectedAt": "2026-12-17T13:24:24.471Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3a2Z2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Figure skating: Uno, Honda see progress since debuting as ice dance duo - Japan Wire by Kyodo News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WbDN3U0lBTDdlMkk3ak95OW12ajRVejlSQVEwbk5rbnVCWHhEVXdZZ2kwMGJlUHl1S1hCT3NOUDVudHVkc2p3d2NnNUstUmRqSFZSeDBsRi1YZw?oc=5",
+      "content": "Figure skating: Uno, Honda see progress since debuting as ice dance duo &nbsp;&nbsp; Japan Wire by Kyodo News",
+      "publishedAt": "2026-12-17T01:06:00.000Z",
+      "collectedAt": "2026-12-17T13:24:24.471Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlsYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship predictions: Day seven tips - The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHNRUXFsWFdDM2d4VmVOX0NkcEhsanhJRWlmTjlDX2llYkg3QVpjTmplMXYtbVVYdzYxRFVpVURlS2pSQ01felJiSW1LSjFBY2VRQlVkTGxEbHVCR3Q1QVBPS3ByYUMtOVp2cDI4dkN1OGdmUldmQUNISGdXektsdHdUYlBZU18yM1NRTE4wWThFNzF0?oc=5",
+      "content": "World Darts Championship predictions: Day seven tips &nbsp;&nbsp; The Telegraph",
+      "publishedAt": "2026-12-17T09:25:00.000Z",
+      "collectedAt": "2026-12-17T13:24:24.472Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "tips"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkzZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "𝐄𝐧𝐝 𝐨𝐟 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝 𝐟𝐨𝐫 𝐌𝐮𝐧𝐲𝐮𝐚 𝐢𝐧 𝐋𝐨𝐧𝐝𝐨𝐧 David Munyua’s maiden campaign at the PDC World Darts Championship came to an abrupt end on Wednesday night after he suffered a 3-0 defeat to Czech Republic’s Karel Sedláček in their first-round encounter at the iconic Alexandra Palace in London, England. The Kenyan London nightmare began in the opening set, where he dropped the first three legs to hand Sedláček an early advantage. The Czech opened with a 67 check out before breaking Munyua’s throw in the second leg. Munyua’s struggles on the doubles continued in the third, as he missed double 20 while attempting a 100 check out before failing to convert a 20 finish. The missed opportunities proved costly, allowing Sedláček to take out 20 and claim the leg, completing a clean sweep of the opening set. Munyua nicknamed “Why not?” showed signs of a fightback in the second set, capitalizing on Sedláček’s missed 12 checkouts to win the leg and level the score. However, he struggled to maintain - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUzFoYXlPVnFCR193endDYU1Wb1lrV3JGczhrdzNjVjNOeGlaQnZQNlAyeHdiaG9MdDVlcGFNaks0U3NuODRYQUFyV3FXN1BTdDM4NmlwWmtFekdDZHNJRkRLNDhQUVR2QlIwckY4LTVXVUlzeUhLVVUwWHdfQzdSMGlyZjhlX0szQmxRd0ZUbzl0cW52Vk8wZS1HOTk5OHh5YXk2RXd4Q3MyY1hoSTVEbV85WndxMUZTd0FhNm55NllySzBsdTlVYWVnVW5KUzRZend1Q1FJR3NkX0toZ3c?oc=5",
+      "content": "𝐄𝐧𝐝 𝐨𝐟 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝 𝐟𝐨𝐫 𝐌𝐮𝐧𝐲𝐮𝐚 𝐢𝐧 𝐋𝐨𝐧𝐝𝐨𝐧 David Munyua’s maiden campaign at the PDC World Darts Championship came to an abrupt end on Wednesday night after he suffered a 3-0 defeat to Czech Republic’s Karel Sedláček in their first-round encounter at the iconic Alexandra Palace in London, England. The Kenyan London nightmare began in the opening set, where he dropped the first three legs to hand Sedláček an early advantage. The Czech opened with a 67 check out before breaking Munyua’s throw in the second leg. Munyua’s struggles on the doubles continued in the third, as he missed double 20 while attempting a 100 check out before failing to convert a 20 finish. The missed opportunities proved costly, allowing Sedláček to take out 20 and claim the leg, completing a clean sweep of the opening set. Munyua nicknamed “Why not?” showed signs of a fightback in the second set, capitalizing on Sedláček’s missed 12 checkouts to win the leg and level the score. However, he struggled to maintain &nbsp;&nbsp; Facebook",
+      "publishedAt": "2026-12-17T12:20:52.000Z",
+      "collectedAt": "2026-12-17T13:24:24.472Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
