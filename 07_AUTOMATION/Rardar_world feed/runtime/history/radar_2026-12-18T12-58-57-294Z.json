@@ -1,0 +1,163 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-18T12:58:57.294Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 5,
+    "sourcesFailed": 1,
+    "rawFacts": 33,
+    "uniqueFacts": 21,
+    "duplicatesRemoved": 12,
+    "classifiedFacts": 21,
+    "relevantSignals": 3,
+    "durationMs": 1997
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "CORE_DANCE": 2
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": false,
+      "count": 0,
+      "durationMs": 391,
+      "error": "HTTP 429"
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 2,
+      "durationMs": 266,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 1,
+      "durationMs": 323,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 410,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 357,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 247,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Cape Town skater Gian-Quen Isaacs sets sights on 2027 World Championships - Cape Argus",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXk1WXhVdVhFdmZ6SlMwek5kOVdoaE05SkF0V1FJanVQLUU0V1FUM09MNDh4X2FGeHF3cTlMMEh6SUotclJSRGVpelhFSWhmb0hJYzNNWDlyS0hQdFR5MFA2RW1GNXBFU0huN0Z4MGFHdWQ4a0NXbzIxZllUdkdpVDBVdUhlN0JkWlZCV0pyZjk5WTFWM3cza3FwZFpXRF9nc2VCN2VSN0ZIM1NjOUM0M1ZSUDU?oc=5",
+      "content": "Cape Town skater Gian-Quen Isaacs sets sights on 2027 World Championships &nbsp;&nbsp; Cape Argus",
+      "publishedAt": "2026-12-18T06:05:36.000Z",
+      "collectedAt": "2026-12-18T12:58:56.688Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Laurence Fournier Beaudry and Guillaume Cizeron withdraw from French championships after Cizeron hospitalised - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdFUzTElSb1N0ZDBIS3JCR1R1NEl0U1ZJQ2JXWE1HUy00NTFTcVVwU3dfMnk4d0RhR2VKVWs3ZFJFN2E5a2pYcVBCU2ZxTXFNbUwxTEtqZVFUZU1KMGV5cUFZVkNPaXFJTnF2TXo2UHVzSG1tbEhITEkwRzlFeFNzcUFZRkdFOWpGN3BFdWpZSXRDTlJNWVVWeDBXRU5fSFFEbXh5aFpLZGl5RkcyZ0Rz?oc=5",
+      "content": "Laurence Fournier Beaudry and Guillaume Cizeron withdraw from French championships after Cizeron hospitalised &nbsp;&nbsp; Olympics",
+      "publishedAt": "2026-12-17T14:11:00.000Z",
+      "collectedAt": "2026-12-18T12:58:56.688Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk1d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Ridge Competition Cheer Captures Eighth State Championship, Makes Program History - TAPinto",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR25Xb2RteTVUOE5tNU9wNDRWaFFFdUVQUUlTNS1OU3U4RDJIV25PNlFrMS0wVDUtZzZacEZ4SUl4MU1NaGpxbDg5aXBKWGxkNW82eXhkZHktZW1wMzd4dWhiWmJzWk9YRGNZWlVnSGUwQjExTWZIWlBZOVI0ZVBCcXk1TGpGeTRfdlRnaGxCM3paa0kwaVNWVkRyMEJhNU1oU0NnSlVCWnlNWDllUWZCZHdFZTZpVUlsNEI0SHhvRmlHSHZaekc1cGQxdnFLWXBKMndTN1FKak94cnVhbEZnRFNtWkUyX3M?oc=5",
+      "content": "Ridge Competition Cheer Captures Eighth State Championship, Makes Program History &nbsp;&nbsp; TAPinto",
+      "publishedAt": "2026-12-17T15:31:01.000Z",
+      "collectedAt": "2026-12-18T12:58:56.688Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship",
+            "competition"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
