@@ -1,0 +1,246 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-19T12:28:29.729Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 28,
+    "uniqueFacts": 17,
+    "duplicatesRemoved": 11,
+    "classifiedFacts": 17,
+    "relevantSignals": 6,
+    "durationMs": 1565
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "CORE_DANCE": 5
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 204,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 1,
+      "durationMs": 221,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 2,
+      "durationMs": 300,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 322,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 10,
+      "durationMs": 273,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 242,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Peter Wright dumped out of World Championship by rising star Henry Coates - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObXJWUUxSU3pZUU1zN1lSMzBnVmdXanlpbEZHcDg1djRrSnUzSk83VkZvMTYybFByd0R3aEpoc2tiN2pvbG53dXRsOE52STlHZnNOUkUtX25DQlJhUWtTRUZrSmlkdUpGSzhJNUZCaHY1VTNPZEFodDJkcDRqZ0d5MDVnanVVWXVPNUhMcTVnT21PeWluUER4SG1GTEN6X1RkLXpYX2VFNTlyazNoZ1FzYWxZUm1UM0xwSXZVa0U5d2VTN0RPb2c?oc=5",
+      "content": "Peter Wright dumped out of World Championship by rising star Henry Coates &nbsp;&nbsp; The Independent",
+      "publishedAt": "2026-12-18T18:23:00.000Z",
+      "collectedAt": "2026-12-19T12:28:29.213Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Which players are left in the PDC World Darts Championship 2027? - Radio Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRzl0R3hkVk11S09tUjllMW1fM29tRHlYQkRVOW5OdXBYd0g5bFY1Z2xLRFRwdUxCSUVTTWJ3WVRPUUdtbTZXVWJHSEVVQnJvMDJCenhsR3VZQVY3aHF2NFVES2NCaWRvN0J2YUJmRkR0dkNEbFQzLTlmNkVkWWNCQkYweWlUenNMMVlISWNSZ0Z1MHc?oc=5",
+      "content": "Which players are left in the PDC World Darts Championship 2027? &nbsp;&nbsp; Radio Times",
+      "publishedAt": "2026-12-19T09:42:14.000Z",
+      "collectedAt": "2026-12-19T12:28:29.213Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlhZWZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Snakebite’s Last Dance? Peter Wright Faces Ranking Plunge After Ally Pally Stunner - Darts Planet TV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtVDZyc0psR2E2OHhZRGFCd1VvUDNza1U4TkdubjBpTXhWYWUzLXVSazZ2V3BrR2V6LWJuVG1TaGlhZ1RoVDRsSVFhUFFrM0hDOUNuby1pVmdpVFBuWmVCbE5wd0Z5T2JD?oc=5",
+      "content": "Snakebite’s Last Dance? Peter Wright Faces Ranking Plunge After Ally Pally Stunner &nbsp;&nbsp; Darts Planet TV",
+      "publishedAt": "2026-12-19T11:25:48.000Z",
+      "collectedAt": "2026-12-19T12:28:29.213Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Meet Winmau Dancers lighting up World Darts Champ – including model and TV bombshell - Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3hsZ1hmWWd0V0Q3ZC15OG5iaFpnNElDazNtWjVvU3pCNHB5U3VZcGdFVnZRUjVsQTlHOEJ0MUtlRG5kUUFMWFZyUW5ZcmxQbUVLeVZRbHRGTThkX1Ztd0hvdVdqa0JacmhFNnFNOFFpeTZxbEhxLVNfQl9VcDZNVTU5Tk9pYy11aFViNFZ5YmF6dw?oc=5",
+      "content": "Meet Winmau Dancers lighting up World Darts Champ – including model and TV bombshell &nbsp;&nbsp; Daily Star",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "collectedAt": "2026-12-19T12:28:29.213Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "PDC World Darts Championship on TV 2027: Channel, schedule and live stream - Radio Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdjlqYmhIMk5xYTdiRGFOTGUxaHEwYWtMOC1ZWkdOSVcyek0wME5oU1ZtSlhtSDZNTlRLOVU4cWpnVFc3UlByYW9BSlVIaHpFS1F1MXIzVXA5a1NwblNtRHcwOVpGSy1rWmlMVjBwOE9oRVpiWjNfSUNjWVhUVlFJU1gyaGhJUQ?oc=5",
+      "content": "PDC World Darts Championship on TV 2027: Channel, schedule and live stream &nbsp;&nbsp; Radio Times",
+      "publishedAt": "2026-12-19T08:16:02.000Z",
+      "collectedAt": "2026-12-19T12:28:29.213Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6ZWZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Strictly Come Dancing Confirms Three Finalists and Their Dances - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4b0ViXzRGb0c1WkZ0eDhGZUJHS1ZaZkJuX1d4dXpiQWswRGpRQlJQSkZpb200MGlOSXMzTG8yYUVIRDY0Q2xycnUwZ3JiZzVZRFR0bGpOdlNTeDl1QVF1NS16cGg?oc=5",
+      "content": "Strictly Come Dancing Confirms Three Finalists and Their Dances &nbsp;&nbsp; cwibc.co.id",
+      "publishedAt": "2026-12-18T19:59:00.000Z",
+      "collectedAt": "2026-12-19T12:28:29.213Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
