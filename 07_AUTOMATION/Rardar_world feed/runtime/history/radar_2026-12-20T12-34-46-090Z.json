@@ -1,0 +1,167 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-20T12:34:46.090Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 22,
+    "uniqueFacts": 8,
+    "duplicatesRemoved": 14,
+    "classifiedFacts": 8,
+    "relevantSignals": 3,
+    "durationMs": 1956
+  },
+  "distribution": {
+    "CORE_DANCE": 3
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 253,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 3,
+      "durationMs": 347,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 1,
+      "durationMs": 340,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 423,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 3,
+      "durationMs": 319,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 269,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Insider Info: 2027 National School Spirit Championships Division I - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjNfX3BFTDhadEJOZWZJVmo1ZEdHelJOeWxjbmZDSFFlRWt5clJidEdSWG84eVc3cTdJX3kwaHltNUI0VUNXOS12NGx1cUt1MW12ZkdOSFl6SncxVEllOWVZVjhSV3ZtZHVoZE45VXJ3dHlsaEpMY1VWRm5ad2s3ekpXRE9TOHlKNmdPVlJ5eExYejZBZG8wMU1fb3JBbGE3eEZQZGNn?oc=5",
+      "content": "Insider Info: 2027 National School Spirit Championships Division I &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-12-19T21:53:15.000Z",
+      "collectedAt": "2026-12-20T12:34:45.499Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Insider Info: 2027 National School Band Championship DII - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnRTakI3UE9IMmdBZFlLWHZMRlBQT3dBT2Myd0R6YWktTHFuaDIyMHduWjljemYwTTI0b29fUkpTUVhlYUhJWkFFdmFHcGw1b21VQTRlRHlXMFZKYWVLTFptQ0NuN3NsNTZaX2NhV1d4anl1TjB1LU5tMUhQbDRsVlpnTTJ2Vko5Z04wWUdpN2NjT0JLdml6dmNYQ0N5cm13WXFR?oc=5",
+      "content": "Insider Info: 2027 National School Band Championship DII &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-12-19T21:24:39.000Z",
+      "collectedAt": "2026-12-20T12:34:45.499Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "A new ballroom champion will be crowned tonight 💃🕺 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnNfaWZvLWNnRmRIcFp6VkFJQ29HbUYwSlFFZm5TZzl3ZmM5Sk9hZWFFUF9yRmt6TFpvVUg4WDdZUkRyWHJ1NTNERUFFZVF2OHN5MHZpRWlJM05qQVlGdHF6aWJielZLa0dycXZDLWhLSWxWSm1tRzFKemx3Y2JpZU1USVpabWd3Nk9zdlJpT3FCYnhOWDBNbXl4a2M0SWZZMFVldDF4cGpQRFNrWjVaT3dxWTRSdw?oc=5",
+      "content": "A new ballroom champion will be crowned tonight 💃🕺 &nbsp;&nbsp; Facebook",
+      "publishedAt": "2026-12-19T17:50:32.000Z",
+      "collectedAt": "2026-12-20T12:34:45.499Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "ballroom"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
