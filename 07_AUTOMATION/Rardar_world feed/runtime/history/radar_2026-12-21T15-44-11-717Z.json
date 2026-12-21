@@ -1,0 +1,292 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-21T15:44:11.717Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 29,
+    "uniqueFacts": 18,
+    "duplicatesRemoved": 11,
+    "classifiedFacts": 18,
+    "relevantSignals": 7,
+    "durationMs": 1956
+  },
+  "distribution": {
+    "DANCE_WORLD": 3,
+    "CORE_DANCE": 3,
+    "LOCAL_ECOSYSTEM": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 2,
+      "durationMs": 285,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 1,
+      "durationMs": 261,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 333,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 410,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 11,
+      "durationMs": 373,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 289,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkwZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Hien and Huong win Vietnam's first world championship dancesport trophy - The Star",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdnlJZWx4bWRqUTlYX0YtdDVDcnc1Q2tDWmNndlI1MFJxNlRvRUR6dlI2dVF3a2FzYlluaVY4NUlLektoR2JKS1ExdVNLVWotNFpyWkVCV3p3WkFTUGQ3dXYxVkZjZFp1VC1HalRVMTlKLVNDSFNIYWRZSGtwdzVEUG9vd1lwbzdjcmFzWjNneDBaQWJ1NEhXU1VTMWNqa3U1WDhrMWVXcGpUVHgxYXc0dFdzU3IyQjMxWlRhcDBTSDRUOUc2SjVjdUhHUi1fd0pXR2c?oc=5",
+      "content": "Hien and Huong win Vietnam's first world championship dancesport trophy &nbsp;&nbsp; The Star",
+      "publishedAt": "2026-12-21T07:15:00.000Z",
+      "collectedAt": "2026-12-21T15:44:11.053Z",
+      "analysis": {
+        "relevance": 100,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Hamber Student Part of Winning Team at International Dance Competition - The Griffins’ Nest",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGdQY3dlWFllNDF3Q2E4WXpoalJKQXhOOG1DVVFwSWRkNy1Nd3BLYVRSbktZZkdHMHFPX0lqbm5sUXJBSVN3T1N3eVRlamJOWXJMbHJKbHpaYmx5OUVVdE1aR1RWLXJ3ZXAtd0I1bUxqSjBSTG02ekV2ZzJyNUhYaXA4OW1DZnpYMVl5NFRfVm5RdkVvd2oyZmpVQnZLM1lNMmh2MkhGZjQxUQ?oc=5",
+      "content": "Hamber Student Part of Winning Team at International Dance Competition &nbsp;&nbsp; The Griffins’ Nest",
+      "publishedAt": "2026-12-21T06:59:01.000Z",
+      "collectedAt": "2026-12-21T15:44:11.053Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance",
+            "competition"
+          ],
+          "DANCE_WORLD": [
+            "international"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2pidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Greenland beats US to qualify for world championship in women's team handball - Bluefield Daily Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRHZvWVNUVzB3MG16ckRtcnFwLUdNVmQ5TDZXanp5VDVwbVljYWxTRHRtRG1xT2tkbWhxYkJIR1kwYmxTQXU1eUY1dzB5aFVzZ3kyd1JqVHcweFJ3eHQ5NDhtU0MtcEt1LS1nQXUzZEF0ZUcxUmRzWWEwQW9SUGxHcF9sUVQ0cllqalRNMUJlck1lT1l2R1VfZ2xDTUdhNjhNOXdhSGJJMy1CMDh4aUpwdUk0aHpLUllRYTcwNGNjUHJzWFNNOU8tUUc4NVB5RnBIYjFYZExxMXRGVF9GdzJCaGt6VWxnQjljaVNFWmFTQ1FDMGtDNzcyOUFsUTQ5M0hUNFREQ1NR?oc=5",
+      "content": "Greenland beats US to qualify for world championship in women's team handball &nbsp;&nbsp; Bluefield Daily Telegraph",
+      "publishedAt": "2026-12-21T11:18:00.000Z",
+      "collectedAt": "2026-12-21T15:44:11.053Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlsYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship predictions: Day 11 tips - The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGxrYXVSRkJDQTJTWlRkVnA3aVk4ei0yVy14QjhiY0FXUmxZWFZ0eXFDM2FGdFYyNEpNVWJ0MzhBblFsemROa1hETDVFYUJaSHJEWTVQNTZ2OXRPRXB0VDEzNEJnWFR1S05Hdnp6WGp2YWxXWTNtTUtDN3dMdVAxSWdDby1GcHlBS2xiMHUteFNfRDFD?oc=5",
+      "content": "World Darts Championship predictions: Day 11 tips &nbsp;&nbsp; The Telegraph",
+      "publishedAt": "2026-12-21T13:35:00.000Z",
+      "collectedAt": "2026-12-21T15:44:11.053Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "tips"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkzZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Dance and school teacher, elite lifter and coach, Kim is much more than just the “other\" Walter girl! - Dubbo Photo News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMk5NT1BIbVQyT3NodWFyektsNDhVM2Q2QkNTa3ZmY01qSDQ2RHFYcDVuTzlPbnVVQ3ZCREd6UWREUF9MT1dBUTlZZ3V5VEVJQm5INmFaRlAwVHMzUkQ2QTZES3hwTVVhWGF4enVlVllQd3hlMEFIVmlZZFJFdmxiU3RFVHBidU5NQUl0eldtNnNVcURJR1ctNEpxaEU3eVYwYlZGVjdqZmEzSjhMYjRhQWZvMjZONkRzQUFsRVp1MnFpWjNOazFmVEJHQUJOZ0lIZzd1emlLVFJLQjMyN3c?oc=5",
+      "content": "Dance and school teacher, elite lifter and coach, Kim is much more than just the “other\" Walter girl! &nbsp;&nbsp; Dubbo Photo News",
+      "publishedAt": "2026-12-21T13:03:52.000Z",
+      "collectedAt": "2026-12-21T15:44:11.053Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlxd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves barred from women's tournament after World Darts Championship win - Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHU1WWVWSjJjeUR5SkpKdDVMNVFrWGhwU3h2MDlhRFdXRFpkMEI3ZVhYZlpHWGc4d28xLXNqYW5ZNWdkT1lwZHItbGdyZlluZTNmR2xGTVVxdDR2Y3U0UHp3Zm42aEtLeWhXckpVNkpBSWQwQ21VYXR1MWpNc1dUWlhfSUo1QWwzVlpaWEhMY182QTRGZjZuLUxaOFdTdUpEMkNJRlk2YmZJNmfSAbABQVVfeXFMTWdvZTNWb1dOeUJkekpkSlBfNUdDR0c3bmRPbnAyVHJncVRGQUs5VU9ocWk3aHdzSFN6NUJmdlQyd0VNMXR4akNmM05hU0cyaWZpMGZrRHJySTJPamRsS3NOM2llLXpBakFCNEptc3dyUk1PalJ3dnNIY1VYTmJubUhBeWkzVHdnV0J6b1JXYlVTeG5BWXU0OTVCWHp1c1VyTjlTLVE1aFhkbUNJRXJ1cjc?oc=5",
+      "content": "Beau Greaves barred from women's tournament after World Darts Championship win &nbsp;&nbsp; Metro.co.uk",
+      "publishedAt": "2026-12-20T22:28:00.000Z",
+      "collectedAt": "2026-12-21T15:44:11.053Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpYWZidnY5",
+      "source": "Google News — Серпухов дети танцы",
+      "sourceScope": "LOCAL",
+      "sourceWeight": 1,
+      "title": "Дед Мороз пришёл к детям с ОВЗ на праздник в Серпухове - Смитанка",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPajd5VzRvZGVlR3NlSm40dGpvLS1Jby1ISktiajRQaFl6UmxqRElRSjdHdThpdEt4UldFQkM0UTg4THBsQ0RTOG5nczkwbmRta3RGX1puTDlhT0hfY1pOSXJmRjdxc2tIeXE3b2RhZVZaNEpyZHBYdGV5d19sOFVCUXpJeUl6Z0xn?oc=5",
+      "content": "Дед Мороз пришёл к детям с ОВЗ на праздник в Серпухове &nbsp;&nbsp; Смитанка",
+      "publishedAt": "2026-12-20T20:49:40.000Z",
+      "collectedAt": "2026-12-21T15:44:10.048Z",
+      "analysis": {
+        "relevance": 25,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "Серпухов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": false,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
