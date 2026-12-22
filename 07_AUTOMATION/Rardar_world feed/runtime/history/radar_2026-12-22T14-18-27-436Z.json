@@ -1,0 +1,245 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-22T14:18:27.435Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 36,
+    "uniqueFacts": 23,
+    "duplicatesRemoved": 13,
+    "classifiedFacts": 23,
+    "relevantSignals": 6,
+    "durationMs": 2674
+  },
+  "distribution": {
+    "CORE_DANCE": 6
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 722,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 4,
+      "durationMs": 290,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 2,
+      "durationMs": 387,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 356,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 621,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 294,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWltd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Here's When Every Dance Team Competes At UDA College Nationals 2027 - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJqZkNVVHkzZ2ZHNmQ0UXZvbS1zZEtYUktFV2NwSER2aVdNX19RSUFWbGg1YklnckdSNWktMW9iV0ZIaDlJclUwYjNnNUM3N2hRaEJjYXkxeGlYSmk4LXRvcEt3QnlDaVZ6bHd0VVM4ZXNGd2hoYmNSb1QwN1FSMURLUm1OSWs5dVNFZ3Ryc2E4NVhXWmpqa3Rvdw?oc=5",
+      "content": "Here's When Every Dance Team Competes At UDA College Nationals 2027 &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-12-22T12:01:53.000Z",
+      "collectedAt": "2026-12-22T14:18:26.518Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlsZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Here's When Every Cheer And Dance Team Competes At UCA And UDA College Nationals 2027 - FloCheer",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGNfWV9XcUk0RHFBMHBQV2FkTUhScEdtMmlTWTFMTy1aUTQ3UTRjMnhuNFJ0S19GWG9JN1ZGT21BekhIV29Idl9IdXVpX0dxN2ljcVE3bTVGNFZleVF5b1B4dWJlak9lVDdLdnVHZVJ2OGhxaFlDTVMzbndZVTZWYzhmaWtiQU1YWF9DUkM3MWxoZ2JuYkE?oc=5",
+      "content": "Here's When Every Cheer And Dance Team Competes At UCA And UDA College Nationals 2027 &nbsp;&nbsp; FloCheer",
+      "publishedAt": "2026-12-22T14:00:00.000Z",
+      "collectedAt": "2026-12-22T14:18:26.518Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Croatia at the 2027 World Handball Championship – full fixture list - Croatia Week",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUzFQaUJpOE0yVDJpelZPWlBqX3JqYnI2ZG1iRDlhZHlNSjlSVzc3ZjFpN08zU0FTRlV5LWtCMzRGNVVCYUpaanoxeWF3c2luSFRGd3VCU0kxdmlnU0JRY0NVUVVyc09STHZfOHZJdS1FZWxlei1WTy1YcGk4TTBSZ19HdGU?oc=5",
+      "content": "Croatia at the 2027 World Handball Championship – full fixture list &nbsp;&nbsp; Croatia Week",
+      "publishedAt": "2026-12-22T10:28:12.000Z",
+      "collectedAt": "2026-12-22T14:18:26.518Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl2Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Highlights: AMSOIL Championship Snocross In Ironwood, MI 2026-2027 | Pro Lite Friday - FloRacing",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkt2Q2JnQzBzbGxNZUNyQ09fcGI0aG5yMzFnVDZWbWlMX05VUzVHd2NXZ3lzLUNUMVk3MkxvYnNBYmtCT05Eb1ZfeUFqemE3cHE2X0ZJUEtfRGNuVXFaMWs3MGEwMko4dWJ1N1dQSjVpNHM5VnlXSFNnaUZFS1dudWhsWUhQV2drRjJkbmJQdmlDT3Job2hXQjN4RW5vY1UwU0FHT1FLRDhOVlhtRjd0Ty1PNnpDb1FRY25pdmdB?oc=5",
+      "content": "Highlights: AMSOIL Championship Snocross In Ironwood, MI 2026-2027 | Pro Lite Friday &nbsp;&nbsp; FloRacing",
+      "publishedAt": "2026-12-21T18:59:00.000Z",
+      "collectedAt": "2026-12-22T14:18:26.518Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "PDC World Darts Championship on TV 2027: Channel, schedule and live stream - Radio Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdjlqYmhIMk5xYTdiRGFOTGUxaHEwYWtMOC1ZWkdOSVcyek0wME5oU1ZtSlhtSDZNTlRLOVU4cWpnVFc3UlByYW9BSlVIaHpFS1F1MXIzVXA5a1NwblNtRHcwOVpGSy1rWmlMVjBwOE9oRVpiWjNfSUNjWVhUVlFJU1gyaGhJUQ?oc=5",
+      "content": "PDC World Darts Championship on TV 2027: Channel, schedule and live stream &nbsp;&nbsp; Radio Times",
+      "publishedAt": "2026-12-22T10:02:48.000Z",
+      "collectedAt": "2026-12-22T14:18:26.518Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Ex-Premier League star responds after being kicked out of World Darts Championship - The Mirror",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXgtbHpEWi1nSUtzc3U3ck41SnpxUFlpb1RYUVJUWkdCNExRMm10eTA1RFVWYjRwQ3BYaHVqaU5SbmZ0QzJSZ19zeEh2bXZydWM1Q3pGeG94cDM0QWZtNWRvVFpBX0lvN0Fabkp2V2lhWUdPYzVuWXJNVUp5eU92Q1RxazhXaUxSa2h5Z3pUeXRwY1HSAZgBQVVfeXFMTjA0YkVuU2pwbzcySVpFZVotcnpvU190Ql9nc2daOHBfX1k0VGVBTzl3YWp1VG8zb20wbGUwY2JwTDU0UGZ1ZTF2eFBRUGZJQTlXb1lPVkhqbnhBeHlCeWtMb1NkWEpZdnBZWHp3SEVWSnd4bEU3T0xGTVBBYVNVMlQ2c2Z3WWZJTXBzVWN1RDJfNVZQQmZMdjI?oc=5",
+      "content": "Ex-Premier League star responds after being kicked out of World Darts Championship &nbsp;&nbsp; The Mirror",
+      "publishedAt": "2026-12-21T20:38:00.000Z",
+      "collectedAt": "2026-12-22T14:18:26.518Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
