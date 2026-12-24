@@ -1,0 +1,171 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-24T14:03:00.581Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 36,
+    "uniqueFacts": 12,
+    "duplicatesRemoved": 24,
+    "classifiedFacts": 12,
+    "relevantSignals": 3,
+    "durationMs": 1841
+  },
+  "distribution": {
+    "LOCAL_DANCE": 1,
+    "CORE_DANCE": 2
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 2,
+      "durationMs": 263,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 4,
+      "durationMs": 345,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 1,
+      "durationMs": 301,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 365,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 13,
+      "durationMs": 320,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 1,
+      "durationMs": 241,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0MGZ2eDNs",
+      "source": "Google News — детские танцы Россия",
+      "sourceScope": "RUSSIA",
+      "sourceWeight": 0.9,
+      "title": "Подведены итоги зимних фестивалей по тэг-регби и спортивным танцам - Московская правда",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HUFRaMW4tVVJSdHYySi11dG9qNm5taTRLQUV2aERsNlgxNmdoRTBoVXE2QUo0bVNub016YmFlb3d3eGwyQ09sWGp0UVN4UlU?oc=5",
+      "content": "Подведены итоги зимних фестивалей по тэг-регби и спортивным танцам &nbsp;&nbsp; Московская правда",
+      "publishedAt": "2026-12-24T07:03:32.000Z",
+      "collectedAt": "2026-12-24T14:02:59.352Z",
+      "analysis": {
+        "relevance": 100,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "LOCAL_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "танц"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "танц"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "спорт"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": true,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl4d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Tom Ryan Gets Five More Years -- And A Different Championship Challenge - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX3ZfVkZTUDhpTXRDV2dYaV9kTkhVRmVxVFVyNGx1LTBmLVFQR0hCM1dzWTZoS09pT016OHlNc2o2ZnA0Sm1XWXhmTk9rNDBZZWdGWDJjZ1Q2SGtsOGVuMTFBWjZUVk5ybk56R1RpQ1RwWlZneGpXQUxaeFZYZzRWMlh6YTV6dl9nNGljLVpsOW9YVG1jT3BlbnVVSFZUcHBvMkxGbmhTZ0hqa3djNk15MU1fWDZvaW5aZDQ3UkZvTjN6NzdLeEFZ?oc=5",
+      "content": "Tom Ryan Gets Five More Years -- And A Different Championship Challenge &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-23T23:49:34.000Z",
+      "collectedAt": "2026-12-24T14:03:00.017Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyd2ZidnY5",
+      "source": "Google News — child physical activity",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.7,
+      "title": "When should kids get their first smartphone? Research offers guidance - Your Valley",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlE1Sk5mcWtyYUdpbW93Q0pObUJBLXRrdE9wVnFqTDFQeXVLZm42RTQ5ZFloQVpYRXpnMElVOXRYUk9KY3FJRGR2RTZab0E2SUxNeDljTEw4bnlWYVZmVUlnUGJjYkozdHZ1ak1rS2NBUV9KTmNvSS1mTllrOVlfQjZkbWlKR3hMU3NVTmkyZE1tX3NOLUZzRk90d3gxZDRadlFxWkk1bjl0TTBjZnpv?oc=5",
+      "content": "When should kids get their first smartphone? Research offers guidance &nbsp;&nbsp; Your Valley",
+      "publishedAt": "2026-12-24T11:25:00.000Z",
+      "collectedAt": "2026-12-24T14:03:00.337Z",
+      "analysis": {
+        "relevance": 31,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "research"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
