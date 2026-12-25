@@ -1,0 +1,102 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-25T13:59:44.137Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 21,
+    "uniqueFacts": 10,
+    "duplicatesRemoved": 11,
+    "classifiedFacts": 10,
+    "relevantSignals": 1,
+    "durationMs": 1731
+  },
+  "distribution": {
+    "CORE_DANCE": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 2,
+      "durationMs": 286,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 2,
+      "durationMs": 212,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 308,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 343,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 2,
+      "durationMs": 295,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 284,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Famous faces seen at Ally Pally as World Darts Championship heats up - St Helens Star",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMldnbmJMejNXbkxWVmlSc2ZldXlkSG9QM0otcmgyZ1N4a0EtQWppdUQwbXhobVRWb0JaUDRWRzB3R0pFLTZLcFE3b2pxNnJGREJHMkFaMWFaUjkwNThPYmJjU0tmX2k3a0N2bW5BT2djMnkxLURGMGhWMF9WRTRGeWlHaUctRkNaYWF3S0p2OEdoN2hFLUpSSkxZQ2lOakNmVklB?oc=5",
+      "content": "Famous faces seen at Ally Pally as World Darts Championship heats up &nbsp;&nbsp; St Helens Star",
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "collectedAt": "2026-12-25T13:59:43.557Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
