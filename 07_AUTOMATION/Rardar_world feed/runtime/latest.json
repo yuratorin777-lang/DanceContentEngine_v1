@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-25T13:59:44.137Z",
+  "runAt": "2026-12-26T13:24:30.065Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,71 +15,158 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 21,
-    "uniqueFacts": 10,
-    "duplicatesRemoved": 11,
-    "classifiedFacts": 10,
-    "relevantSignals": 1,
-    "durationMs": 1731
+    "rawFacts": 29,
+    "uniqueFacts": 17,
+    "duplicatesRemoved": 12,
+    "classifiedFacts": 17,
+    "relevantSignals": 4,
+    "durationMs": 1435
   },
   "distribution": {
-    "CORE_DANCE": 1
+    "CORE_DANCE": 4
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
-      "count": 2,
-      "durationMs": 286,
+      "count": 0,
+      "durationMs": 204,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 2,
-      "durationMs": 212,
+      "count": 1,
+      "durationMs": 193,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
-      "count": 0,
-      "durationMs": 308,
+      "count": 1,
+      "durationMs": 284,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 343,
+      "durationMs": 295,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 2,
-      "durationMs": 295,
+      "count": 12,
+      "durationMs": 253,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
       "count": 0,
-      "durationMs": 284,
+      "durationMs": 201,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvd2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl3a2Z2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Famous faces seen at Ally Pally as World Darts Championship heats up - St Helens Star",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMldnbmJMejNXbkxWVmlSc2ZldXlkSG9QM0otcmgyZ1N4a0EtQWppdUQwbXhobVRWb0JaUDRWRzB3R0pFLTZLcFE3b2pxNnJGREJHMkFaMWFaUjkwNThPYmJjU0tmX2k3a0N2bW5BT2djMnkxLURGMGhWMF9WRTRGeWlHaUctRkNaYWF3S0p2OEdoN2hFLUpSSkxZQ2lOakNmVklB?oc=5",
-      "content": "Famous faces seen at Ally Pally as World Darts Championship heats up &nbsp;&nbsp; St Helens Star",
-      "publishedAt": "2026-12-25T07:00:00.000Z",
-      "collectedAt": "2026-12-25T13:59:43.557Z",
+      "title": "Figure skating: Kihira, Nishiyama top ice dance rhythm dance at nationals - Japan Wire by Kyodo News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zTnRCYS1Md3dVRFBBcWlGVGJYNFBkS2tmdTBvbUZpaEF2WE42d3dVeGhjeVZZa3V0Uzl6bmU1RkFuN1ZyanM1TllaU2hYdkE2OGFXdENkZ29sdw?oc=5",
+      "content": "Figure skating: Kihira, Nishiyama top ice dance rhythm dance at nationals &nbsp;&nbsp; Japan Wire by Kyodo News",
+      "publishedAt": "2026-12-26T08:45:00.000Z",
+      "collectedAt": "2026-12-26T13:24:29.607Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlfZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship: Luke Littler and Beau Greaves are a couple of wins away from a quarter-final showdown at Alexandra Palace - Radio Royal",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZUF1cDEtRzA0U0o5eHZjcU94NmUxOGNBc09RZldyc0M4cGF1aVNQSU95MndwMnc4UW1QMTJkMFVUc19oU0NYaXlITUNVbm11Z1p0aXRvUjlBS1hsam1fTTlyck96WGFhMWVPTDQ4MXVBcTQ3VUJ0NTY5NzVPUnp3SmZwSU9xd1lOMnh0ZTA0djk4VUVoTVhiZGNJbzZxSWFhX3IyeXpJWWtfNG13WjhQVUdhaGRjMDl0R19uRVB4TmtadUZrWjJEYllsdXNQSVRhTWJLRTRDSjBpdFBoVTRRZk54aGkyT2d4TWlNYm95a1otQ1ZFWllhb015VFRYdw?oc=5",
+      "content": "World Darts Championship: Luke Littler and Beau Greaves are a couple of wins away from a quarter-final showdown at Alexandra Palace &nbsp;&nbsp; Radio Royal",
+      "publishedAt": "2026-12-26T07:18:45.000Z",
+      "collectedAt": "2026-12-26T13:24:29.608Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWljMGZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "The Most Beautiful Female 'Dancing With The Stars' Pro Dancers - Ranker",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xVnBPaUtHY0pjSXdsenBSQ0RpU1ZkN1lnbjRjR0pnM0xPak9kaUdTb2g2dmtvMWxyZ24tSGZ6Z0lzVjB3XzdPYVpPcVFoNy1PM1BBTkRUYWhJQlIwZUppclhuQ3BlSU95YnJKUERJSDRkcm8?oc=5",
+      "content": "The Most Beautiful Female 'Dancing With The Stars' Pro Dancers &nbsp;&nbsp; Ranker",
+      "publishedAt": "2026-12-25T22:09:21.000Z",
+      "collectedAt": "2026-12-26T13:24:29.608Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlyZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "What is the World Darts Championship 2027 prize money? All-time stats - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmVwNlRXa2RvbWh5QWhFdTlkVWNUWlBDM3FRX3c2V2RZbTJ0aF9TS1g2U2txVlJieWxuSkF1enVLaUJmaGZMRGh0YTdIbkpOMy1KelVHWUdoLUN5bTlvX3BOel9yQUlSZ3B6VnJYUWhjeDQ0eEF3VmZHNHZidy1ybHZyYVFYSFFiQkswSHV5RFFkNlFZUHN0MVVLQ2NLYzlzbzJSOGgwRVlIb3kzN3c?oc=5",
+      "content": "What is the World Darts Championship 2027 prize money? All-time stats &nbsp;&nbsp; ESPN",
+      "publishedAt": "2026-12-26T04:00:14.000Z",
+      "collectedAt": "2026-12-26T13:24:29.608Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
