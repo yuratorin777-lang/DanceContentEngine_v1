@@ -1,0 +1,225 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-28T16:55:28.794Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 24,
+    "uniqueFacts": 16,
+    "duplicatesRemoved": 8,
+    "classifiedFacts": 16,
+    "relevantSignals": 5,
+    "durationMs": 1833
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "ADJACENT_DOMAIN": 1,
+    "CORE_DANCE": 3
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 2,
+      "durationMs": 278,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 1,
+      "durationMs": 248,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 1,
+      "durationMs": 318,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 390,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 5,
+      "durationMs": 304,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 290,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves makes history as first woman into World Championship last 16 - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2IyemotaE1XUVlIbERfcXRrd0xkUkx2cXJKUHREVUt2cXIzUXVUZFBsZ0pGVzlfaTAzQXZvTVRHMVgxeG9uckdjRFdqcFpTRG1OR1JrTHFsbHU4dU9GNWZQbEJRN1VNMkNka3dtOXR4R0VmeHlTQUZlMDRuRmkycEl5UjBWdlJxSWFsX3ppaDkwSEhSakRzYUdlNm81enhYT2JjMHdQb2pkUGltSzlKaVlEc3Ftbzd2eGY0WlNxRXZIa25oejVKUmd3?oc=5",
+      "content": "Beau Greaves makes history as first woman into World Championship last 16 &nbsp;&nbsp; The Times",
+      "publishedAt": "2026-12-27T20:43:00.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrYWZidnY5",
+      "source": "Google News — Серпухов дети танцы",
+      "sourceScope": "LOCAL",
+      "sourceWeight": 1,
+      "title": "«Синяя птица» и «Дебют» показали сказку для детей Серпухова - Смитанка",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1Q0RlAzR0pjaGpxcXdjOXNuQ1RSallZdlFoRmd1S0dLN3hmeGliSWloYi1sM01nS1pwWF9KT1pWeEdxOWFmXzNHZkNfclFYbzZMTUwyaUNXdUp5dmhHZEFReEliYXV0cmZ6dG1KQzdPbHlfZFY1RXItajNTQ1BVdUlRc253VE5UYy1yMll3cHY?oc=5",
+      "content": "«Синяя птица» и «Дебют» показали сказку для детей Серпухова &nbsp;&nbsp; Смитанка",
+      "publishedAt": "2026-12-28T12:53:39.000Z",
+      "collectedAt": "2026-12-28T16:55:27.242Z",
+      "analysis": {
+        "relevance": 60,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "ADJACENT_DOMAIN",
+        "matchedCategories": {
+          "CHILD_DEVELOPMENT": [
+            "детей"
+          ],
+          "LOCAL_ECOSYSTEM": [
+            "Серпухов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": false,
+          "global": false
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlkZWZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "AtholDanceStudio-ADN-122826 - Athol Daily News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HZnVpZWNYYXZHRm9JdEJTMVZNQ09GelpKMjJnNlREamZtTGtFeTVuTnFMMnFmbEtZSjJBYnpyQVhoRmhaRmF3NXQ0UVRCNWRST25LeWowcWo0X09wTXZ5VUJrblhwbzliYzhVY3ZwUFM4T1dJ?oc=5",
+      "content": "AtholDanceStudio-ADN-122826 &nbsp;&nbsp; Athol Daily News",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk1Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves becomes first woman to reach last 16 of the world darts championship - myMotherLode.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObGxIeVBBa0JUNkRZMU9jbXY0MjRRRXR2TkU2VGcyOUU5clM1YUp0Uy1jQWhqLWd0OHgtekVyYWJHaE03cXd0M2p4SnRUTmN3Q016TDdsU3FlaUdLYUhabUdDdnkxWUswRzVJaVRrMTU0WlRlZjN6SUo3OUN6cUxuOUtucDJUS3dIRGxoR0hYM002RVhybk5JNVNJWEp1al9BY0xUVjJLZm1sTWROdWNuSXNxaW1SMkxVTEg5NVE3TE84dFAzQm9PZU5xX3dEVWNlU2tnRGljR0hLZ3d3eXRTOUtMU28yd9IB6wFBVV95cUxOYmJtcnVjSTF4XzNGN0diTkV3TDBzdkFJeW1ESVBzMkQ4Y1Y0VUVVVEdBcDNSNlp4MVlmbkMycE84RmZuR01lUGFqc0FYdmFvYVVYYXlzblFVQmttdjNZS3NrT05acDdScU9saW1BMnhHOHBRRFFpNmFyX0tpa3FqbHF1ZVFGb1VsNEZxV09xdlV0NUN2RURTV1p1ZXRxMVBqREx3dno3dVBEaTRHODlUazFUZ1k2MTNNd0tueC1EVDJRdFhaaE9PV0JXMVJOX2tDdVNUWmNZOW9sMnU4WFFiN1FtV1NQVV96c25n?oc=5",
+      "content": "Beau Greaves becomes first woman to reach last 16 of the world darts championship &nbsp;&nbsp; myMotherLode.com",
+      "publishedAt": "2026-12-27T23:01:05.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship prize money: how much does the winner get, and is there a nine-darter bonus? - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDZuUHhubFdfLV9Ba24yS2FLenNpaGY0RDNOelRJdURuN2trTE9IT2Q0dnhKNlhxck9fdzJIdDItSDJvX3J0czhfZENkZXk0dUJrblpZVUNkSzNqUkk1MU5oVjRJREFtVGNmb2Y5UG1hdHBtbl9tejJTUUpMSEdBR3k3bERMWENXdjRBcUZCRlgtNGxnR0h6a1UyLVhHa2FUQndhV3RZUEVOQnh4Vkpkak1feEFoNHI2U2c?oc=5",
+      "content": "World Darts Championship prize money: how much does the winner get, and is there a nine-darter bonus? &nbsp;&nbsp; Nacionale",
+      "publishedAt": "2026-12-27T22:25:58.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}

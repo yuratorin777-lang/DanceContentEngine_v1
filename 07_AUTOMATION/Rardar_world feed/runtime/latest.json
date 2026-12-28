@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-27T13:35:44.880Z",
+  "runAt": "2026-12-28T16:55:28.794Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,141 +15,104 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 33,
-    "uniqueFacts": 19,
-    "duplicatesRemoved": 14,
-    "classifiedFacts": 19,
-    "relevantSignals": 8,
-    "durationMs": 1519
+    "rawFacts": 24,
+    "uniqueFacts": 16,
+    "duplicatesRemoved": 8,
+    "classifiedFacts": 16,
+    "relevantSignals": 5,
+    "durationMs": 1833
   },
   "distribution": {
-    "ADJACENT_DOMAIN": 3,
-    "LOCAL_DANCE": 1,
-    "CORE_DANCE": 4
+    "DANCE_WORLD": 1,
+    "ADJACENT_DOMAIN": 1,
+    "CORE_DANCE": 3
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
-      "count": 3,
-      "durationMs": 262,
+      "count": 2,
+      "durationMs": 278,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 2,
-      "durationMs": 202,
+      "count": 1,
+      "durationMs": 248,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 1,
-      "durationMs": 269,
+      "durationMs": 318,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 320,
+      "durationMs": 390,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 12,
-      "durationMs": 257,
+      "count": 5,
+      "durationMs": 304,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
       "count": 0,
-      "durationMs": 204,
+      "durationMs": 290,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrd2ZidnY5",
-      "source": "Google News — Серпухов дети танцы",
-      "sourceScope": "LOCAL",
-      "sourceWeight": 1,
-      "title": "Новогоднее представление для детей с ОВЗ прошло в Серпухове - 360.ru",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0x5dlgycmZIX0FaMklWc2VHaGJPNEZnU2tFbjZqU2I1ajVsVnZTcEZuSUtMcmN3R0F5bF9qcjhXcGdCTmhYMk5ZbDdxN2Z5WnJWNmVoSFl6cTVMRjdDSXNsSUh5UkllWnV4d2lUeGJWNTZTLVRBd2Zfcm05R0QySmU5bGdZdmJEYjZWOFA0WnUxV0U?oc=5",
-      "content": "Новогоднее представление для детей с ОВЗ прошло в Серпухове &nbsp;&nbsp; 360.ru",
-      "publishedAt": "2026-12-27T09:14:00.000Z",
-      "collectedAt": "2026-12-27T13:35:43.625Z",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves makes history as first woman into World Championship last 16 - The Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2IyemotaE1XUVlIbERfcXRrd0xkUkx2cXJKUHREVUt2cXIzUXVUZFBsZ0pGVzlfaTAzQXZvTVRHMVgxeG9uckdjRFdqcFpTRG1OR1JrTHFsbHU4dU9GNWZQbEJRN1VNMkNka3dtOXR4R0VmeHlTQUZlMDRuRmkycEl5UjBWdlJxSWFsX3ppaDkwSEhSakRzYUdlNm81enhYT2JjMHdQb2pkUGltSzlKaVlEc3Ftbzd2eGY0WlNxRXZIa25oejVKUmd3?oc=5",
+      "content": "Beau Greaves makes history as first woman into World Championship last 16 &nbsp;&nbsp; The Times",
+      "publishedAt": "2026-12-27T20:43:00.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
       "analysis": {
-        "relevance": 65,
+        "relevance": 68,
         "relevanceLevel": "MEDIUM",
-        "primaryCategory": "ADJACENT_DOMAIN",
+        "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
-          "CHILD_DEVELOPMENT": [
-            "детей"
+          "CORE_DANCE": [
+            "championship"
           ],
-          "LOCAL_ECOSYSTEM": [
-            "Серпухов"
-          ],
-          "CONTENT_SIGNAL": [
-            "нов"
+          "DANCE_WORLD": [
+            "world championship"
           ]
         },
         "context": {
-          "local": true,
+          "local": false,
           "russia": false,
-          "global": false
+          "global": true
         },
         "isFact": true,
         "confidence": 0.8
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpZ2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrYWZidnY5",
       "source": "Google News — Серпухов дети танцы",
       "sourceScope": "LOCAL",
       "sourceWeight": 1,
-      "title": "Новогоднюю сказку для детей представили в Серпухове - 360.ru",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTZhQnV3RDZyTlBjNThWVU5NXzh6UTZVbG45SG1IcFpGMFdLMWxfSTZnc2dKRHVKOUU0cTdDcm1VNzhUdlVodkNvNnlWRDlqVWI0cEExMUl3WkRiU3lPdkd3T3hnUHRobVkwRTRMMF9xLW94NUZjU3lfSU44dmVUT1Ztb3ZiRmlIMlE?oc=5",
-      "content": "Новогоднюю сказку для детей представили в Серпухове &nbsp;&nbsp; 360.ru",
-      "publishedAt": "2026-12-27T09:15:00.000Z",
-      "collectedAt": "2026-12-27T13:35:43.625Z",
-      "analysis": {
-        "relevance": 65,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "ADJACENT_DOMAIN",
-        "matchedCategories": {
-          "CHILD_DEVELOPMENT": [
-            "детей"
-          ],
-          "LOCAL_ECOSYSTEM": [
-            "Серпухов"
-          ],
-          "CONTENT_SIGNAL": [
-            "нов"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": false,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpYWZidnY5",
-      "source": "Google News — Серпухов дети танцы",
-      "sourceScope": "LOCAL",
-      "sourceWeight": 1,
-      "title": "Благотворительная елка для детей прошла в Серпухове - 360.ru",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2FlX1NrMFc3eGJVbm9ZR0RjaTk2N2VKa0xlSHlCclZSd3E4Qkhwd3RSaVo3LXRrYk93bHNsUWlaeUNlU3hTaXlDQ3RadURRT1I1MWJGb08zWjQzaGZHRVkzQVN6X2lWZ0NTMGJ1ZE9PVkxGWDQ2bERPd2JSdFJOejE3UXM0SGRW?oc=5",
-      "content": "Благотворительная елка для детей прошла в Серпухове &nbsp;&nbsp; 360.ru",
-      "publishedAt": "2026-12-27T09:13:00.000Z",
-      "collectedAt": "2026-12-27T13:35:43.625Z",
+      "title": "«Синяя птица» и «Дебют» показали сказку для детей Серпухова - Смитанка",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1Q0RlAzR0pjaGpxcXdjOXNuQ1RSallZdlFoRmd1S0dLN3hmeGliSWloYi1sM01nS1pwWF9KT1pWeEdxOWFmXzNHZkNfclFYbzZMTUwyaUNXdUp5dmhHZEFReEliYXV0cmZ6dG1KQzdPbHlfZFY1RXItajNTQ1BVdUlRc253VE5UYy1yMll3cHY?oc=5",
+      "content": "«Синяя птица» и «Дебют» показали сказку для детей Серпухова &nbsp;&nbsp; Смитанка",
+      "publishedAt": "2026-12-28T12:53:39.000Z",
+      "collectedAt": "2026-12-28T16:55:27.242Z",
       "analysis": {
         "relevance": 60,
         "relevanceLevel": "MEDIUM",
@@ -172,137 +135,81 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWltYWpidnY5",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "Учительница начальных классов устроила детям рождественский сюрприз: видео с танцем в костюме эльфа завирусилось в сети - OBOZ.UA",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZFNVUVh5cXB3aHBJRGt2dWRMaENHbUhEdUNaWlhxQ3BoTFdPM20xTjVURHNPWUh1LURSOXQ1eGUxNjZqWnpnSVVkMEF6Sml2ZndxOW5kYkpmSE1SRDduX3pDNEdBMzRBVV9aSXBNT1g4aWZldV9obndtSGhGdEVENk5FZUFLckpvWXcxU2hPYTJGSHNqMWd3bXZLZWZXZnNHQ1h1QWdKMlBhYlNUNEVud3AyX0Q3OFpsUzNkSkJrOEdvLXBtUkRCU19hc0YwTU1lRWpHcnJVSVFHb3ZHUXc3NGRnRTE0c2hPWldWcnNvNlNtUUxYZHpYSmE2NUM2NEVmRVEtLVJDMTRxU3lkaFFIOVdQWjZ0aXFH0gGcAkFVX3lxTFBTbW54OVFTVktLN0tfQWxtWkE3WG9sR3luYkFmU2prbGdUejRuQTRDVkVmQUw0TEtMTnlSRDZXQVJJbjY1bm1oUjZPVWlodTYzOEpweWVpaGhXR0tiVDh4dS1DSENLMXVubFRveGR6WlVUVWhBY3BvTmhYQkh4SlptU3M2OC1Xb2lva3hyekRNS29VYzIyeW5Gc05mLUMzVHpraHNPMzJTZVdZZTB6WW4xaWF4bUhMd1lqemtPS1VEdVYtS1l4STZNOXRSR0QtTjlHdXFQRkd1Wl9qRTB6ZTllbVRPdmpiMzJSNXUwYk5yYVNiT1poZFV2bWc2MTQ5cm1TMzBmQ2hHVF9XcEJkWFJYcU96dTd5cUV1UUFI?oc=5",
-      "content": "Учительница начальных классов устроила детям рождественский сюрприз: видео с танцем в костюме эльфа завирусилось в сети &nbsp;&nbsp; OBOZ.UA",
-      "publishedAt": "2026-12-26T22:15:08.000Z",
-      "collectedAt": "2026-12-27T13:35:43.827Z",
-      "analysis": {
-        "relevance": 59,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "LOCAL_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "танц"
-          ],
-          "LOCAL_ECOSYSTEM": [
-            "танц"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": true,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzZWZ2eDNs",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "Омская балетмейстер получила вторую федеральную премию за два месяца - omskinform.ru",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KSU5TdVNydXR6Q0JjUGw3YnBfNTJkNTJPa09vRExJbFI0WGNnakpXc05UeklvRHV1NnpESW5TYklfMW9hVlQwYQ?oc=5",
-      "content": "Омская балетмейстер получила вторую федеральную премию за два месяца &nbsp;&nbsp; omskinform.ru",
-      "publishedAt": "2026-12-27T04:41:00.000Z",
-      "collectedAt": "2026-12-27T13:35:43.827Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "балет"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": true,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlod2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlkZWZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Japan Figure Skating Championships 2026: Full schedule, all results, scores and standings - complete list - Olympics",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHZzc1ZmUWxFMUowWllCR0JSaU5NYU0xTnJqN3FIRlRXejRIYllINjhVY1dPdUtodVd6bk9GcUpQRFE0bkZMX3hHR3ZyTUdoVHFRM2IxRE1NbXp3ZVowUTRlbXZLZG04Z04yNWQzd2lrRnc1eHZ4ejMyenFEQTFmU3hPOXRqYjg?oc=5",
-      "content": "Japan Figure Skating Championships 2026: Full schedule, all results, scores and standings - complete list &nbsp;&nbsp; Olympics",
-      "publishedAt": "2026-12-27T09:01:00.000Z",
-      "collectedAt": "2026-12-27T13:35:44.416Z",
+      "title": "AtholDanceStudio-ADN-122826 - Athol Daily News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HZnVpZWNYYXZHRm9JdEJTMVZNQ09GelpKMjJnNlREamZtTGtFeTVuTnFMMnFmbEtZSjJBYnpyQVhoRmhaRmF3NXQ0UVRCNWRST25LeWowcWo0X09wTXZ5VUJrblhwbzliYzhVY3ZwUFM4T1dJ?oc=5",
+      "content": "AtholDanceStudio-ADN-122826 &nbsp;&nbsp; Athol Daily News",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
       "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlod2pidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "Penn State's Fetterolf helps U.S. open world junior hockey championship with victory over Germany - The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOWFqRXR0WkFDQUY4M2I3V0R1ZjhfTGtRSFpLOTJxY3YySURuWFdmaVU3REtJV2tWLVFCQTBYelFKR2ZXNVlTN1phYUpBSXBVMU9vWXBGVzhGSm1LaVJlTzcyeVFUVWJXN1IxNXF0akJSTFdUZFFBZUdQMmUxaWVmYkdMYmFDcDRrcjk4WWR5bHo4T0tGTGQtbi04TjdtMURaTm1QbjE4aC1PeFVJaHQzaUFlRTN3TTJCSUJnSVFIeDNKNERtY0FqQjFxSzFsdmliVTZXQ0dFRjNPS0pZRjFUR3Q1MFZ5b1k0NVp4Mk1Ob0J1YjFUVmpGZERHRHRucDlZWEdnZ2Rzbw?oc=5",
-      "content": "Penn State's Fetterolf helps U.S. open world junior hockey championship with victory over Germany &nbsp;&nbsp; The Tribune-Democrat",
-      "publishedAt": "2026-12-27T12:45:00.000Z",
-      "collectedAt": "2026-12-27T13:35:44.416Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzYWZidnY5",
-      "source": "Google News — child physical activity",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.7,
-      "title": "Guidance and counselling in mid-school: Saving national assets - The Sentinel - of this Land, for its People",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkwyVVV0Y1Y2eVItRnlYeEQtZlNIV3hYVElvUjl2cS1NbUlDNXRQUmZNSXBoOHlUdzA5V0lhVGl2bkRfT1dPTm1qTlp4SFZJOEEtYzVXR0FPQWc3bUFHMTZ3b2FsN2RrZEFWMWlfeXZ6cWpMOC04cnQxZksyREN2VFZyOEZJbXZ5QklVM1RRejR3SUNWeU5pTUJkVjByaDFZRUJtZHJ1WXBubV9BVjhBS9IBvgFBVV95cUxNWGYwbFhVcUZETTRIX0wtM1FMaDNoS2JuQ253MldETlgxSlNyRG1hOGNRZUY3TTA4RHRDWG9IdFYzcDJ1TE1TRS1jVWJXYTNEZFMxcWxiemRNWEhSQ3lvcV9FWVl5YlRiX2toMGt2NEJBa0RsR1Zfb3FSWUU3TlNiUWhmaElUQklrYmF4UVRPRldiX0tYblFLcjh0WjJvdU81MEljcnY1TnNNTUtpa3YwYWRJYThhWmd2aFp4ODVB?oc=5",
-      "content": "Guidance and counselling in mid-school: Saving national assets &nbsp;&nbsp; The Sentinel - of this Land, for its People",
-      "publishedAt": "2026-12-27T05:41:14.000Z",
-      "collectedAt": "2026-12-27T13:35:44.673Z",
-      "analysis": {
-        "relevance": 28,
+        "relevance": 41,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
             "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk1Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves becomes first woman to reach last 16 of the world darts championship - myMotherLode.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObGxIeVBBa0JUNkRZMU9jbXY0MjRRRXR2TkU2VGcyOUU5clM1YUp0Uy1jQWhqLWd0OHgtekVyYWJHaE03cXd0M2p4SnRUTmN3Q016TDdsU3FlaUdLYUhabUdDdnkxWUswRzVJaVRrMTU0WlRlZjN6SUo3OUN6cUxuOUtucDJUS3dIRGxoR0hYM002RVhybk5JNVNJWEp1al9BY0xUVjJLZm1sTWROdWNuSXNxaW1SMkxVTEg5NVE3TE84dFAzQm9PZU5xX3dEVWNlU2tnRGljR0hLZ3d3eXRTOUtMU28yd9IB6wFBVV95cUxOYmJtcnVjSTF4XzNGN0diTkV3TDBzdkFJeW1ESVBzMkQ4Y1Y0VUVVVEdBcDNSNlp4MVlmbkMycE84RmZuR01lUGFqc0FYdmFvYVVYYXlzblFVQmttdjNZS3NrT05acDdScU9saW1BMnhHOHBRRFFpNmFyX0tpa3FqbHF1ZVFGb1VsNEZxV09xdlV0NUN2RURTV1p1ZXRxMVBqREx3dno3dVBEaTRHODlUazFUZ1k2MTNNd0tueC1EVDJRdFhaaE9PV0JXMVJOX2tDdVNUWmNZOW9sMnU4WFFiN1FtV1NQVV96c25n?oc=5",
+      "content": "Beau Greaves becomes first woman to reach last 16 of the world darts championship &nbsp;&nbsp; myMotherLode.com",
+      "publishedAt": "2026-12-27T23:01:05.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Darts Championship prize money: how much does the winner get, and is there a nine-darter bonus? - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDZuUHhubFdfLV9Ba24yS2FLenNpaGY0RDNOelRJdURuN2trTE9IT2Q0dnhKNlhxck9fdzJIdDItSDJvX3J0czhfZENkZXk0dUJrblpZVUNkSzNqUkk1MU5oVjRJREFtVGNmb2Y5UG1hdHBtbl9tejJTUUpMSEdBR3k3bERMWENXdjRBcUZCRlgtNGxnR0h6a1UyLVhHa2FUQndhV3RZUEVOQnh4Vkpkak1feEFoNHI2U2c?oc=5",
+      "content": "World Darts Championship prize money: how much does the winner get, and is there a nine-darter bonus? &nbsp;&nbsp; Nacionale",
+      "publishedAt": "2026-12-27T22:25:58.000Z",
+      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
           ]
         },
         "context": {
