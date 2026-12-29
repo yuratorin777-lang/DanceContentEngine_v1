@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-28T16:55:28.794Z",
+  "runAt": "2026-12-29T15:12:15.229Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -13,78 +13,77 @@
   },
   "statistics": {
     "sourcesConfigured": 6,
-    "sourcesSucceeded": 6,
-    "sourcesFailed": 0,
-    "rawFacts": 24,
+    "sourcesSucceeded": 5,
+    "sourcesFailed": 1,
+    "rawFacts": 32,
     "uniqueFacts": 16,
-    "duplicatesRemoved": 8,
+    "duplicatesRemoved": 16,
     "classifiedFacts": 16,
-    "relevantSignals": 5,
-    "durationMs": 1833
+    "relevantSignals": 3,
+    "durationMs": 1674
   },
   "distribution": {
-    "DANCE_WORLD": 1,
-    "ADJACENT_DOMAIN": 1,
-    "CORE_DANCE": 3
+    "DANCE_WORLD": 2,
+    "ADJACENT_DOMAIN": 1
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
-      "count": 2,
-      "durationMs": 278,
+      "count": 1,
+      "durationMs": 229,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
       "count": 1,
-      "durationMs": 248,
+      "durationMs": 237,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
-      "count": 1,
-      "durationMs": 318,
+      "count": 0,
+      "durationMs": 240,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 390,
+      "durationMs": 345,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 5,
-      "durationMs": 304,
+      "count": 15,
+      "durationMs": 328,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "durationMs": 290,
-      "error": null
+      "durationMs": 293,
+      "error": "HTTP 429"
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktYWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Beau Greaves makes history as first woman into World Championship last 16 - The Times",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2IyemotaE1XUVlIbERfcXRrd0xkUkx2cXJKUHREVUt2cXIzUXVUZFBsZ0pGVzlfaTAzQXZvTVRHMVgxeG9uckdjRFdqcFpTRG1OR1JrTHFsbHU4dU9GNWZQbEJRN1VNMkNka3dtOXR4R0VmeHlTQUZlMDRuRmkycEl5UjBWdlJxSWFsX3ppaDkwSEhSakRzYUdlNm81enhYT2JjMHdQb2pkUGltSzlKaVlEc3Ftbzd2eGY0WlNxRXZIa25oejVKUmd3?oc=5",
-      "content": "Beau Greaves makes history as first woman into World Championship last 16 &nbsp;&nbsp; The Times",
-      "publishedAt": "2026-12-27T20:43:00.000Z",
-      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "title": "Davidson County jujitsu fighter captures world championship on a torn ACL - hpenews.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd3FnTFJKMEt3MVBXakNvQXRUc1dQTzlXcXY1WC1jZEYzMjV6SDdWdFRaZlcwV0dsR2JmZjBmaXJqTjVIWmVrTUVYWUxyaHJwUmxFVTlvZ2JlRGRRSE1Kd2l2aHE0X05qOWI2MHM2a2dIVVNUcDQ5QkR1Y3pUVmNFbjBRU0ZTOFFNbVJGc0RuZWNUOUpsaXZ5N2tKX1oxNzJyNGROV0ZZQk9GOC1QVU5xc19Ka2lmMEsxUjcwcE9yTUFIbHhicEZ5VVBMTFYxa1ZQamgwZFVHNjRhSTd6NjlvcndrWUg5UjY5dXBJMHZrMFBrSVN6RmZyaw?oc=5",
+      "content": "Davidson County jujitsu fighter captures world championship on a torn ACL &nbsp;&nbsp; hpenews.com",
+      "publishedAt": "2026-12-28T20:15:00.000Z",
+      "collectedAt": "2026-12-29T15:12:14.607Z",
       "analysis": {
-        "relevance": 68,
-        "relevanceLevel": "MEDIUM",
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
         "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
@@ -92,65 +91,6 @@
           ],
           "DANCE_WORLD": [
             "world championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlrYWZidnY5",
-      "source": "Google News — Серпухов дети танцы",
-      "sourceScope": "LOCAL",
-      "sourceWeight": 1,
-      "title": "«Синяя птица» и «Дебют» показали сказку для детей Серпухова - Смитанка",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1Q0RlAzR0pjaGpxcXdjOXNuQ1RSallZdlFoRmd1S0dLN3hmeGliSWloYi1sM01nS1pwWF9KT1pWeEdxOWFmXzNHZkNfclFYbzZMTUwyaUNXdUp5dmhHZEFReEliYXV0cmZ6dG1KQzdPbHlfZFY1RXItajNTQ1BVdUlRc253VE5UYy1yMll3cHY?oc=5",
-      "content": "«Синяя птица» и «Дебют» показали сказку для детей Серпухова &nbsp;&nbsp; Смитанка",
-      "publishedAt": "2026-12-28T12:53:39.000Z",
-      "collectedAt": "2026-12-28T16:55:27.242Z",
-      "analysis": {
-        "relevance": 60,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "ADJACENT_DOMAIN",
-        "matchedCategories": {
-          "CHILD_DEVELOPMENT": [
-            "детей"
-          ],
-          "LOCAL_ECOSYSTEM": [
-            "Серпухов"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": false,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlkZWZ2eDNs",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "AtholDanceStudio-ADN-122826 - Athol Daily News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HZnVpZWNYYXZHRm9JdEJTMVZNQ09GelpKMjJnNlREamZtTGtFeTVuTnFMMnFmbEtZSjJBYnpyQVhoRmhaRmF3NXQ0UVRCNWRST25LeWowcWo0X09wTXZ5VUJrblhwbzliYzhVY3ZwUFM4T1dJ?oc=5",
-      "content": "AtholDanceStudio-ADN-122826 &nbsp;&nbsp; Athol Daily News",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "collectedAt": "2026-12-28T16:55:28.198Z",
-      "analysis": {
-        "relevance": 41,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "dance"
           ],
           "CONTENT_SIGNAL": [
             "new"
@@ -166,22 +106,25 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk1Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Beau Greaves becomes first woman to reach last 16 of the world darts championship - myMotherLode.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObGxIeVBBa0JUNkRZMU9jbXY0MjRRRXR2TkU2VGcyOUU5clM1YUp0Uy1jQWhqLWd0OHgtekVyYWJHaE03cXd0M2p4SnRUTmN3Q016TDdsU3FlaUdLYUhabUdDdnkxWUswRzVJaVRrMTU0WlRlZjN6SUo3OUN6cUxuOUtucDJUS3dIRGxoR0hYM002RVhybk5JNVNJWEp1al9BY0xUVjJLZm1sTWROdWNuSXNxaW1SMkxVTEg5NVE3TE84dFAzQm9PZU5xX3dEVWNlU2tnRGljR0hLZ3d3eXRTOUtMU28yd9IB6wFBVV95cUxOYmJtcnVjSTF4XzNGN0diTkV3TDBzdkFJeW1ESVBzMkQ4Y1Y0VUVVVEdBcDNSNlp4MVlmbkMycE84RmZuR01lUGFqc0FYdmFvYVVYYXlzblFVQmttdjNZS3NrT05acDdScU9saW1BMnhHOHBRRFFpNmFyX0tpa3FqbHF1ZVFGb1VsNEZxV09xdlV0NUN2RURTV1p1ZXRxMVBqREx3dno3dVBEaTRHODlUazFUZ1k2MTNNd0tueC1EVDJRdFhaaE9PV0JXMVJOX2tDdVNUWmNZOW9sMnU4WFFiN1FtV1NQVV96c25n?oc=5",
-      "content": "Beau Greaves becomes first woman to reach last 16 of the world darts championship &nbsp;&nbsp; myMotherLode.com",
-      "publishedAt": "2026-12-27T23:01:05.000Z",
-      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "title": "The history of Red Bull Dance Your Style World Final - Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUFycVYyUldPN2oxWkp4ZFZGTnlqRkZkMEJYSURPMF85ZDA4emljd0l0cG44YmhfZnhaSTFsZFFWOTc1akpvX1NjVWV3MUFzTVVYa0d2UHRocGpZT2VwcVVQcVFrZ2o1WkJodG1RTGxjQ2drRTZGSHpiR0dGMjJmbEl2VVFCblZ0amtvMmlZZUxfcnNvMFZNOGludjB6UDNTaVpfMmZfSWhvTXcwbDRSMjVxOXBSN3JmOXlITzI5WlI4TV91VUlKdzhBUVI?oc=5",
+      "content": "The history of Red Bull Dance Your Style World Final &nbsp;&nbsp; Red Bull",
+      "publishedAt": "2026-12-29T04:07:56.000Z",
+      "collectedAt": "2026-12-29T15:12:14.607Z",
       "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
-            "championship"
+            "dance"
+          ],
+          "DANCE_WORLD": [
+            "world final"
           ]
         },
         "context": {
@@ -194,22 +137,26 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1Z2ZidnY5",
-      "source": "Google News — dance world championships",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktd2ZidnY5",
+      "source": "Google News — child physical activity",
       "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "World Darts Championship prize money: how much does the winner get, and is there a nine-darter bonus? - Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDZuUHhubFdfLV9Ba24yS2FLenNpaGY0RDNOelRJdURuN2trTE9IT2Q0dnhKNlhxck9fdzJIdDItSDJvX3J0czhfZENkZXk0dUJrblpZVUNkSzNqUkk1MU5oVjRJREFtVGNmb2Y5UG1hdHBtbl9tejJTUUpMSEdBR3k3bERMWENXdjRBcUZCRlgtNGxnR0h6a1UyLVhHa2FUQndhV3RZUEVOQnh4Vkpkak1feEFoNHI2U2c?oc=5",
-      "content": "World Darts Championship prize money: how much does the winner get, and is there a nine-darter bonus? &nbsp;&nbsp; Nacionale",
-      "publishedAt": "2026-12-27T22:25:58.000Z",
-      "collectedAt": "2026-12-28T16:55:28.198Z",
+      "sourceWeight": 0.7,
+      "title": "15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding - fundsforNGOs",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZV9WSEhicmtENTNadEJ4UHc0Z3U5bXVadW1EUXNIVlhQV2tCQXpYOGxNY20wV3VkMDFZS0w4VThRVTFuektvazctbnB3WjUyUXpqUjhiT1BUdFdwNFdycllMR0lQVE84d09zOW96bFUzNnFXd2Y2V1FLQUE3ZFZGUTRQRllyLURndW1qSi1fa3M2cHN0OXBDY3lzeFR3dHBxVDJZbmIwQ2FHZ1JSZURVSEYzeE1NOEdHMmNROFlXOF93ejJFUnQtZURTdFFFVmVUY2JTV3BrbVdiYThWMG5qM0NxYjUza0RXUko1UnRBV3V2OUVLMUlCWUE0QdIBgAJBVV95cUxQaTdQZFoyT3VBLWNIRjdnMW5KQXBkMnN4R2J6X25hcFNtcnlyazlFbTRKYUNJaERFV3BnMHpDQkQzZnNZV0lEbFh3OGZManEyUUNGa3BVbVZ3SGNwRktPVnJBTmRXOVFnQU9qQ2lHLTJnWDlOV2w0VS1rM2o3WG9iajdtQU5rRy0zYjFBWTZYUTE0OFhZSmExTHhpajZ0Z3lCOGl3emJNZTRULUFYcmpfTGotWjlvekh3UHRONnlhVV9zVEE5ekFOcnM1Y1dxa0dlQ1NoLXZEWDcyMWliMTk4N2NOaWEtZ1lfZHV4TkZmWnlPQXZVNS00ajdWR0hDS1Q2?oc=5",
+      "content": "15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding &nbsp;&nbsp; fundsforNGOs",
+      "publishedAt": "2026-12-28T15:31:34.000Z",
+      "collectedAt": "2026-12-29T15:12:14.934Z",
       "analysis": {
-        "relevance": 36,
+        "relevance": 28,
         "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
+        "primaryCategory": "ADJACENT_DOMAIN",
         "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
+          "CHILD_DEVELOPMENT": [
+            "child",
+            "children"
+          ],
+          "DANCE_WORLD": [
+            "international"
           ]
         },
         "context": {

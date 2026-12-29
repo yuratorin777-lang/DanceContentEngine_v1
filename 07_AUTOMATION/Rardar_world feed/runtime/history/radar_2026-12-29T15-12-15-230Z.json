@@ -1,0 +1,172 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2026-12-29T15:12:15.229Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 5,
+    "sourcesFailed": 1,
+    "rawFacts": 32,
+    "uniqueFacts": 16,
+    "duplicatesRemoved": 16,
+    "classifiedFacts": 16,
+    "relevantSignals": 3,
+    "durationMs": 1674
+  },
+  "distribution": {
+    "DANCE_WORLD": 2,
+    "ADJACENT_DOMAIN": 1
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 1,
+      "durationMs": 229,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 1,
+      "durationMs": 237,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 240,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 345,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 15,
+      "durationMs": 328,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": false,
+      "count": 0,
+      "durationMs": 293,
+      "error": "HTTP 429"
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Davidson County jujitsu fighter captures world championship on a torn ACL - hpenews.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd3FnTFJKMEt3MVBXakNvQXRUc1dQTzlXcXY1WC1jZEYzMjV6SDdWdFRaZlcwV0dsR2JmZjBmaXJqTjVIWmVrTUVYWUxyaHJwUmxFVTlvZ2JlRGRRSE1Kd2l2aHE0X05qOWI2MHM2a2dIVVNUcDQ5QkR1Y3pUVmNFbjBRU0ZTOFFNbVJGc0RuZWNUOUpsaXZ5N2tKX1oxNzJyNGROV0ZZQk9GOC1QVU5xc19Ka2lmMEsxUjcwcE9yTUFIbHhicEZ5VVBMTFYxa1ZQamgwZFVHNjRhSTd6NjlvcndrWUg5UjY5dXBJMHZrMFBrSVN6RmZyaw?oc=5",
+      "content": "Davidson County jujitsu fighter captures world championship on a torn ACL &nbsp;&nbsp; hpenews.com",
+      "publishedAt": "2026-12-28T20:15:00.000Z",
+      "collectedAt": "2026-12-29T15:12:14.607Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "The history of Red Bull Dance Your Style World Final - Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUFycVYyUldPN2oxWkp4ZFZGTnlqRkZkMEJYSURPMF85ZDA4emljd0l0cG44YmhfZnhaSTFsZFFWOTc1akpvX1NjVWV3MUFzTVVYa0d2UHRocGpZT2VwcVVQcVFrZ2o1WkJodG1RTGxjQ2drRTZGSHpiR0dGMjJmbEl2VVFCblZ0amtvMmlZZUxfcnNvMFZNOGludjB6UDNTaVpfMmZfSWhvTXcwbDRSMjVxOXBSN3JmOXlITzI5WlI4TV91VUlKdzhBUVI?oc=5",
+      "content": "The history of Red Bull Dance Your Style World Final &nbsp;&nbsp; Red Bull",
+      "publishedAt": "2026-12-29T04:07:56.000Z",
+      "collectedAt": "2026-12-29T15:12:14.607Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "DANCE_WORLD": [
+            "world final"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktd2ZidnY5",
+      "source": "Google News — child physical activity",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.7,
+      "title": "15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding - fundsforNGOs",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZV9WSEhicmtENTNadEJ4UHc0Z3U5bXVadW1EUXNIVlhQV2tCQXpYOGxNY20wV3VkMDFZS0w4VThRVTFuektvazctbnB3WjUyUXpqUjhiT1BUdFdwNFdycllMR0lQVE84d09zOW96bFUzNnFXd2Y2V1FLQUE3ZFZGUTRQRllyLURndW1qSi1fa3M2cHN0OXBDY3lzeFR3dHBxVDJZbmIwQ2FHZ1JSZURVSEYzeE1NOEdHMmNROFlXOF93ejJFUnQtZURTdFFFVmVUY2JTV3BrbVdiYThWMG5qM0NxYjUza0RXUko1UnRBV3V2OUVLMUlCWUE0QdIBgAJBVV95cUxQaTdQZFoyT3VBLWNIRjdnMW5KQXBkMnN4R2J6X25hcFNtcnlyazlFbTRKYUNJaERFV3BnMHpDQkQzZnNZV0lEbFh3OGZManEyUUNGa3BVbVZ3SGNwRktPVnJBTmRXOVFnQU9qQ2lHLTJnWDlOV2w0VS1rM2o3WG9iajdtQU5rRy0zYjFBWTZYUTE0OFhZSmExTHhpajZ0Z3lCOGl3emJNZTRULUFYcmpfTGotWjlvekh3UHRONnlhVV9zVEE5ekFOcnM1Y1dxa0dlQ1NoLXZEWDcyMWliMTk4N2NOaWEtZ1lfZHV4TkZmWnlPQXZVNS00ajdWR0hDS1Q2?oc=5",
+      "content": "15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding &nbsp;&nbsp; fundsforNGOs",
+      "publishedAt": "2026-12-28T15:31:34.000Z",
+      "collectedAt": "2026-12-29T15:12:14.934Z",
+      "analysis": {
+        "relevance": 28,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "ADJACENT_DOMAIN",
+        "matchedCategories": {
+          "CHILD_DEVELOPMENT": [
+            "child",
+            "children"
+          ],
+          "DANCE_WORLD": [
+            "international"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
