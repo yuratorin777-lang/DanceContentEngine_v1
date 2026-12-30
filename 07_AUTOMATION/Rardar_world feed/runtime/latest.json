@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-29T15:12:15.229Z",
+  "runAt": "2026-12-30T14:30:20.275Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,72 +15,138 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 5,
     "sourcesFailed": 1,
-    "rawFacts": 32,
-    "uniqueFacts": 16,
-    "duplicatesRemoved": 16,
-    "classifiedFacts": 16,
-    "relevantSignals": 3,
-    "durationMs": 1674
+    "rawFacts": 18,
+    "uniqueFacts": 15,
+    "duplicatesRemoved": 3,
+    "classifiedFacts": 15,
+    "relevantSignals": 9,
+    "durationMs": 1834
   },
   "distribution": {
     "DANCE_WORLD": 2,
-    "ADJACENT_DOMAIN": 1
+    "CORE_DANCE": 6,
+    "LOCAL_ECOSYSTEM": 1
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 1,
-      "durationMs": 229,
+      "durationMs": 277,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 1,
-      "durationMs": 237,
+      "count": 2,
+      "durationMs": 345,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 0,
-      "durationMs": 240,
+      "durationMs": 288,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 345,
+      "durationMs": 380,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
-      "ok": true,
-      "count": 15,
-      "durationMs": 328,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "durationMs": 288,
+      "error": "HTTP 429"
     },
     {
       "source": "Google News — dance health injury",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "durationMs": 293,
-      "error": "HTTP 429"
+      "durationMs": 250,
+      "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktYWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlwZ2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Davidson County jujitsu fighter captures world championship on a torn ACL - hpenews.com",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd3FnTFJKMEt3MVBXakNvQXRUc1dQTzlXcXY1WC1jZEYzMjV6SDdWdFRaZlcwV0dsR2JmZjBmaXJqTjVIWmVrTUVYWUxyaHJwUmxFVTlvZ2JlRGRRSE1Kd2l2aHE0X05qOWI2MHM2a2dIVVNUcDQ5QkR1Y3pUVmNFbjBRU0ZTOFFNbVJGc0RuZWNUOUpsaXZ5N2tKX1oxNzJyNGROV0ZZQk9GOC1QVU5xc19Ka2lmMEsxUjcwcE9yTUFIbHhicEZ5VVBMTFYxa1ZQamgwZFVHNjRhSTd6NjlvcndrWUg5UjY5dXBJMHZrMFBrSVN6RmZyaw?oc=5",
-      "content": "Davidson County jujitsu fighter captures world championship on a torn ACL &nbsp;&nbsp; hpenews.com",
-      "publishedAt": "2026-12-28T20:15:00.000Z",
-      "collectedAt": "2026-12-29T15:12:14.607Z",
+      "title": "Hungarian Athletes Win 11 Medals in Olympic Sports at 2026 World Championships - Hungary Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDVrWkU1MkMwcE5vc01xMEoya01uclRLZWRrTHNoTzRvbTNhRE5FOUFGaVZfbG5kLVNvRmlJNWhYWk9Td1R3ZXl5dE1UNkdHaVpkSzM1RVc2YS1GTmN6OXVNX1JhZkJfQklqTXoyc01yX2oxdzNLS01nanpneDVRbFlGUC1jMFF4aHpwaGxuUHBleVQwcTE2am9fa1l3VHFlRW96SXVn?oc=5",
+      "content": "Hungarian Athletes Win 11 Medals in Olympic Sports at 2026 World Championships &nbsp;&nbsp; Hungary Today",
+      "publishedAt": "2026-12-30T10:53:56.000Z",
+      "collectedAt": "2026-12-30T14:30:19.735Z",
+      "analysis": {
+        "relevance": 100,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlqd2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "5 Intriguing Opponents Who Could Be Next For Rodtang In ONE Championship - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLTB5S3p5VU5PQzB0cXkzazNhRXJDNVFUd0FCbWRua1BWbVZBTHNHQUdEa1FTenBxYW5UNW1zd3BoWmhfSXlld3Y1WktlMkk5ckZaWXotSmFEc3RuOVFEQVRZQkZ2X1IzM0U2Y0JDOTFfczZiU1VZN0N4S2xsSWlOTzZyOVVyaEZKa2F0cmZtQQ?oc=5",
+      "content": "5 Intriguing Opponents Who Could Be Next For Rodtang In ONE Championship &nbsp;&nbsp; Yahoo Sports",
+      "publishedAt": "2026-12-30T02:44:00.000Z",
+      "collectedAt": "2026-12-30T14:30:19.735Z",
+      "analysis": {
+        "relevance": 72,
+        "relevanceLevel": "HIGH",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "ACTIVITY_CONTEXT": [
+            "sport"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3d2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "This Is the IFR: Where a season on the road Leads to a World Championship - Stillwater News Press",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYjVLTl9aWTRaX1RkTjFOVVpuSFBoelQwR1RtekNXN1VoZ3RpSUlrN1Ztekx5VnkyS2NlaWlVMGlJX1hSTjQwb0VJeG12OWFYSENzcFBmejQxeFhuNFJyOVdrY0NYY1pKSGN2RG9WWFc4eTRLMU1uVHZBUEFKYkF3LVU3N19JLV92TnRnT2xEOXhQOEMta2xIQ3UyZGRiQUVkZ3hpcnNBUTE0YUhMUEo4dWUwQXJ1QkJvSmk4XzFvbmJvMTc3OG15ZTJUbjhpVHpVRUNhSGo2RE91WE5oNWdadUE2eGJjM0J0VVZMZU1Ecw?oc=5",
+      "content": "This Is the IFR: Where a season on the road Leads to a World Championship &nbsp;&nbsp; Stillwater News Press",
+      "publishedAt": "2026-12-29T16:25:00.000Z",
+      "collectedAt": "2026-12-30T14:30:19.735Z",
       "analysis": {
         "relevance": 72,
         "relevanceLevel": "HIGH",
@@ -106,25 +172,25 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl0YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "The history of Red Bull Dance Your Style World Final - Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTUFycVYyUldPN2oxWkp4ZFZGTnlqRkZkMEJYSURPMF85ZDA4emljd0l0cG44YmhfZnhaSTFsZFFWOTc1akpvX1NjVWV3MUFzTVVYa0d2UHRocGpZT2VwcVVQcVFrZ2o1WkJodG1RTGxjQ2drRTZGSHpiR0dGMjJmbEl2VVFCblZ0amtvMmlZZUxfcnNvMFZNOGludjB6UDNTaVpfMmZfSWhvTXcwbDRSMjVxOXBSN3JmOXlITzI5WlI4TV91VUlKdzhBUVI?oc=5",
-      "content": "The history of Red Bull Dance Your Style World Final &nbsp;&nbsp; Red Bull",
-      "publishedAt": "2026-12-29T04:07:56.000Z",
-      "collectedAt": "2026-12-29T15:12:14.607Z",
+      "title": "Pranav Venkatesh Makes History as Second Indian to Win World Rapid Chess Championship - INDIA New England News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOako3MGxEWWM0LXM2YktNOG1Rc2hlWmFfbXZzc0RiYTZKOFJwanBqLVV2d3ZjNU1VbUVGVDZpRG5wVFR2YVRoLVQ0QlFpbjltbVVmMkRaaXJKbUppaWhXTm1HRVpCNXpkcXcydDAtcG8wazRzX0ppbTZaUm10Nld0NzNHR08tUURRYWg2Zm8tV0Z2QmRrSE1SSEVZTFFhTkpsUmU2MUdTanFVdzRZX2V2VTUtc3Q?oc=5",
+      "content": "Pranav Venkatesh Makes History as Second Indian to Win World Rapid Chess Championship &nbsp;&nbsp; INDIA New England News",
+      "publishedAt": "2026-12-29T16:18:16.000Z",
+      "collectedAt": "2026-12-30T14:30:19.735Z",
       "analysis": {
-        "relevance": 68,
-        "relevanceLevel": "MEDIUM",
-        "primaryCategory": "DANCE_WORLD",
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance"
+            "championship"
           ],
-          "DANCE_WORLD": [
-            "world final"
+          "CONTENT_SIGNAL": [
+            "new"
           ]
         },
         "context": {
@@ -137,32 +203,143 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWktd2ZidnY5",
-      "source": "Google News — child physical activity",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlud2ZidnY5",
+      "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
-      "sourceWeight": 0.7,
-      "title": "15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding - fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZV9WSEhicmtENTNadEJ4UHc0Z3U5bXVadW1EUXNIVlhQV2tCQXpYOGxNY20wV3VkMDFZS0w4VThRVTFuektvazctbnB3WjUyUXpqUjhiT1BUdFdwNFdycllMR0lQVE84d09zOW96bFUzNnFXd2Y2V1FLQUE3ZFZGUTRQRllyLURndW1qSi1fa3M2cHN0OXBDY3lzeFR3dHBxVDJZbmIwQ2FHZ1JSZURVSEYzeE1NOEdHMmNROFlXOF93ejJFUnQtZURTdFFFVmVUY2JTV3BrbVdiYThWMG5qM0NxYjUza0RXUko1UnRBV3V2OUVLMUlCWUE0QdIBgAJBVV95cUxQaTdQZFoyT3VBLWNIRjdnMW5KQXBkMnN4R2J6X25hcFNtcnlyazlFbTRKYUNJaERFV3BnMHpDQkQzZnNZV0lEbFh3OGZManEyUUNGa3BVbVZ3SGNwRktPVnJBTmRXOVFnQU9qQ2lHLTJnWDlOV2w0VS1rM2o3WG9iajdtQU5rRy0zYjFBWTZYUTE0OFhZSmExTHhpajZ0Z3lCOGl3emJNZTRULUFYcmpfTGotWjlvekh3UHRONnlhVV9zVEE5ekFOcnM1Y1dxa0dlQ1NoLXZEWDcyMWliMTk4N2NOaWEtZ1lfZHV4TkZmWnlPQXZVNS00ajdWR0hDS1Q2?oc=5",
-      "content": "15 Project Ideas for Supporting Conflict-Affected Children That Could Attract International Funding &nbsp;&nbsp; fundsforNGOs",
-      "publishedAt": "2026-12-28T15:31:34.000Z",
-      "collectedAt": "2026-12-29T15:12:14.934Z",
+      "sourceWeight": 0.9,
+      "title": "Beau Greaves' net worth to soar as two new jobs named after World Darts Championship - Daily Express",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLU1TV0Q3QVJKaFFxN1lXV0FtZHlTTm12MTZiY2dUZ045TFF5Y3IzZ3JFX0I4S1VrQ0hkV3o0aHMzVnZWQzd1Z1BDMmx6Y0VHMHpkdzlBQU44d3prZFFkYWU0LXlJMDhOSktIVmk0NnpTTmRnelc3ZS1YSzdTdVRicnBLVDZELThQQTN1SzNhd0JYRVhLMUwyY1FZQW9pbkHSAaQBQVVfeXFMTVN5TGkwMEpMRk1qVl9qM01wNDlLejB2cXRnR01PSkVRalk5UndDMldGd2dhTjdMWXJVX3N5S3RiN1ZKUldIbDB3Z29NRFN5bmVsalljc0xRck9NOWRqMGwwZWxJQlFPQzhDS0dYd2JWZUtHS3FydGw4ZWVtdFhQSEVNZ0tEbTNFOEpEckN3TlpRalg2WTQzSEI4SjE3aG5Ya2Q3ZzY?oc=5",
+      "content": "Beau Greaves' net worth to soar as two new jobs named after World Darts Championship &nbsp;&nbsp; Daily Express",
+      "publishedAt": "2026-12-29T18:27:00.000Z",
+      "collectedAt": "2026-12-30T14:30:19.735Z",
       "analysis": {
-        "relevance": 28,
+        "relevance": 41,
         "relevanceLevel": "LOW",
-        "primaryCategory": "ADJACENT_DOMAIN",
+        "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
-          "CHILD_DEVELOPMENT": [
-            "child",
-            "children"
+          "CORE_DANCE": [
+            "championship"
           ],
-          "DANCE_WORLD": [
-            "international"
+          "CONTENT_SIGNAL": [
+            "new"
           ]
         },
         "context": {
           "local": false,
           "russia": false,
           "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloZ2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Pop Warner Cheer & Dance Nationals to Return to Orlando in 2028 - Cheer Daily",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUmlqbTlodWRtVVduQmdKdEdUUE9HVldXSHZnaUZnN2NlODdZZVlJY0l4MkV1MHhwR3BBVXN1VTVOcVRHdWRoQXlNZGZuR3JldTRjX2JsZFZNMUJESUVGV3VJUzNjX3RLZDgyVVdtVE9vSUJ1d3V4dDBtQUNtYWE0ZkdQVlpuUQ?oc=5",
+      "content": "Pop Warner Cheer & Dance Nationals to Return to Orlando in 2028 &nbsp;&nbsp; Cheer Daily",
+      "publishedAt": "2026-12-29T20:24:13.000Z",
+      "collectedAt": "2026-12-30T14:30:19.734Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "In Remembrance of Tatiana Tarasova: Legendary Figure Skating Coach and Choreographer - ISU",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFBoYjJ6QnJvTDRFdG5ncU9SeGRVUkU5OFZyRG83Vmp1R3BJNEM2cjVodDJXWDJkempCZFZGQjZWdkEtUnA3OFNhUDVxLXNZU0tNRHFabGZtaXBuUUJLbWI1T01sU2tnbWxtSFA3ME8xQ0JIME5WV2JNalFjSE1ZeTFXVDRYZHpNYUJDS014d0g5VWo4ZThCTy1ueERneXJXcWZfLTFJTHpDeFZOcGlxbA?oc=5",
+      "content": "In Remembrance of Tatiana Tarasova: Legendary Figure Skating Coach and Choreographer &nbsp;&nbsp; ISU",
+      "publishedAt": "2026-12-29T14:56:08.000Z",
+      "collectedAt": "2026-12-30T14:30:19.735Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "choreograph"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Pranav Venkatesh wins World Rapid Chess Championship - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHpxblhrRl9KU2RUSjVfZnhGaG81YnhsWnVFM0pKbGQwNEVwdTFMLTBhOEh5dGkyaUJya1RvVmdZcVBxS3d1ZFhUQWdFR2gtS2U5YWZaN3Y0RElKZzllSXdoMm9aUi1tcV9nRlFyTHI5WUl6Wl8wT19hQXVPU1JPSmplWjdOTFZDOUFYVDZrbDJMLUVyOE5LZF81Q094cjYtNFhjRmZPYkp3cFVhU3lyNUt0TEJZbjRa?oc=5",
+      "content": "Pranav Venkatesh wins World Rapid Chess Championship &nbsp;&nbsp; KarloBag.eu",
+      "publishedAt": "2026-12-30T11:39:55.000Z",
+      "collectedAt": "2026-12-30T14:30:19.735Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlnd2ZidnY5",
+      "source": "Google News — Серпухов дети танцы",
+      "sourceScope": "LOCAL",
+      "sourceWeight": 1,
+      "title": "В Кукольном доме Серпухова открылась выставка «Морозко» - Смитанка",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUpYcGJLdGZTb1E3Zm1MWHE4V3pwamhvNTAzQTJVR0owbjNoX18tNEFHemdGYm5USzhONjdJb01mWnJya0MtM3hRMTZfYlR4aWZGdG5pUC1PdGhNWWV1eUhfdi16c0FnMUhfcjN3dWRUSUZsQVRxQ2JUMVp0LVNYUktYUQ?oc=5",
+      "content": "В Кукольном доме Серпухова открылась выставка «Морозко» &nbsp;&nbsp; Смитанка",
+      "publishedAt": "2026-12-30T00:06:27.000Z",
+      "collectedAt": "2026-12-30T14:30:18.721Z",
+      "analysis": {
+        "relevance": 25,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "LOCAL_ECOSYSTEM",
+        "matchedCategories": {
+          "LOCAL_ECOSYSTEM": [
+            "Серпухов"
+          ]
+        },
+        "context": {
+          "local": true,
+          "russia": false,
+          "global": false
         },
         "isFact": true,
         "confidence": 0.8
