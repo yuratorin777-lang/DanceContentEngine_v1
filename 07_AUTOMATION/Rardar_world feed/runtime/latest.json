@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2026-12-31T14:42:45.023Z",
+  "runAt": "2027-01-01T15:07:33.055Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,115 +15,82 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 28,
-    "uniqueFacts": 17,
+    "rawFacts": 21,
+    "uniqueFacts": 10,
     "duplicatesRemoved": 11,
-    "classifiedFacts": 17,
-    "relevantSignals": 6,
-    "durationMs": 1638
+    "classifiedFacts": 10,
+    "relevantSignals": 4,
+    "durationMs": 1557
   },
   "distribution": {
-    "LOCAL_DANCE": 1,
-    "CORE_DANCE": 4,
-    "LOCAL_ECOSYSTEM": 1
+    "DANCE_WORLD": 1,
+    "CORE_DANCE": 3
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 222,
+      "durationMs": 225,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 4,
-      "durationMs": 241,
+      "count": 0,
+      "durationMs": 212,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
-      "count": 2,
-      "durationMs": 304,
+      "count": 0,
+      "durationMs": 253,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 354,
+      "durationMs": 328,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 7,
-      "durationMs": 283,
+      "count": 6,
+      "durationMs": 291,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
       "count": 0,
-      "durationMs": 228,
+      "durationMs": 242,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl5d2ZidnY5",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Музыка, танцы и новогоднее настроение: SOS-Детская деревня Могилев присоединилась к акции «Наши дети» - СБ. Беларусь сегодня",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbl9oWG91U242X3lRQmpHZm9oSVpzNlpFbm9TbnE0d1JZXzQwbUE4T28zVFNDZkt5UzZQcFF2WVlNTjlFc0Nnb3FGMGVHWDY2and2dzdyT3JGM3g0Z1FzdHZ6SEhSUDlsNDJpdjh6MUxXWU83Vzd5TDR6MlpoNmFaa0xKanhVN3RVa1k2bWNRRENWNHAzRzkybTJERjByTU5hRENHMlZkSkJGUEIwRDYzcXdQaHF1UkFyNmtBUVRLZG9fSTFQWVhFWFNNZ9IB1AFBVV95cUxQcWV5MURESlhpQ0J2M1dGZDM0dmh2a1BNZkxKeEJyT3ljYmE2V2JTVGxneHdPTy1DVnpPRWtlT2F6WUNvNGwwaHJocXRGTkZTYmtSUWdjSlhsWU9ycEV6TDRyaDAzZ0tub0ZsMlFhVW91NGh0cjFrNWl3WTI4Uk4yYnN4WGI2aER3SWROVUxRSmo3Vlo0MTRkRHhjYTZ1N0ZTOWg0Qlg0S2xBeFU0ZEhaNDFRc0lTQzBFZjVrSVZyVURvcXNaVDhsTVdLd016Qkg1MmFXdQ?oc=5",
-      "content": "Музыка, танцы и новогоднее настроение: SOS-Детская деревня Могилев присоединилась к акции «Наши дети» &nbsp;&nbsp; СБ. Беларусь сегодня",
-      "publishedAt": "2026-12-30T16:19:00.000Z",
-      "collectedAt": "2026-12-31T14:42:43.850Z",
+      "title": "World Championship ICE Racing Series coming to 1st Summit Arena - The Tribune-Democrat",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWG9NcTBNT3FGejRjOURFRE9YS1hXWTlqVVI0OUVmX1hHcWNOTnlxVGM1SU9ucUxGLVNacGtISm11V1hvSlpTMF8wOUJrbHA4MUR2UlF1YjlOV3FYbUdXaWd0aXlsQzVQVUNLUDAtTWI2YlRWWFZZSTVweU9zLW9Ra2cxWWNVcmhpWlZQTDFDRTZhdTZwcjhWMFZ0amlwUjdrZzV6UC1EdGZ0cWlmTDhSaHE1czJaMVE5NzBxMXhnaUstQXBkenBVdTZjTndjUk42aE1qaUZNTFVrZHhBbUc5ZFVQWGxLYnZTM0lXaw?oc=5",
+      "content": "World Championship ICE Racing Series coming to 1st Summit Arena &nbsp;&nbsp; The Tribune-Democrat",
+      "publishedAt": "2026-12-31T15:50:00.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
       "analysis": {
-        "relevance": 63,
+        "relevance": 68,
         "relevanceLevel": "MEDIUM",
-        "primaryCategory": "LOCAL_DANCE",
+        "primaryCategory": "DANCE_WORLD",
         "matchedCategories": {
           "CORE_DANCE": [
-            "танц"
+            "championship"
           ],
-          "LOCAL_ECOSYSTEM": [
-            "детск",
-            "танц"
-          ],
-          "CONTENT_SIGNAL": [
-            "нов"
-          ]
-        },
-        "context": {
-          "local": true,
-          "russia": true,
-          "global": false
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlvd2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "World Junior Championship roundup: Latvia edges Norway with late goal - NHL.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQS1CQVlXcWZPd3J3SWxaZURJVXhla0pZRmd3S2tORXgwZVJVYXg0ZTZ1d3lETUVockRXZnRraXlQVnBPbjN2V3oyTjF3NVdzb05pcHVrczF6NFZwYmRsVUMxMmh6WGFOcUQzMmdvYzZ2aHR1U0JaYzBZVHNDUnNJbjhXYVIza25IVV95LUw1MUwyUjNOSnNwQWswYnFZM2JMT3Fn?oc=5",
-      "content": "World Junior Championship roundup: Latvia edges Norway with late goal &nbsp;&nbsp; NHL.com",
-      "publishedAt": "2026-12-31T04:03:55.000Z",
-      "collectedAt": "2026-12-31T14:42:44.510Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
+          "DANCE_WORLD": [
+            "world championship"
           ]
         },
         "context": {
@@ -136,115 +103,87 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWloYWpidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWliZWZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "11-year-old Bodhana Sivanandan stuns chess world, clinches silver at Women's World Blitz Championship - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWG1qZGs3RzBMemhGNFlRVHA2OTE2UWEtOHdUUTRaaVNNOVlUVDdoM2pkbWlJMmtqcGpxNmQybGI0SmE0NlA3b1A1cXlmX0czM0RubGIweFhvSlNyS2JjaTZ6SVY1bDNmWWhBTkhPRFAxQkNZVGMtTWxBTTFCcWJrazFlb3paNXZqWDdGdmRaaDRYM1pqakJNdHg4MjBNbkFLX0tjYVpWRVNiYTgxQlRZVF9jZ0M3eTZ0MmtXc3N3VEs0cHNpYTduZVgtYlVWN0tRUncySzVpNTJ3YUlYSG5PYm1yT0hCZDYtcDRiYjUzdGw2M1lFVkNMc2JtTTFJUUxxT3VqV9IBigJBVV95cUxNUGFmX1hJU2xVc0tDZ0RCb21pZ3YtdGtrdWQybVRQV0sxS2JLODJnLXYtLXotTXZKRUFEYWlaSDdrUGRMekphSFVrWmJIRGxqdFZPSEtXQ2hDaUJ5em1zQ2duWms0cHFJMmNQZ0xNVVVsaUs4SVc2RzdTWm1XVUVISzF0S1NWal91NUFRNGszMzBlbjNPbjdwYWRCVzNqYW5HWl9EclJNNDl0eVNiSGljWC1qZU51R3ZMZXFPMlFiSTFONnhTbExaYVpQSUFtYjRoQjdRRGxmMTY2a1ZYM0dhSnBVWklXeTRVSjMwbHpLSVVSWHA2YVVGY3N0cXdNY2FycmN6UDJBNXZMdw?oc=5",
-      "content": "11-year-old Bodhana Sivanandan stuns chess world, clinches silver at Women's World Blitz Championship &nbsp;&nbsp; The Times of India",
-      "publishedAt": "2026-12-31T03:15:00.000Z",
-      "collectedAt": "2026-12-31T14:42:44.510Z",
+      "title": "Julia Stiles Reunites With Ezra Sosa for New Year Dance - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12SWlibEdwaGl4SXVQOTlISUtPVmNqWk9KRERVc1o5UzBJbVo2ZVJzWDJyeHhSVnZEWS1YTzk3ZURfdkw4RU5uYU9oenJQOThQQ3Y1dW1POFV4SVExVERxTnh5VVNrRmd6MjlkYg?oc=5",
+      "content": "Julia Stiles Reunites With Ezra Sosa for New Year Dance &nbsp;&nbsp; cwibc.co.id",
+      "publishedAt": "2027-01-01T10:25:28.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
       "analysis": {
-        "relevance": 36,
+        "relevance": 41,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWluZ2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "World Darts Championship 2026/27 prize money: How much does the winner earn? - The Independent",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0lfaS1XQU1TVnhDZzZnclUwdklQMVlKVDlFZ2dOS3RuX0diT3g1RW9Jb3VKZDFrMlA3QldLSUZmMW9kZ2NfZ1I3M3JGSjVmeDVEeWM1cjF0TXV1ZFdYV29JR1dtWnhxaGFDbVFNZnp4Z3A3cm9PNzJfcHEwMTF1VEVPTm1nVTB6UUdnOS00dmt4R05uUmE2TmJtNkszZw?oc=5",
-      "content": "World Darts Championship 2026/27 prize money: How much does the winner earn? &nbsp;&nbsp; The Independent",
-      "publishedAt": "2026-12-30T15:37:00.000Z",
-      "collectedAt": "2026-12-31T14:42:44.510Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk5d2ZidnY5",
-      "source": "Google News — dance world championships",
-      "sourceScope": "GLOBAL",
-      "sourceWeight": 0.9,
-      "title": "World Darts Championship: Gary Anderson sweeps to victory against Daryl Gurney as Andrew Gilding and Alan Soutar win thrillers - Radio Royal",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbl95cGVqSXNEYnFFNHRuUC1lcmljU1drT0FaR201NGZremM1Qm5FY1N4aWxMOUJ6RGJwVkRZMzFOUlBmZXpPTVNSVUp5aHEzSTNwd3FIbkNZTkVteXZCNDE3OThRWEE4cFRHbmExdFNoOVR4U01vZ3B4eDVxNFQ0YmlFZUVPaUVLaVFnaU1SVjBfajlaVDdwZ0hRMi0yRkg3dDctNVdsRVJaYjdyaU1UWEJsNzh4V2hBUGdMYkUtdXA3cGhDbVdDQnRKX2pUeGk0eWI5Nm1rbjgyeTlwTUpXN3J6RFBONWN5eHZGTmJyRzJKZzVHWEFF?oc=5",
-      "content": "World Darts Championship: Gary Anderson sweeps to victory against Daryl Gurney as Andrew Gilding and Alan Soutar win thrillers &nbsp;&nbsp; Radio Royal",
-      "publishedAt": "2026-12-30T23:03:16.000Z",
-      "collectedAt": "2026-12-31T14:42:44.510Z",
-      "analysis": {
-        "relevance": 36,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "CORE_DANCE",
-        "matchedCategories": {
-          "CORE_DANCE": [
-            "championship"
-          ]
-        },
-        "context": {
-          "local": false,
-          "russia": false,
-          "global": true
-        },
-        "isFact": true,
-        "confidence": 0.8
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl1ZWZ2eDNs",
-      "source": "Google News — детские танцы Россия",
-      "sourceScope": "RUSSIA",
-      "sourceWeight": 0.9,
-      "title": "Курсанты Псковского филиала Университета ФСИН России подарили воспитанникам детской деревни SOS новогоднее настроение - ПЛН",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nblp3WEhqYWlDTUVjQUJrVU02bzBnMmUzNmFIb2NxN2d0MGdjX2Q5ZFRzUE5WTXlmbW9JTnMwa3g3WXBycW53QjVTWmwtdFBn?oc=5",
-      "content": "Курсанты Псковского филиала Университета ФСИН России подарили воспитанникам детской деревни SOS новогоднее настроение &nbsp;&nbsp; ПЛН",
-      "publishedAt": "2026-12-31T07:52:30.000Z",
-      "collectedAt": "2026-12-31T14:42:43.850Z",
-      "analysis": {
-        "relevance": 27,
-        "relevanceLevel": "LOW",
-        "primaryCategory": "LOCAL_ECOSYSTEM",
-        "matchedCategories": {
-          "LOCAL_ECOSYSTEM": [
-            "детск"
+            "dance"
           ],
           "CONTENT_SIGNAL": [
-            "нов"
+            "new"
           ]
         },
         "context": {
-          "local": true,
-          "russia": true,
-          "global": false
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Brampton teens among top talent coming to Mississauga for 2027 Canadian National Skating Championships - Brampton Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYlIza3NRYjRnYi1wdVRBUmVuUHNtOGhlRVVabmEwWElYVmVLbWJkTW1CWlhTeF9CT19ONXR3TzVnYzgxdmltQUhTSTRac3pDdVpmNE5kU20tYmlzRGRLNW5kVTg3eEw5eFY0UG9RX1RUNHVybmF1dkZyMkdDMUVBZUlCTlgxZ21nRVV3TzFLTnVCc2k5NFQ5aTZ3am1VNWlnRmhrQ04zWHV3TXdxR2x4MWpMMURQeHRnaTdOc0poNThRb2lGb2ctem9reFpGdw?oc=5",
+      "content": "Brampton teens among top talent coming to Mississauga for 2027 Canadian National Skating Championships &nbsp;&nbsp; Brampton Guardian",
+      "publishedAt": "2027-01-01T11:15:00.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlia2Z2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "2027 Unicorn Dance Trophy - Golden Skate",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LaVRIbG1ESF81LWN2NHRjaXoxUDRycEJSRi1WaVo4Q2R0Tm01VkJrOUkzTUo0dVR5aHVVcjlGcExtSXR2NmVXOU12SnBPRUxBdWVQZE4xSURTbmVrZ09fTEtUemNGSlYxYmlzeFNn?oc=5",
+      "content": "2027 Unicorn Dance Trophy &nbsp;&nbsp; Golden Skate",
+      "publishedAt": "2026-12-31T19:17:58.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
         },
         "isFact": true,
         "confidence": 0.8

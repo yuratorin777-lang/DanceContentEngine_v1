@@ -1,0 +1,193 @@
+{
+  "engine": "DanceContentEngine Radar / World Feed",
+  "version": "1.1.0",
+  "runAt": "2027-01-01T15:07:33.055Z",
+  "realWorldData": true,
+  "focus": {
+    "local": [
+      "Серпухов",
+      "Московская область",
+      "Россия"
+    ],
+    "globalFeed": true
+  },
+  "statistics": {
+    "sourcesConfigured": 6,
+    "sourcesSucceeded": 6,
+    "sourcesFailed": 0,
+    "rawFacts": 21,
+    "uniqueFacts": 10,
+    "duplicatesRemoved": 11,
+    "classifiedFacts": 10,
+    "relevantSignals": 4,
+    "durationMs": 1557
+  },
+  "distribution": {
+    "DANCE_WORLD": 1,
+    "CORE_DANCE": 3
+  },
+  "sourceBreakdown": [
+    {
+      "source": "Google News — Серпухов дети танцы",
+      "ok": true,
+      "count": 0,
+      "durationMs": 225,
+      "error": null
+    },
+    {
+      "source": "Google News — детские танцы Россия",
+      "ok": true,
+      "count": 0,
+      "durationMs": 212,
+      "error": null
+    },
+    {
+      "source": "Google News — dance children development",
+      "ok": true,
+      "count": 0,
+      "durationMs": 253,
+      "error": null
+    },
+    {
+      "source": "Google News — dance world championships",
+      "ok": true,
+      "count": 15,
+      "durationMs": 328,
+      "error": null
+    },
+    {
+      "source": "Google News — child physical activity",
+      "ok": true,
+      "count": 6,
+      "durationMs": 291,
+      "error": null
+    },
+    {
+      "source": "Google News — dance health injury",
+      "ok": true,
+      "count": 0,
+      "durationMs": 242,
+      "error": null
+    }
+  ],
+  "signals": [
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3YWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "World Championship ICE Racing Series coming to 1st Summit Arena - The Tribune-Democrat",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWG9NcTBNT3FGejRjOURFRE9YS1hXWTlqVVI0OUVmX1hHcWNOTnlxVGM1SU9ucUxGLVNacGtISm11V1hvSlpTMF8wOUJrbHA4MUR2UlF1YjlOV3FYbUdXaWd0aXlsQzVQVUNLUDAtTWI2YlRWWFZZSTVweU9zLW9Ra2cxWWNVcmhpWlZQTDFDRTZhdTZwcjhWMFZ0amlwUjdrZzV6UC1EdGZ0cWlmTDhSaHE1czJaMVE5NzBxMXhnaUstQXBkenBVdTZjTndjUk42aE1qaUZNTFVrZHhBbUc5ZFVQWGxLYnZTM0lXaw?oc=5",
+      "content": "World Championship ICE Racing Series coming to 1st Summit Arena &nbsp;&nbsp; The Tribune-Democrat",
+      "publishedAt": "2026-12-31T15:50:00.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "analysis": {
+        "relevance": 68,
+        "relevanceLevel": "MEDIUM",
+        "primaryCategory": "DANCE_WORLD",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "DANCE_WORLD": [
+            "world championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWliZWZ2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Julia Stiles Reunites With Ezra Sosa for New Year Dance - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12SWlibEdwaGl4SXVQOTlISUtPVmNqWk9KRERVc1o5UzBJbVo2ZVJzWDJyeHhSVnZEWS1YTzk3ZURfdkw4RU5uYU9oenJQOThQQ3Y1dW1POFV4SVExVERxTnh5VVNrRmd6MjlkYg?oc=5",
+      "content": "Julia Stiles Reunites With Ezra Sosa for New Year Dance &nbsp;&nbsp; cwibc.co.id",
+      "publishedAt": "2027-01-01T10:25:28.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ],
+          "CONTENT_SIGNAL": [
+            "new"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6Z2ZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "Brampton teens among top talent coming to Mississauga for 2027 Canadian National Skating Championships - Brampton Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYlIza3NRYjRnYi1wdVRBUmVuUHNtOGhlRVVabmEwWElYVmVLbWJkTW1CWlhTeF9CT19ONXR3TzVnYzgxdmltQUhTSTRac3pDdVpmNE5kU20tYmlzRGRLNW5kVTg3eEw5eFY0UG9RX1RUNHVybmF1dkZyMkdDMUVBZUlCTlgxZ21nRVV3TzFLTnVCc2k5NFQ5aTZ3am1VNWlnRmhrQ04zWHV3TXdxR2x4MWpMMURQeHRnaTdOc0poNThRb2lGb2ctem9reFpGdw?oc=5",
+      "content": "Brampton teens among top talent coming to Mississauga for 2027 Canadian National Skating Championships &nbsp;&nbsp; Brampton Guardian",
+      "publishedAt": "2027-01-01T11:15:00.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlia2Z2eDNs",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "2027 Unicorn Dance Trophy - Golden Skate",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LaVRIbG1ESF81LWN2NHRjaXoxUDRycEJSRi1WaVo4Q2R0Tm01VkJrOUkzTUo0dVR5aHVVcjlGcExtSXR2NmVXOU12SnBPRUxBdWVQZE4xSURTbmVrZ09fTEtUemNGSlYxYmlzeFNn?oc=5",
+      "content": "2027 Unicorn Dance Trophy &nbsp;&nbsp; Golden Skate",
+      "publishedAt": "2026-12-31T19:17:58.000Z",
+      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "analysis": {
+        "relevance": 36,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "dance"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    }
+  ]
+}
