@@ -1,7 +1,7 @@
 {
   "engine": "DanceContentEngine Radar / World Feed",
   "version": "1.1.0",
-  "runAt": "2027-01-01T15:07:33.055Z",
+  "runAt": "2027-01-02T13:53:10.725Z",
   "realWorldData": true,
   "focus": {
     "local": [
@@ -15,72 +15,72 @@
     "sourcesConfigured": 6,
     "sourcesSucceeded": 6,
     "sourcesFailed": 0,
-    "rawFacts": 21,
-    "uniqueFacts": 10,
-    "duplicatesRemoved": 11,
-    "classifiedFacts": 10,
-    "relevantSignals": 4,
-    "durationMs": 1557
+    "rawFacts": 20,
+    "uniqueFacts": 14,
+    "duplicatesRemoved": 6,
+    "classifiedFacts": 14,
+    "relevantSignals": 5,
+    "durationMs": 1655
   },
   "distribution": {
     "DANCE_WORLD": 1,
-    "CORE_DANCE": 3
+    "CORE_DANCE": 4
   },
   "sourceBreakdown": [
     {
       "source": "Google News — Серпухов дети танцы",
       "ok": true,
       "count": 0,
-      "durationMs": 225,
+      "durationMs": 221,
       "error": null
     },
     {
       "source": "Google News — детские танцы Россия",
       "ok": true,
-      "count": 0,
-      "durationMs": 212,
+      "count": 1,
+      "durationMs": 238,
       "error": null
     },
     {
       "source": "Google News — dance children development",
       "ok": true,
       "count": 0,
-      "durationMs": 253,
+      "durationMs": 290,
       "error": null
     },
     {
       "source": "Google News — dance world championships",
       "ok": true,
       "count": 15,
-      "durationMs": 328,
+      "durationMs": 316,
       "error": null
     },
     {
       "source": "Google News — child physical activity",
       "ok": true,
-      "count": 6,
-      "durationMs": 291,
+      "count": 4,
+      "durationMs": 316,
       "error": null
     },
     {
       "source": "Google News — dance health injury",
       "ok": true,
       "count": 0,
-      "durationMs": 242,
+      "durationMs": 272,
       "error": null
     }
   ],
   "signals": [
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWk3YWZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlhMGZ2eDNs",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "World Championship ICE Racing Series coming to 1st Summit Arena - The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWG9NcTBNT3FGejRjOURFRE9YS1hXWTlqVVI0OUVmX1hHcWNOTnlxVGM1SU9ucUxGLVNacGtISm11V1hvSlpTMF8wOUJrbHA4MUR2UlF1YjlOV3FYbUdXaWd0aXlsQzVQVUNLUDAtTWI2YlRWWFZZSTVweU9zLW9Ra2cxWWNVcmhpWlZQTDFDRTZhdTZwcjhWMFZ0amlwUjdrZzV6UC1EdGZ0cWlmTDhSaHE1czJaMVE5NzBxMXhnaUstQXBkenBVdTZjTndjUk42aE1qaUZNTFVrZHhBbUc5ZFVQWGxLYnZTM0lXaw?oc=5",
-      "content": "World Championship ICE Racing Series coming to 1st Summit Arena &nbsp;&nbsp; The Tribune-Democrat",
-      "publishedAt": "2026-12-31T15:50:00.000Z",
-      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "title": "Annie Reid Qualifies for Hyrox World Championships at 75 - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KbWJQSm8tMVhXYVhkN21scFNXaXBtOGVfclpwWDdwc3NuaE55dU5DS0pObW5oTV81Q2tuS3RVOWtpUmUxRmZCY0xkcmlOa2hCMTh1VzFiZ2tLamhhMlFkTWVqdVViUlhPWk1v?oc=5",
+      "content": "Annie Reid Qualifies for Hyrox World Championships at 75 &nbsp;&nbsp; cwibc.co.id",
+      "publishedAt": "2027-01-02T07:34:05.000Z",
+      "collectedAt": "2027-01-02T13:53:10.136Z",
       "analysis": {
         "relevance": 68,
         "relevanceLevel": "MEDIUM",
@@ -103,15 +103,46 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWliZWZ2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlzZ2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Julia Stiles Reunites With Ezra Sosa for New Year Dance - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12SWlibEdwaGl4SXVQOTlISUtPVmNqWk9KRERVc1o5UzBJbVo2ZVJzWDJyeHhSVnZEWS1YTzk3ZURfdkw4RU5uYU9oenJQOThQQ3Y1dW1POFV4SVExVERxTnh5VVNrRmd6MjlkYg?oc=5",
-      "content": "Julia Stiles Reunites With Ezra Sosa for New Year Dance &nbsp;&nbsp; cwibc.co.id",
-      "publishedAt": "2027-01-01T10:25:28.000Z",
-      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "title": "Amber Glenn and Ilia Malinin aim to extend their winning streaks at 2027 U.S. Figure Skating Championships: Top stars, full schedule, and how to watch live - Olympics",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmRNbmpQOVpfd3poaC1BYy1qdEZTM3pDUzFyN3NwdTF3QV80c0VGRTR1a2xPZjF2dFRZM3FWZ1ZUZXlrVVZ4MGZuVHM3ODEwSUs4Wi1qTFQtUHIxNERSOVpuX29yRC1pNmNmQzd4SjFwNTltQlJQRUFOSHFxU2VvMEg1Q2swSnNjMzl6U1lPcXhQM0pfZEcxSnhIeE03WHBIWkVHeWtUbTVoelRxS2U1NENn?oc=5",
+      "content": "Amber Glenn and Ilia Malinin aim to extend their winning streaks at 2027 U.S. Figure Skating Championships: Top stars, full schedule, and how to watch live &nbsp;&nbsp; Olympics",
+      "publishedAt": "2027-01-02T11:47:00.000Z",
+      "collectedAt": "2027-01-02T13:53:10.135Z",
+      "analysis": {
+        "relevance": 41,
+        "relevanceLevel": "LOW",
+        "primaryCategory": "CORE_DANCE",
+        "matchedCategories": {
+          "CORE_DANCE": [
+            "championship"
+          ],
+          "CONTENT_SIGNAL": [
+            "how to"
+          ]
+        },
+        "context": {
+          "local": false,
+          "russia": false,
+          "global": true
+        },
+        "isFact": true,
+        "confidence": 0.8
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWkyYWZidnY5",
+      "source": "Google News — dance world championships",
+      "sourceScope": "GLOBAL",
+      "sourceWeight": 0.9,
+      "title": "ABS-CBN News. . KUALA LUMPUR ROARS INTO 2027 Performers from across Malaysia welcomed the New Year with acrobatics and traditional Chinese dances during the opening of the World Dragon and Lion Dance Extravaganza 2027 in Kuala Lumpur on Friday, January 1. The celebration featured illuminated dragons, traditional drumming, and lion dancers performing stunts on elevated poles. (🎥: Viory) - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSlFGNGFhTDFSN2ZrOUpMLTRDMTRkR2s3dTdmMWVWQjlpWWU4U1FidWhzNGNKTGZ6QW54clUwcFh3VHYzOXgzaDBibGFKQ2tOYk9mMnVqbm1DV2tCT2VnU0d3a28tdEtyRTdfU3V4bnZyeGNFeVF4RDhXelctMm1URGtOMEZnaGxqS09reVhFZV9hMm1nazFOTTU0ZkpNNUI0Vkp0aWRTVm01U3lEZ3I4RGpUNlNwUkFwcUpLQkFqa29rTTF6Ulo5WmZfM1FhZjhHUXJpeUdxZ1M?oc=5",
+      "content": "ABS-CBN News. . KUALA LUMPUR ROARS INTO 2027 Performers from across Malaysia welcomed the New Year with acrobatics and traditional Chinese dances during the opening of the World Dragon and Lion Dance Extravaganza 2027 in Kuala Lumpur on Friday, January 1. The celebration featured illuminated dragons, traditional drumming, and lion dancers performing stunts on elevated poles. (🎥: Viory) &nbsp;&nbsp; Facebook",
+      "publishedAt": "2027-01-02T06:52:08.000Z",
+      "collectedAt": "2027-01-02T13:53:10.135Z",
       "analysis": {
         "relevance": 41,
         "relevanceLevel": "LOW",
@@ -134,15 +165,15 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6Z2ZidnY5",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWl6YWZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "Brampton teens among top talent coming to Mississauga for 2027 Canadian National Skating Championships - Brampton Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYlIza3NRYjRnYi1wdVRBUmVuUHNtOGhlRVVabmEwWElYVmVLbWJkTW1CWlhTeF9CT19ONXR3TzVnYzgxdmltQUhTSTRac3pDdVpmNE5kU20tYmlzRGRLNW5kVTg3eEw5eFY0UG9RX1RUNHVybmF1dkZyMkdDMUVBZUlCTlgxZ21nRVV3TzFLTnVCc2k5NFQ5aTZ3am1VNWlnRmhrQ04zWHV3TXdxR2x4MWpMMURQeHRnaTdOc0poNThRb2lGb2ctem9reFpGdw?oc=5",
-      "content": "Brampton teens among top talent coming to Mississauga for 2027 Canadian National Skating Championships &nbsp;&nbsp; Brampton Guardian",
-      "publishedAt": "2027-01-01T11:15:00.000Z",
-      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "title": "Luke Littler eyes 'revenge' over Luke Humphries in World Darts Championship semi-final showdown - Radio Royal",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcEZTZXVXR3BjN3ZLQ2dsSkNySy1qUXlsTEVaTGU2UWF4Y2RCam9HTExycTNrTzdyMVhER2p6TXc1MlJaZXhBeXRKYWNUMFd2R0pXOHpyUGNlOGdtYkZJTnFyOUdGRHZuXy1GT1FoaGI0Y1dhNUtXMWdVeF9QQmw4RXlYY1FLRi1PeGFYMW1yNzgwbTI5bFJpbG5HcUxiWU1Wb19idkV0NEhNTVlqNjB3dFkyNmVyTlVSaGdrbkxPdDN5dEh6LXQwcFJSQVE?oc=5",
+      "content": "Luke Littler eyes 'revenge' over Luke Humphries in World Darts Championship semi-final showdown &nbsp;&nbsp; Radio Royal",
+      "publishedAt": "2027-01-02T07:27:08.000Z",
+      "collectedAt": "2027-01-02T13:53:10.135Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
@@ -162,22 +193,23 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlia2Z2eDNs",
+      "id": "aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2FydGljbGVzL2NibWlpZ2ZidnY5",
       "source": "Google News — dance world championships",
       "sourceScope": "GLOBAL",
       "sourceWeight": 0.9,
-      "title": "2027 Unicorn Dance Trophy - Golden Skate",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LaVRIbG1ESF81LWN2NHRjaXoxUDRycEJSRi1WaVo4Q2R0Tm01VkJrOUkzTUo0dVR5aHVVcjlGcExtSXR2NmVXOU12SnBPRUxBdWVQZE4xSURTbmVrZ09fTEtUemNGSlYxYmlzeFNn?oc=5",
-      "content": "2027 Unicorn Dance Trophy &nbsp;&nbsp; Golden Skate",
-      "publishedAt": "2026-12-31T19:17:58.000Z",
-      "collectedAt": "2027-01-01T15:07:32.520Z",
+      "title": "World Darts Championship dancer is Love Island bombshell who chased dream abroad - Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlpMMzdTQkZBbzVpWGgxZnRoUjNYeVZiTGlKQ1V1c2t4TEZSUnZOamU1R1BIVEZsbS1WZXpNNVNQMGYxdHRRYzJlYWFFZ3g4T1Y0NThZMnFTYUJQNlV5Z1NGQ3h5ZllydThHYzJiclRkRDRZamlfUndTMmF1NW5ianp3d1VFaUJ5X1E?oc=5",
+      "content": "World Darts Championship dancer is Love Island bombshell who chased dream abroad &nbsp;&nbsp; Daily Star",
+      "publishedAt": "2027-01-01T23:08:00.000Z",
+      "collectedAt": "2027-01-02T13:53:10.135Z",
       "analysis": {
         "relevance": 36,
         "relevanceLevel": "LOW",
         "primaryCategory": "CORE_DANCE",
         "matchedCategories": {
           "CORE_DANCE": [
-            "dance"
+            "dance",
+            "championship"
           ]
         },
         "context": {
